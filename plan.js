@@ -1,6 +1,6 @@
 // Planner: 7-day outlook for watched cams, and the per-model comparison in the cam view.
-import { fetchPlan, spread, powderDays, MODELS } from "./snow.js?v=mwm17ato";
-import { $, esc, f0, f1, fmtWd, fmtDM, cached } from "./util.js?v=mwm17ato";
+import { fetchPlan, spread, powderDays, MODELS, modelTotals } from "./snow.js?v=mwyre1z6";
+import { $, esc, f0, f1, fmtWd, fmtDM, cached } from "./util.js?v=mwyre1z6";
 
 const PLAN_AGE = 30 * 60e3;
 const tint = cm => `color-mix(in srgb, var(--accent) ${Math.round(Math.min(1, cm / 30) * 55)}%, transparent)`;
@@ -125,25 +125,26 @@ export async function renderOutlook(ctx) {
   catch { $("outlookLead").textContent = "Die Prognose ist gerade nicht verfügbar. Sie lädt beim nächsten Aktualisieren neu."; el.innerHTML = ""; return; }
   const n = Math.min(outlookDays, plans[0].days.length), days = plans[0].days.slice(0, n);
   const rows = cams.map((c, i) => {
-    const p = plans[i], s = p.snow.slice(0, n).map(v => v || 0);
-    let lo = 0, hi = 0;
-    for (let k = 0; k < n; k++) { const sp = spread(p, "snow", k); lo += sp?.min ?? s[k]; hi += sp?.max ?? s[k]; }
-    return { c, s, sum: s.reduce((a, v) => a + v, 0), lo, hi };
+    const p = plans[i], s = p.snow.slice(0, n).map(v => v || 0), tots = modelTotals(p, n);
+    return { c, s, sum: s.reduce((a, v) => a + v, 0), lo: Math.min(...tots), hi: Math.max(...tots) };
   }).sort((a, b) => b.sum - a.sum);
 
   // lead sentence: where most, how many cams get a real dump, and which days carry it
   const top = rows[0], over10 = rows.filter(r => r.sum >= 10).length;
   const perDay = days.map((_, k) => rows.reduce((a, r) => a + r.s[k], 0));
   const total = perDay.reduce((a, v) => a + v, 0);
-  const mainDays = days.map((d, k) => ({ d, v: perDay[k] })).filter(x => total > 0 && x.v >= total * .25);
+  // the days that carry the snow: those with a quarter of the total, else the two strongest
+  let mainDays = days.map((d, k) => ({ d, k, v: perDay[k] })).filter(x => total > 0 && x.v >= total * .25);
+  if (total > 0 && !mainDays.length) mainDays = days.map((d, k) => ({ d, k, v: perDay[k] })).sort((a, b) => b.v - a.v).slice(0, 2).sort((a, b) => a.k - b.k);
   const dayName = d => fmtWd(Date.parse(d + "T12:00:00Z"));
+  const dayWord = x => x.k === 0 ? "heute" : x.k === 1 ? "morgen" : `am ${dayName(x.d)}`;
   const span = n === 2 ? "heute und morgen" : `in den nächsten ${n} Tagen`;
   const unsure = top && top.hi > 0 && (top.hi - top.lo) > Math.max(10, top.sum * .8);
   $("outlookLead").innerHTML = !top || top.sum < 1
     ? `${span[0].toUpperCase() + span.slice(1)} fällt an deinen Cams kaum Schnee (unter 1 cm).`
     : `${span[0].toUpperCase() + span.slice(1)} fällt am meisten Schnee bei <button data-open="${esc(top.c.id)}">${esc(top.c.name)}</button>: <b>${f0(top.sum)} cm</b> (Modelle ${f0(top.lo)}–${f0(top.hi)} cm). `
       + `${over10 ? `${over10} von ${rows.length} Cams bekommen mehr als 10 cm. ` : "Keine Cam bekommt mehr als 10 cm. "}`
-      + `${mainDays.length ? `Der meiste Schnee kommt ${mainDays.map(x => dayName(x.d)).join(mainDays.length === 2 ? " und " : ", ")}.` : ""}`
+      + `${mainDays.length ? `Der meiste Schnee kommt ${mainDays.map(dayWord).join(mainDays.length === 2 ? " und " : ", ").replace(/, ([^,]*)$/, " und $1")}.` : ""}`
       + `${unsure ? " Die Modelle sind sich noch uneinig, die Menge kann sich deutlich ändern." : ""}`;
 
   const max = Math.max(5, ...rows.map(r => r.hi));
