@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/visibility.mjs, scripts/stations.mjs, scripts/widget.mjs, watchlist.json]
+    paths: [scripts/visibility.mjs, scripts/stations.mjs, scripts/widget.mjs, scripts/outlook.mjs, watchlist.json]
 
 permissions:
   contents: write
@@ -30,17 +30,21 @@ jobs:
           git fetch --depth 1 origin data && git show origin/data:vis.json > prev-vis.json || echo '{"cams":{}}' > prev-vis.json
           git show origin/data:vis-history.json > prev-vis-history.json || echo '{"cams":{}}' > prev-vis-history.json
           git show origin/data:widget.json > prev-widget.json || true
+          git show origin/data:outlook.json > prev-outlook.json || true
       - name: Score cam images
         run: node scripts/visibility.mjs prev-vis.json vis.json prev-vis-history.json vis-history.json
       - name: Collect measured snow depth
         run: node scripts/stations.mjs stations.json
+      - name: Build long-range outlook (every 6 h)
+        continue-on-error: true
+        run: node scripts/outlook.mjs prev-outlook.json outlook.json
       - name: Build iPhone widget data
         continue-on-error: true
         run: node scripts/widget.mjs prev-widget.json widget.json
       # Scores live on their own branch (one commit, replaced each run) so main stays clean.
       - name: Publish to data branch
         run: |
-          mkdir out && cp vis.json vis-history.json stations.json out/ && { [ -f widget.json ] && cp widget.json out/ || { [ -s prev-widget.json ] && cp prev-widget.json out/widget.json; } || true; } && cd out
+          mkdir out && cp vis.json vis-history.json stations.json out/ && { [ -s outlook.json ] && cp outlook.json out/ || { [ -s prev-outlook.json ] && cp prev-outlook.json out/outlook.json; } || true; } && { [ -f widget.json ] && cp widget.json out/ || { [ -s prev-widget.json ] && cp prev-widget.json out/widget.json; } || true; } && cd out
           git init -q -b data
           git config user.name "snowwatch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
