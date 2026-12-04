@@ -1,7 +1,7 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions } from "./snow.js?v=mx8xkwy1";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, DAY } from "./util.js?v=mx8xkwy1";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions } from "./snow.js?v=mx8xqzl6";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mx8xqzl6";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 let ol = null, region = null, trip = null;
@@ -11,7 +11,7 @@ async function loadOutlook() {
   return ol;
 }
 const pct = v => (v == null ? "–" : `${Math.round(v * 100)} %`);
-const sign = v => (v == null ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : "±"}${Math.abs(v).toFixed(1)}`);
+const sign = v => (v == null ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : "±"}${Math.abs(v).toFixed(1).replace(".", ",")}`);
 const dLabel = d => { const t = Date.parse(d + "T12:00:00Z"); return `${fmtWd(t)} ${fmtDM(t)}`; };
 
 /* ---------- what the drivers mean ---------- */
@@ -47,7 +47,7 @@ function indexText(ix, kind) {
     : (phase === "positiv" ? "Kalte Luft bleibt in der Arktis, eher mild in Mitteleuropa."
       : phase === "negativ" ? "Kalte Luft fließt nach Süden: Kaltlufteinbrüche in Mitteleuropa wahrscheinlicher."
       : "Kein klares Signal.");
-  return { name: `${phase} in Woche 2`, value: sign(now).replace(/\.(\d)$/, ",$1"), sub: `jetzt, Mittel Tag 8–15: ${sign(m)}`, alps };
+  return { name: `${phase} in Woche 2`, value: sign(now), sub: `jetzt, Mittel Tag 8–15: ${sign(m)}`, alps, phase };
 }
 
 // Small chart: observed (solid) and ensemble forecast (line with 10–90 % band)
@@ -80,8 +80,9 @@ export async function renderOutlookPage(ctx) {
   catch { $("olDrivers").innerHTML = `<p class="note">Die Ausblicksdaten werden gerade erstellt. Sie stehen nach dem nächsten Lauf auf GitHub bereit (alle 6 Stunden).</p>`; return; }
   const regions = ol.regions;
   if (!region || !regions.some(r => r.id === region)) {
+    const saved = store.get("olRegion", null);
     const counts = {}; ctx.watched().forEach(c => { const r = ol.camRegion[c.id]; if (r) counts[r] = (counts[r] || 0) + 1; });
-    region = Object.entries(counts).sort((a, b) => b[1] - a[1])[0]?.[0] || regions[0].id;
+    region = regions.some(r => r.id === saved) ? saved : Object.entries(counts).sort((a, b) => b[1] - a[1])[0]?.[0] || regions[0].id;
   }
   $("olRegion").innerHTML = regions.map(r => `<option value="${r.id}" ${r.id === region ? "selected" : ""}>${esc(r.name)}</option>`).join("");
   if (!$("tripFrom").value) {
@@ -144,7 +145,10 @@ async function renderTrip(ctx) {
     const k = plan ? plan.days.indexOf(d) : -1;
     const wk = ens?.weeks.find(w => d >= w.from && d <= w.to);
     const c = clim?.days[Math.min(365, doy(d))];
-    if (k >= 0) { snow += plan.snow[k] || 0; src.add("Wettermodelle"); if ((plan.snow[k] || 0) >= 10) pAny10 = 0; }
+    if (k >= 0) {
+      snow += plan.snow[k] || 0; src.add("Wettermodelle"); if ((plan.snow[k] || 0) >= 10) pAny10 = 0;
+      const tx = plan.byModel.best_match.tmax[k]; if (tx != null) { thaw += tx > 2 ? 1 : 0; climDays++; }
+    }
     else if (wk) { snow += wk.med / 7; src.add("Ensemble"); pAny10 *= Math.pow(1 - wk.p10, 1 / 7); }
     else if (c) {
       const m = sea?.months.find(x => d.startsWith(x.month)), f = m?.snowPct ? m.snowPct / 100 : 1;
@@ -155,26 +159,37 @@ async function renderTrip(ctx) {
 
   // current base and conditions from the region's cams
   const base = cams.map(c => ({ c, s: ctx.stationFor(c) })).filter(x => x.s).sort((a, b) => b.s.hs - a.s.hs)[0];
-  let cond = [];
-  if (cams.length && lead < 8) {
-    try { const h = await fetchHistory(cams[0], 3); cond = snowConditions(dailyWeather(h)).filter(x => days.includes(x.d)); } catch {}
+  let cond = [], modelDepth = null;
+  if (cams.length) {
+    try {
+      const h = await fetchHistory(cams[0], 3), dw = dailyWeather(h);
+      modelDepth = dw.find(x => x.d === today)?.depth ?? null;
+      if (lead < 8) cond = snowConditions(dw).filter(x => days.includes(x.d));
+    } catch {}
   }
+  // which large-scale driver matters for these dates
+  const nao = ol.nao && indexText(ol.nao, "NAO"), vx = ol.vortex && vortexText(ol.vortex), en = ol.enso && ensoText(ol.enso);
+  const driver = lead <= 15 && nao ? `NAO in den nächsten zwei Wochen ${nao.phase}: ${nao.alps}`
+    : lead <= 45 && vx ? `Polarwirbel ${vx.name}: ${vx.alps}`
+    : en ? `Für so weit voraus zählt vor allem der ${en.name}: ${en.alps}` : "";
   const tone = lead > 35 ? "Weit voraus: Das ist eine Tendenz aus Saisonprognose und 30 Jahren Klimadaten, keine Wettervorhersage."
     : lead > 7 ? "In Reichweite des Ensembles: Chancen sind belastbar, genaue Mengen noch nicht."
     : "Nah genug für die Wettermodelle.";
-  el.innerHTML = `<p class="olead">${esc(r.name)}, ${dLabel(from)} bis ${dLabel(to)}: ${days.length} Tage, ${lead > 0 ? `in ${lead} Tagen` : "jetzt"}. ${tone}</p>
+  const when = lead > 1 ? `in ${lead} Tagen` : lead === 1 ? "ab morgen" : lead === 0 ? "ab heute" : "läuft schon";
+  el.innerHTML = `<p class="olead">${esc(r.name)}, ${dLabel(from)} bis ${dLabel(to)}: ${days.length} Tage, ${when}. ${tone}</p>
     <dl class="figs">
       <div class="${snow >= 20 ? "hot" : ""}"><dt>Neuschnee während deines Aufenthalts</dt><dd>${f0(snow)} cm<span>${[...src].join(", ")} · auf ${ol.elev} m</span></dd></div>
       <div><dt>Chance auf einen Pulvertag</dt><dd>${pct(pPowder)}<span>mindestens ein Tag mit 10 cm+ Neuschnee</span></dd></div>
-      <div><dt>Tauwetter-Tage</dt><dd>${climDays ? pct(thaw / climDays) : "–"}<span>${climDays ? "Anteil Tage über +2 °C im Klimamittel" : "erst aus dem Klimamittel abschätzbar"}</span></dd></div>
-      <div><dt>Schneelage jetzt</dt><dd>${base ? `${f0(base.s.hs)} cm` : "–"}<span>${base ? `gemessen, Station ${esc(base.s.name)} (${base.s.elev} m)` : "keine Messstation in der Nähe"}</span></dd></div>
+      <div><dt>Tauwetter-Tage</dt><dd>${climDays ? pct(thaw / climDays) : "–"}<span>Tage über +2 °C${climDays ? "" : ", noch nicht abschätzbar"}</span></dd></div>
+      <div><dt>Schneelage jetzt</dt><dd>${base ? `${f0(base.s.hs)} cm` : modelDepth != null ? `${f0(modelDepth)} cm` : "–"}<span>${base ? `gemessen, Station ${esc(base.s.name)} (${base.s.elev} m)` : modelDepth != null ? `Modell, auf Höhe der Cam ${esc(cams[0].name)} (keine Messstation in der Nähe)` : "keine Daten"}</span></dd></div>
     </dl>
     ${cond.length ? `<h3 class="sub">Erwarteter Schneezustand</h3><div class="conds">${cond.map(x => `<div class="cnd ${x.type}"><b>${dLabel(x.d)}</b><span>${x.label}</span><small>${esc(x.why)}</small></div>`).join("")}</div>` : ""}
-    <p class="note">Großwetterlage dazu: siehe unten. Die Werte gelten für ${ol.elev} m. Gletscher und Gipfel bekommen meist mehr, Täler weniger.</p>`;
+    ${driver ? `<p class="drvnote"><b>Großwetterlage:</b> ${driver}</p>` : ""}
+    <p class="note">Die Werte gelten für ${ol.elev} m. Gletscher und Gipfel bekommen meist mehr, Täler weniger.</p>`;
 }
 
 export function initOutlookPage(ctx) {
-  $("olRegion").addEventListener("change", e => { region = e.target.value; renderRegion(); renderTrip(ctx); });
+  $("olRegion").addEventListener("change", e => { region = e.target.value; store.set("olRegion", region); renderRegion(); renderTrip(ctx); });
   ["tripFrom", "tripTo"].forEach(id => $(id).addEventListener("change", () => renderTrip(ctx)));
 }
 
