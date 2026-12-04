@@ -261,6 +261,32 @@ h2 .mute, h2 .seg { font-weight: 400; }
 .orow .days i { font-style: normal; font-size: 11px; height: 26px; display: grid; place-items: center; font-variant-numeric: tabular-nums;
   background: color-mix(in srgb, var(--accent) calc(var(--h) * 70%), var(--faint)); color: var(--ink); }
 
+/* outlook */
+.tripin { display: inline-flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; font-weight: 400; }
+.tripin input, .tripin select { font: inherit; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; padding: 2px 0; }
+.drivers { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 26px var(--gutter); margin: 18px 0 0; }
+.drv { border-top: 1px solid var(--ink); padding-top: 8px; min-width: 0; }
+.drv dt { font-size: 12px; color: var(--mute); }
+.drv dd { margin: 4px 0 0; display: grid; gap: 2px; }
+.drv dd b { font-size: 34px; font-weight: 500; letter-spacing: -.01em; line-height: 1; font-variant-numeric: tabular-nums; }
+.drv .dname { font-weight: 500; } .drv.hot .dname, .drv.hot b { color: var(--accent); }
+.drv .dsub { font-size: 12px; color: var(--mute); }
+.drv p { font-size: 13px; line-height: 1.4; margin: 6px 0 0; max-width: 46ch; }
+.ichart { width: 100%; height: 64px; display: block; margin-top: 8px; }
+.ptab.wk td { font-size: 14px; } .ptab.wk td b { display: inline; font-size: 16px; }
+.pbar, .spct { display: inline-block; width: 60px; height: 5px; background: var(--rule); vertical-align: middle; margin-right: 8px; position: relative; }
+.pbar i, .spct i { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
+.spct { width: 110px; } .spct i.down { background: var(--mute); } .spct em { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--ink); }
+td.warm { color: #c2410c; } td.cold { color: var(--accent); }
+h3.sub { font-size: 13px; font-weight: 600; margin: 24px 0 0; }
+.conds { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 2px; margin-top: 12px; }
+.cnd { background: var(--faint); padding: 10px 10px 9px; display: grid; gap: 3px; align-content: start; border-top: 3px solid var(--rule); }
+.cnd b { font-size: 12px; font-weight: 500; color: var(--mute); } .cnd.now b { color: var(--ink); }
+.cnd span { font-weight: 500; font-size: 14px; line-height: 1.2; }
+.cnd small { font-size: 11px; color: var(--mute); line-height: 1.3; }
+.cnd.powder, .cnd.fresh { border-top-color: var(--accent); } .cnd.wind, .cnd.windpacked { border-top-color: color-mix(in srgb, var(--accent) 50%, var(--mute)); }
+.cnd.icy, .cnd.crust { border-top-color: var(--ink); } .cnd.slush, .cnd.wet { border-top-color: #c2410c; } .cnd.firn { border-top-color: #e0a100; }
+
 /* iPhone widget page */
 .wsteps { list-style: none; counter-reset: s; padding: 0; margin: 14px 0 0; display: grid; gap: 0; max-width: 820px; }
 .wsteps li { counter-increment: s; display: grid; grid-template-columns: 2.2em 13em minmax(0, 1fr); gap: var(--gutter); padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
@@ -397,6 +423,7 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
     <nav role="tablist">
       <button role="tab" id="tabWatch" aria-selected="true">Übersicht</button>
       <button role="tab" id="tabPlan" aria-selected="false">Planen</button>
+      <button role="tab" id="tabOutlook" aria-selected="false">Ausblick</button>
       <button role="tab" id="tabMap" aria-selected="false">Karte</button>
       <button role="tab" id="tabSeason" aria-selected="false">Saison</button>
       <button role="tab" id="tabAll" aria-selected="false">Alle Cams</button>
@@ -483,6 +510,23 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
     <div class="log" id="log"></div>
   </section>
 
+  <!-- Outlook -->
+  <section id="viewOutlook" hidden>
+    <div class="camhead grid12"><h1>Ausblick</h1>
+      <div class="meta"><span>Urlaubs-Check, Großwetterlage und Saisonprognose</span><span id="olUpdated"></span></div></div>
+    <h2>Urlaubs-Check <span class="seg tripin">
+      <select id="olRegion" aria-label="Gebiet"></select>
+      <label>von <input type="date" id="tripFrom"></label><label>bis <input type="date" id="tripTo"></label></span></h2>
+    <div id="tripOut"></div>
+    <h2>Großwetterlage <span class="mute">was die nächsten Wochen prägt</span></h2>
+    <dl class="drivers" id="olDrivers"></dl>
+    <p class="note">Schwarz: gemessen, blau: Prognose mit Spanne der Ensemble-Läufe. Quellen: NOAA CPC (El Niño, AO, NAO), GFS über Open-Meteo (Polarwirbel). Die Einordnung beschreibt typische Zusammenhänge, keine Gewissheiten.</p>
+    <h2>Nächste 5 Wochen <span class="mute">Ensemble, Region oben</span></h2>
+    <div id="olWeeks"></div>
+    <h2>Saison <span class="mute">Monate im Vergleich zum Mittel</span></h2>
+    <div id="olSeason"></div>
+  </section>
+
   <!-- iPhone widget -->
   <section id="viewWidget" hidden>
     <div class="camhead grid12"><h1>iPhone-Widget</h1>
@@ -562,6 +606,8 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 
     <dl class="figs" id="figs"></dl>
     <dl class="figs" id="figs2"></dl>
+    <h2>Schneezustand <span class="mute">aus dem Wetter abgeleitet</span></h2>
+    <div id="cond"><p class="note">Wird geladen …</p></div>
     <h2>Prognose nach Modell <span class="mute">7 Tage</span></h2>
     <div id="models"></div>
   </section>
@@ -577,6 +623,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mwyre1z6"></script>
+<script type="module" src="app.js?v=mx8xkwy1"></script>
 </body>
 </html>

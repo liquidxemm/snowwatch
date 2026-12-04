@@ -77,9 +77,9 @@ export async function fetchWeather(cams, fetchImpl = fetch) {
 export async function fetchHistory(cam, pastDays = 7, fetchImpl = fetch) {
   const q = new URLSearchParams({
     latitude: cam.lat, longitude: cam.lon, elevation: cam.elev,
-    hourly: "snowfall,temperature_2m,snow_depth,weather_code,freezing_level_height,relative_humidity_2m,precipitation,cloud_cover_low,visibility",
+    hourly: "snowfall,temperature_2m,snow_depth,weather_code,freezing_level_height,relative_humidity_2m,precipitation,cloud_cover_low,visibility,wind_gusts_10m,shortwave_radiation",
     models: HOURLY_MODELS.join(","),
-    past_days: String(pastDays), forecast_days: "2", timezone: "GMT",
+    past_days: String(pastDays), forecast_days: "7", timezone: "GMT",
   });
   const j = await withRetry(async () => {
     const r = await fetchImpl("https://api.open-meteo.com/v1/forecast?" + q);
@@ -96,7 +96,59 @@ export async function fetchHistory(cam, pastDays = 7, fetchImpl = fetch) {
     frz: pick(j.hourly, "freezing_level_height") || [],
     rh: h.relative_humidity_2m, precip: h.precipitation, cloudLow: h.cloud_cover_low,
     vis: pick(j.hourly, "visibility") || [],
+    gust: pick(j.hourly, "wind_gusts_10m") || [], rad: pick(j.hourly, "shortwave_radiation") || [],
   };
+}
+
+// ---------- Snow condition and snowmaking ----------
+// Wet-bulb temperature (Stull 2011). Snow cannons need about −2.5 °C or colder.
+export const wetBulb = (T, rh) => T * Math.atan(0.151977 * Math.sqrt(rh + 8.313659)) + Math.atan(T + rh) - Math.atan(rh - 1.676331)
+  + 0.00391838 * rh ** 1.5 * Math.atan(0.023101 * rh) - 4.686035;
+const viennaDay = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Vienna" });
+const viennaHour = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Vienna", hour: "2-digit", hourCycle: "h23" });
+
+// Daily summary of the hourly history (local days): new snow, rain, min/max temperature, gusts, sunshine, snowmaking hours.
+export function dailyWeather(h) {
+  const days = new Map();
+  h.t.forEach((t, i) => {
+    const key = viennaDay.format(new Date(t)), hr = +viennaHour.format(new Date(t));
+    if (!days.has(key)) days.set(key, { d: key, snow: 0, rain: 0, tmax: -99, tmin: 99, gust: 0, rad: 0, mkHours: 0, depth: null, n: 0 });
+    const d = days.get(key), T = h.temp[i], snow = h.snow[i] || 0, pr = h.precip?.[i] || 0;
+    d.n++;
+    d.snow += snow;
+    if (T != null) { d.tmax = Math.max(d.tmax, T); d.tmin = Math.min(d.tmin, T); }
+    if (pr > 0 && T != null && T > 0.5) d.rain += Math.max(0, pr - snow / 7);   // liquid part (snow ~7 cm per mm water)
+    d.gust = Math.max(d.gust, h.gust?.[i] || 0);
+    d.rad += (h.rad?.[i] || 0) / 1000;                                          // kWh/m²
+    // snowmaking runs mostly at night
+    if ((hr >= 18 || hr < 8) && T != null && h.rh?.[i] != null && wetBulb(T, h.rh[i]) <= -2.5) d.mkHours++;
+    if (hr === 12 && h.depth?.[i] != null) d.depth = h.depth[i];
+  });
+  return [...days.values()].filter(d => d.n >= 12);
+}
+
+// Classify the snow surface for each day from the weather before it. Rule-based, so every label has a reason.
+export function snowConditions(days) {
+  return days.map((d, i) => {
+    const p1 = days[i - 1] || {}, p2 = days[i - 2] || {};
+    const fresh = (p1.snow || 0) + (p2.snow || 0) + d.snow;
+    const rain2 = (p1.rain || 0) + d.rain;
+    const windy = Math.max(d.gust, p1.gust || 0) >= 60;
+    const sunny = d.rad >= 2.5;
+    const r = (type, label, why) => ({ ...d, type, label, why, fresh });
+    if (d.depth != null && d.depth < 3 && fresh < 3) return r("none", "Kaum Schnee", "Modell-Schneehöhe unter 3 cm");
+    if (rain2 >= 2 && d.tmin < -1 && d.rain < 1) return r("crust", "Bruchharsch, eisig", `Regen auf Schnee, danach Frost bis ${Math.round(d.tmin)} °C`);
+    if (d.rain >= 2) return r("wet", "Nass, Regen", `${Math.round(d.rain)} mm Regen`);
+    if (fresh >= 15 && d.tmax <= 0) return windy
+      ? r("wind", "Triebschnee, windgepresst", `${Math.round(fresh)} cm Neuschnee, Böen bis ${Math.round(Math.max(d.gust, p1.gust || 0))} km/h`)
+      : r("powder", "Pulver", `${Math.round(fresh)} cm Neuschnee in 2–3 Tagen, kalt (max ${Math.round(d.tmax)} °C)`);
+    if (fresh >= 5 && d.tmax <= 1) return r("fresh", "Neuschnee, griffig", `${Math.round(fresh)} cm Neuschnee`);
+    if (d.tmax >= 4 && d.tmin > -1) return r("slush", "Sulz, schwer und nass", `kein Nachtfrost, bis ${Math.round(d.tmax)} °C`);
+    if (d.tmax >= 2 && d.tmin <= -2 && sunny) return r("firn", "Firn: morgens hart, mittags weich", `Nachtfrost ${Math.round(d.tmin)} °C, tagsüber ${Math.round(d.tmax)} °C mit Sonne`);
+    if ((p1.tmax ?? -9) > 1 && d.tmin < -2) return r("icy", "Hart, morgens eisig", `gestern Plusgrade, Nacht ${Math.round(d.tmin)} °C`);
+    if (windy) return r("windpacked", "Windgepresst, harte Stellen", `Böen bis ${Math.round(d.gust)} km/h`);
+    return r("packed", "Kompakt, griffig", "älterer Schnee, kalt und trocken");
+  });
 }
 
 // Forecast models compared in the planner. Short-range models simply return null beyond their horizon.

@@ -19,6 +19,13 @@ const mean = a => { a = a.filter(v => v != null); return a.length ? a.reduce((s,
 const quant = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); return a.length ? a[Math.min(a.length - 1, Math.floor(q * a.length))] : null; };
 
 const prev = await readJson(prevPath, {});
+// Everything here changes slowly: rebuild at most every 6 hours (or when regions are still missing their climatology)
+const complete = prev.climatology && prev.regions && prev.regions.every(r => prev.climatology[r.id]);
+if (prev.updated && Date.now() - prev.updated < 6 * 3600e3 && complete && !process.env.FORCE) {
+  await writeFile(outPath, JSON.stringify(prev) + "\n");
+  console.log("outlook.json is recent, kept");
+  process.exit(0);
+}
 const { cams: catalog } = await readJson(new URL("cams.json", root), { cams: [] });
 const watch = (await readJson(new URL("watchlist.json", root), [])).map(id => catalog.find(c => c.id === id)).filter(Boolean);
 
@@ -112,23 +119,24 @@ for (const r of regions) {
   } catch (e) { console.warn("climatology", r.id, e.message); }
 }
 
-// ---------- Ensemble, 5 weeks (GFS, 31 members): weekly new snow median and chances ----------
+// ---------- Ensemble, 5 weeks (GFS 0.5°, 31 members, 35 days): weekly new snow median and chances ----------
 out.ensemble = {};
 for (const r of regions) {
   try {
-    const q = new URLSearchParams({ latitude: r.lat, longitude: r.lon, elevation: ELEV, daily: "snowfall_sum,temperature_2m_mean", models: "gfs025", forecast_days: "35", timezone: "Europe/Vienna" });
+    const q = new URLSearchParams({ latitude: r.lat, longitude: r.lon, elevation: ELEV, daily: "snowfall_sum,temperature_2m_mean", models: "gfs05", forecast_days: "35", timezone: "Europe/Vienna" });
     const d = (await get("https://ensemble-api.open-meteo.com/v1/ensemble?" + q)).daily;
     const members = Object.keys(d).filter(k => k.startsWith("snowfall_sum")).map(k => d[k]);
     const tmembers = Object.keys(d).filter(k => k.startsWith("temperature_2m_mean")).map(k => d[k]);
     const weeks = [];
     for (let w = 0; w * 7 < d.time.length; w++) {
       const a = w * 7, b = Math.min(d.time.length, a + 7);
+      if (!tmembers.some(m => m.slice(a, b).some(v => v != null))) break;   // beyond the model's range
       const sums = members.map(m => m.slice(a, b).reduce((s, v) => s + (v || 0), 0));
       const temps = tmembers.map(m => mean(m.slice(a, b)));
       weeks.push({ from: d.time[a], to: d.time[b - 1], med: round(quant(sums, .5)), lo: round(quant(sums, .1)), hi: round(quant(sums, .9)),
         p10: round(sums.filter(v => v >= 10).length / sums.length, 2), p30: round(sums.filter(v => v >= 30).length / sums.length, 2), t: round(mean(temps)) });
     }
-    out.ensemble[r.id] = { members: members.length, weeks };
+    out.ensemble[r.id] = { model: "GFS-Ensemble", members: members.length, weeks };
   } catch (e) { console.warn("ensemble", r.id, e.message); if (prev.ensemble?.[r.id]) out.ensemble[r.id] = prev.ensemble[r.id]; }
 }
 

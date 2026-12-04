@@ -1,12 +1,13 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mwyre1z6";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mwyre1z6";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mwyre1z6";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mwyre1z6";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mwyre1z6";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mwyre1z6";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mwyre1z6";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mwyre1z6";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mwyre1z6";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mx8xkwy1";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mx8xkwy1";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mx8xkwy1";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mx8xkwy1";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mx8xkwy1";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mx8xkwy1";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mx8xkwy1";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mx8xkwy1";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mx8xkwy1";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mx8xkwy1";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -194,8 +195,10 @@ async function openCam(id) {
   setMode(hasArchive(c) ? cv.mode : "tl");
   $("play").hidden = !hasArchive(c);
   renderModels(c);
+  $("cond").innerHTML = `<p class="note">Wird geladen …</p>`;
   cv.hist = await loadHistory(c);
   if (cv.cam !== c) return;
+  $("cond").innerHTML = conditionStrip(cv.hist) || `<p class="note">Wetterdaten gerade nicht verfügbar.</p>`;
   cv.after = Date.now(); cv.beforeInfo = cv.afterInfo = cv.clearBefore = null;
   const ev = cv.hist && snowEventStart(cv.hist, Date.now());
   cv.before = ev ? lastDaylight(ev) : Date.now() - 24 * H; cv.beforeKey = ev ? "event" : "24";
@@ -529,8 +532,8 @@ async function refresh() {
 }
 
 /* ---------- navigation ---------- */
-const VIEWS = { widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
-const TABS = { widget: "tabWidget", watch: "tabWatch", all: "tabAll", plan: "tabPlan", map: "tabMap", season: "tabSeason", event: "tabSeason" };
+const VIEWS = { outlook: "viewOutlook", widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
+const TABS = { outlook: "tabOutlook", widget: "tabWidget", watch: "tabWatch", all: "tabAll", plan: "tabPlan", map: "tabMap", season: "tabSeason", event: "tabSeason" };
 function showView(v) {
   for (const [k, id] of Object.entries(VIEWS)) $(id).hidden = k !== v;
   for (const [k, id] of Object.entries(TABS)) if (k !== "event") $(id).setAttribute("aria-selected", TABS[v] === id);
@@ -539,6 +542,7 @@ function showView(v) {
 function route() {
   const id = decodeURIComponent(location.hash.slice(1));
   if (id === "alle") { showView("all"); renderCatalog(); }
+  else if (id === "ausblick") { showView("outlook"); renderOutlookPage(ctx); }
   else if (id === "widget") { showView("widget"); renderWidgetPage(); }
   else if (id === "planen") { showView("plan"); renderPlanner(ctx); }
   else if (id === "karte") { showView("map"); renderMap(ctx); }
@@ -553,6 +557,8 @@ $("home").onclick = () => { location.hash = ""; };
 $("tabAll").onclick = () => { location.hash = "alle"; };
 $("tabPlan").onclick = () => { location.hash = "planen"; };
 $("tabWidget").onclick = () => { location.hash = "widget"; };
+$("tabOutlook").onclick = () => { location.hash = "ausblick"; };
+initOutlookPage(ctx);
 initWidgetPage();
 $("tabMap").onclick = () => { location.hash = "karte"; };
 $("tabSeason").onclick = () => { location.hash = "saison"; };
