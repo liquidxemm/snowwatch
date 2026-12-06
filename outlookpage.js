@@ -1,7 +1,7 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions } from "./snow.js?v=mx8xqzl6";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mx8xqzl6";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions } from "./snow.js?v=mxb5kmz6";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxb5kmz6";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 let ol = null, region = null, trip = null;
@@ -127,12 +127,36 @@ function renderRegion() {
 
 /* ---------- trip check ---------- */
 
+// Date pickers (iOS especially) keep the year of the other field, which silently turns a week into a year.
+// A stay longer than 45 days is treated as a year mix-up; a new start date moves the end along.
+const MAX_STAY = 45;
+const addDays = (d, n) => new Date(Date.parse(d + "T12:00:00Z") + n * DAY).toISOString().slice(0, 10);
+const spanDays = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / DAY);
+function fixTripDates(changed) {
+  let from = $("tripFrom").value, to = $("tripTo").value;
+  if (!from || !to) return;
+  if (changed === "tripFrom") {
+    if (to < from || spanDays(from, to) > MAX_STAY) {
+      const sameYear = to.slice(0, 4) !== from.slice(0, 4) ? from.slice(0, 4) + to.slice(4) : null;
+      to = sameYear && sameYear >= from && spanDays(from, sameYear) <= MAX_STAY ? sameYear : addDays(from, 7);
+    }
+  } else if (to < from || spanDays(from, to) > MAX_STAY) {
+    const sameYear = from.slice(0, 4) !== to.slice(0, 4) ? to.slice(0, 4) + from.slice(4) : null;
+    from = sameYear && sameYear <= to && spanDays(sameYear, to) <= MAX_STAY ? sameYear : addDays(to, -7);
+  }
+  $("tripFrom").value = from; $("tripTo").value = to;
+}
+
 async function renderTrip(ctx) {
   const from = $("tripFrom").value, to = $("tripTo").value;
   const el = $("tripOut");
   if (!from || !to || to < from) { el.innerHTML = `<p class="note">Bitte An- und Abreise wählen.</p>`; return; }
+  if (spanDays(from, to) > MAX_STAY) { el.innerHTML = `<p class="note">Der Zeitraum ist länger als ${MAX_STAY} Tage. Bitte das Jahr bei An- und Abreise prüfen.</p>`; return; }
+  if (to < dayKey(Date.now())) { el.innerHTML = `<p class="note">Dieser Zeitraum liegt in der Vergangenheit.</p>`; return; }
   const r = ol.regions.find(x => x.id === region);
-  const days = []; for (let t = Date.parse(from + "T12:00:00Z"); t <= Date.parse(to + "T12:00:00Z"); t += DAY) days.push(new Date(t).toISOString().slice(0, 10));
+  // days already past do not count
+  const start = from < dayKey(Date.now()) ? dayKey(Date.now()) : from;
+  const days = []; for (let t = Date.parse(start + "T12:00:00Z"); t <= Date.parse(to + "T12:00:00Z"); t += DAY) days.push(new Date(t).toISOString().slice(0, 10));
   const today = dayKey(Date.now()), lead = Math.round((Date.parse(from) - Date.parse(today)) / DAY);
   const cams = ctx.watched().filter(c => ol.camRegion[c.id] === region);
   const clim = ol.climatology?.[region], ens = ol.ensemble?.[region], sea = ol.seasonal?.[region];
@@ -176,7 +200,7 @@ async function renderTrip(ctx) {
     : lead > 7 ? "In Reichweite des Ensembles: Chancen sind belastbar, genaue Mengen noch nicht."
     : "Nah genug für die Wettermodelle.";
   const when = lead > 1 ? `in ${lead} Tagen` : lead === 1 ? "ab morgen" : lead === 0 ? "ab heute" : "läuft schon";
-  el.innerHTML = `<p class="olead">${esc(r.name)}, ${dLabel(from)} bis ${dLabel(to)}: ${days.length} Tage, ${when}. ${tone}</p>
+  el.innerHTML = `<p class="olead">${esc(r.name)}, ${dLabel(from)} bis ${dLabel(to)}: ${lead < 0 ? `noch ${days.length} Tage` : `${days.length} Tage, ${when}`}. ${tone}</p>
     <dl class="figs">
       <div class="${snow >= 20 ? "hot" : ""}"><dt>Neuschnee während deines Aufenthalts</dt><dd>${f0(snow)} cm<span>${[...src].join(", ")} · auf ${ol.elev} m</span></dd></div>
       <div><dt>Chance auf einen Pulvertag</dt><dd>${pct(pPowder)}<span>mindestens ein Tag mit 10 cm+ Neuschnee</span></dd></div>
@@ -190,7 +214,7 @@ async function renderTrip(ctx) {
 
 export function initOutlookPage(ctx) {
   $("olRegion").addEventListener("change", e => { region = e.target.value; store.set("olRegion", region); renderRegion(); renderTrip(ctx); });
-  ["tripFrom", "tripTo"].forEach(id => $(id).addEventListener("change", () => renderTrip(ctx)));
+  ["tripFrom", "tripTo"].forEach(id => $(id).addEventListener("change", () => { fixTripDates(id); renderTrip(ctx); }));
 }
 
 /* ---------- snow condition strip for the cam view ---------- */
