@@ -1,10 +1,15 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions } from "./snow.js?v=mxb5kmz6";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxb5kmz6";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxb5v3vk";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxb5v3vk";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
-let ol = null, region = null, trip = null;
+const CLIMATE_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/climate.json";
+let ol = null, region = null, trip = null, climateP = null;
+const loadClimate = () => (climateP ||= fetch(CLIMATE_URL + "?t=" + Math.floor(Date.now() / 6 / 3600e3)).then(r => r.json()).then(j => j.regions || {}).catch(() => ({})));
+const qtl = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); return a.length ? a[Math.min(a.length - 1, Math.floor(q * (a.length - 1) + .5))] : null; };
+// days since 1 October of the winter a date belongs to
+const seasonOff = d => { const y = +d.slice(0, 4), m = +d.slice(5, 7), sy = m >= 10 ? y : y - 1; return Math.round((Date.parse(d + "T12:00:00Z") - Date.parse(`${sy}-10-01T12:00:00Z`)) / DAY); };
 
 async function loadOutlook() {
   if (!ol) ol = await fetch(OUTLOOK_URL + "?t=" + Math.floor(Date.now() / 1800e3)).then(r => r.json());
@@ -200,16 +205,81 @@ async function renderTrip(ctx) {
     : lead > 7 ? "In Reichweite des Ensembles: Chancen sind belastbar, genaue Mengen noch nicht."
     : "Nah genug für die Wettermodelle.";
   const when = lead > 1 ? `in ${lead} Tagen` : lead === 1 ? "ab morgen" : lead === 0 ? "ab heute" : "läuft schon";
+
+  // ---- snowpack until the trip: today's depth, then the weather of 29 past winters (models for the first days) ----
+  const nowDepth = base ? base.s.hs : modelDepth;
+  const winters = (await loadClimate())[region]?.winters;
+  let pack = null;
+  if (winters && nowDepth != null && seasonOff(to) < 243) {
+    const o0 = seasonOff(today), oA = seasonOff(start), oE = seasonOff(to);
+    const factor = k => {   // seasonal forecast scales snowfall by month
+      const d = new Date(Date.parse(today + "T12:00:00Z") + (k - o0) * DAY).toISOString().slice(0, 7);
+      const m = sea?.months.find(x => x.month === d); return m?.snowPct ? Math.min(1.5, Math.max(.5, m.snowPct / 100)) : 1;
+    };
+    let sc = snowScenarios(winters, nowDepth, o0, oE, factor);
+    // where the weather models reach, every scenario uses the forecast instead of history
+    if (plan) {
+      const pd = plan.days.filter(d => d >= today && d <= to);
+      if (pd.length) sc = sc.map(x => {
+        let st = packFromDepth(nowDepth); const depth = [], snow = [], tmean = [];
+        for (let k = 0; k <= oE - o0; k++) {
+          const d = new Date(Date.parse(today + "T12:00:00Z") + k * DAY).toISOString().slice(0, 10), j = plan.days.indexOf(d);
+          const b = plan.byModel.best_match;
+          const sn = j >= 0 ? plan.snow[j] || 0 : x.snow[k], t = j >= 0 && b.tmax[j] != null ? (b.tmax[j] + b.tmin[j]) / 2 : x.tmean[k];
+          st = packStep(st, sn, t); depth.push(packDepth(st)); snow.push(sn); tmean.push(t);
+        }
+        return { y: x.y, depth, snow, tmean };
+      });
+    }
+    const normal = snowScenarios(winters, 0, 0, oE);          // every winter from 1 October, no snow at the start
+    const at = (arr, off) => arr.map(x => x.depth[off - (arr === normal ? 0 : o0)]);
+    const arrive = at(sc, oA), normArrive = normal.map(x => x.depth[oA]), normNow = normal.map(x => x.depth[o0]);
+    const stay = sc.map(x => x.snow.slice(oA - o0, oE - o0 + 1));
+    pack = {
+      med: qtl(arrive, .5), lo: qtl(arrive, .1), hi: qtl(arrive, .9), normal: qtl(normArrive, .5), normalNow: qtl(normNow, .5),
+      stayMed: qtl(stay.map(a => a.reduce((s, v) => s + v, 0)), .5), stayP: stay.filter(a => a.some(v => v >= 10)).length / stay.length,
+      thaw: sc.map(x => x.tmean.slice(oA - o0, oE - o0 + 1)).flat().filter(v => v != null && v > 0).length / Math.max(1, (oE - oA + 1) * sc.length),
+      n: sc.length, chart: { sc, normal, o0, oA, oE },
+    };
+    // beyond the ensemble the scenarios are the better estimate for the stay itself
+    if (lead > 35) { snow = pack.stayMed; pAny10 = 1 - pack.stayP; src = new Set(["29 Wetterjahre, Saisonprognose"]); thaw = pack.thaw; climDays = 1; }
+  }
+  const pPowderFinal = 1 - pAny10;
   el.innerHTML = `<p class="olead">${esc(r.name)}, ${dLabel(from)} bis ${dLabel(to)}: ${lead < 0 ? `noch ${days.length} Tage` : `${days.length} Tage, ${when}`}. ${tone}</p>
+    ${pack ? `<dl class="figs pack">
+      <div class="hot"><dt>Schneehöhe bei Anreise</dt><dd>${f0(pack.med)} cm<span>Spanne ${f0(pack.lo)}–${f0(pack.hi)} cm, aus ${pack.n} Wetterjahren ab heutiger Schneelage</span></dd></div>
+      <div><dt>Normal um diese Zeit</dt><dd>${f0(pack.normal)} cm<span>Mittel 1991–2020, ${f0(pack.med - pack.normal) > 0 ? "+" : ""}${f0(pack.med - pack.normal)} cm im Vergleich</span></dd></div>
+      <div><dt>Saison bisher</dt><dd>${pack.normalNow > 5 ? `${Math.round(nowDepth / pack.normalNow * 100)} %` : "–"}<span>jetzt ${f0(nowDepth)} cm, normal wären ${f0(pack.normalNow)} cm</span></dd></div>
+    </dl>
+    <div class="packchart">${packChart(pack.chart, today)}</div>` : ""}
     <dl class="figs">
       <div class="${snow >= 20 ? "hot" : ""}"><dt>Neuschnee während deines Aufenthalts</dt><dd>${f0(snow)} cm<span>${[...src].join(", ")} · auf ${ol.elev} m</span></dd></div>
-      <div><dt>Chance auf einen Pulvertag</dt><dd>${pct(pPowder)}<span>mindestens ein Tag mit 10 cm+ Neuschnee</span></dd></div>
+      <div><dt>Chance auf einen Pulvertag</dt><dd>${pct(pPowderFinal)}<span>mindestens ein Tag mit 10 cm+ Neuschnee</span></dd></div>
       <div><dt>Tauwetter-Tage</dt><dd>${climDays ? pct(thaw / climDays) : "–"}<span>Tage über +2 °C${climDays ? "" : ", noch nicht abschätzbar"}</span></dd></div>
       <div><dt>Schneelage jetzt</dt><dd>${base ? `${f0(base.s.hs)} cm` : modelDepth != null ? `${f0(modelDepth)} cm` : "–"}<span>${base ? `gemessen, Station ${esc(base.s.name)} (${base.s.elev} m)` : modelDepth != null ? `Modell, auf Höhe der Cam ${esc(cams[0].name)} (keine Messstation in der Nähe)` : "keine Daten"}</span></dd></div>
     </dl>
     ${cond.length ? `<h3 class="sub">Erwarteter Schneezustand</h3><div class="conds">${cond.map(x => `<div class="cnd ${x.type}"><b>${dLabel(x.d)}</b><span>${x.label}</span><small>${esc(x.why)}</small></div>`).join("")}</div>` : ""}
     ${driver ? `<p class="drvnote"><b>Großwetterlage:</b> ${driver}</p>` : ""}
-    <p class="note">Die Werte gelten für ${ol.elev} m. Gletscher und Gipfel bekommen meist mehr, Täler weniger.</p>`;
+    <p class="note">Die Werte gelten für ${ol.elev} m. Gletscher und Gipfel bekommen meist mehr, Täler weniger.${pack ? ` Die Schneehöhe rechnet ein einfaches Schneedeckenmodell (Neuschnee setzt sich, Plusgrade schmelzen) mit dem Wetter aus ERA5, gestartet bei der heutigen Schneelage. Beschneiung und Pistenpräparierung sind nicht enthalten.` : ""}</p>`;
+}
+
+// Snow depth from today to the end of the stay: 10–90 % band and median of the scenarios, normal as dashed line, stay shaded
+function packChart(c, today) {
+  const n = c.oE - c.o0 + 1, W = 1000, Hh = 150;
+  const days = Array.from({ length: n }, (_, k) => k);
+  const band = days.map(k => [qtl(c.sc.map(x => x.depth[k]), .1), qtl(c.sc.map(x => x.depth[k]), .5), qtl(c.sc.map(x => x.depth[k]), .9), qtl(c.normal.map(x => x.depth[c.o0 + k]), .5)]);
+  const max = Math.max(20, ...band.flatMap(b => [b[2], b[3]])) * 1.08;
+  const x = k => (k / Math.max(1, n - 1)) * W, y = v => Hh - (v / max) * Hh;
+  const a = c.oA - c.o0;
+  const ticks = []; for (let k = 0; k < n; k++) { const d = new Date(Date.parse(today + "T12:00:00Z") + k * DAY); if (d.getUTCDate() === 1 || k === 0) ticks.push([k, k === 0 ? "heute" : d.toLocaleDateString("de-AT", { month: "short", timeZone: "UTC" })]); }
+  return `<svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" class="pchart" role="img" aria-label="Erwartete Schneehöhe bis zur Abreise">
+      <rect x="${x(a)}" y="0" width="${Math.max(2, x(n - 1) - x(a))}" height="${Hh}" fill="var(--faint)"/>
+      <polygon points="${band.map((b, k) => `${x(k).toFixed(1)},${y(b[2]).toFixed(1)}`).join(" ")} ${band.slice().reverse().map((b, i) => `${x(n - 1 - i).toFixed(1)},${y(b[0]).toFixed(1)}`).join(" ")}" fill="color-mix(in srgb, var(--accent) 20%, transparent)"/>
+      <polyline fill="none" stroke="var(--mute)" stroke-dasharray="5 4" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${band.map((b, k) => `${x(k).toFixed(1)},${y(b[3]).toFixed(1)}`).join(" ")}"/>
+      <polyline fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke" points="${band.map((b, k) => `${x(k).toFixed(1)},${y(b[1]).toFixed(1)}`).join(" ")}"/>
+    </svg>
+    <div class="paxis">${ticks.map(([k, l]) => `<span style="left:${(x(k) / W * 100).toFixed(2)}%">${l}</span>`).join("")}<span class="pmax">${Math.round(max / 1.08)} cm</span></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>erwartet (Median)</span><span><i style="background:color-mix(in srgb, var(--accent) 20%, transparent)"></i>Spanne 10–90 %</span><span><i style="background:none;border-top:1.5px dashed var(--mute);height:0;vertical-align:3px"></i>normal</span><span><i style="background:var(--faint);box-shadow:inset 0 0 0 1px var(--rule)"></i>dein Aufenthalt</span></div>`;
 }
 
 export function initOutlookPage(ctx) {

@@ -151,6 +151,40 @@ export function snowConditions(days) {
   });
 }
 
+// ---------- Snowpack scenarios ----------
+// Two-layer snowpack on daily weather: fresh snow (about 120 kg/m³) settles into old snow (about 320 kg/m³)
+// at 15 % a day; days with a mean above 0 °C melt 4 mm water per °C (degree-day method), fresh snow first.
+// Open-Meteo snowfall is 0.7 cm per mm of water.
+const RHO_FRESH = 120, RHO_OLD = 320, SETTLE = 0.15, DDF = 4;
+export const packDepth = st => st.fresh * 100 / RHO_FRESH + st.old * 100 / RHO_OLD;
+export const packFromDepth = cm => ({ fresh: 0, old: Math.max(0, cm) * RHO_OLD / 100 });
+export function packStep(st, snowCm, tmean) {
+  let fresh = st.fresh + (snowCm || 0) / 0.7, old = st.old;
+  if (tmean != null && tmean > 0) {
+    let melt = DDF * tmean;
+    const a = Math.min(fresh, melt); fresh -= a; melt -= a;
+    old = Math.max(0, old - melt);
+  }
+  const moved = fresh * SETTLE;
+  return { fresh: fresh - moved, old: old + moved };
+}
+
+// Run the snowpack through each past winter's weather between two dates (day offsets from 1 October),
+// starting from a known depth. Returns one trace of depths per winter plus the weather it used.
+// factor(offset) can scale snowfall (seasonal forecast), default 1.
+export function snowScenarios(winters, startDepth, fromOff, toOff, factor = () => 1) {
+  return winters.map(w => {
+    let st = packFromDepth(startDepth);
+    const depth = [], snow = [], tmean = [];
+    for (let k = fromOff; k <= toOff; k++) {
+      const sn = (w.snow[k] ?? 0) * factor(k), t = w.tmean[k];
+      st = packStep(st, sn, t);
+      depth.push(packDepth(st)); snow.push(sn); tmean.push(t);
+    }
+    return { y: w.y, depth, snow, tmean };
+  });
+}
+
 // Forecast models compared in the planner. Short-range models simply return null beyond their horizon.
 export const MODELS = [
   { id: "best_match", name: "Open-Meteo", note: "automatische Auswahl je Ort" },

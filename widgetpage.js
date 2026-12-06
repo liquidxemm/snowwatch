@@ -1,6 +1,6 @@
 // Widget page: setup steps for the Scriptable widget, a copy button for the script, and previews of every
 // widget at iOS sizes built from the same widget.json the phone loads (layout mirrors widgets/Snowwatch.js).
-import { $, esc } from "./util.js?v=mxb5kmz6";
+import { $, esc } from "./util.js?v=mxb5v3vk";
 
 const DATA_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/widget.json";
 const LEVEL_COLORS = { 1: "#ccff66", 2: "#ffff00", 3: "#ff9900", 4: "#ff0000", 5: "#ff0000" };

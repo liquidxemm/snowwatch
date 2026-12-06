@@ -1,10 +1,11 @@
 // Long-range outlook: teleconnections (ENSO, polar vortex, AO, NAO), 5-week ensemble, seasonal forecast and
 // 30-year climatology per region of the watchlist. Published as outlook.json on the data branch.
 // Climatology is expensive and does not change, so it is kept from the previous file once computed.
-// Usage: node scripts/outlook.mjs <previous outlook.json> <output outlook.json>
+// Usage: node scripts/outlook.mjs <previous outlook.json> <output outlook.json> [<previous climate.json> <output climate.json>]
+// climate.json holds the daily weather of 29 winters (Oct–May, 1991/92–2019/20) per region for the snowpack scenarios.
 import { readFile, writeFile } from "node:fs/promises";
 
-const [prevPath = "prev-outlook.json", outPath = "outlook.json"] = process.argv.slice(2);
+const [prevPath = "prev-outlook.json", outPath = "outlook.json", prevClimatePath = "prev-climate.json", climatePath = "climate.json"] = process.argv.slice(2);
 const root = new URL("../", import.meta.url);
 const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, "utf8")); } catch { return d; } };
 const UA = { headers: { "User-Agent": "snowwatch (github.com/liquidxemm/snowwatch)" } };
@@ -19,10 +20,12 @@ const mean = a => { a = a.filter(v => v != null); return a.length ? a.reduce((s,
 const quant = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); return a.length ? a[Math.min(a.length - 1, Math.floor(q * a.length))] : null; };
 
 const prev = await readJson(prevPath, {});
+const prevWinters = (await readJson(prevClimatePath, {})).regions || {};
 // Everything here changes slowly: rebuild at most every 6 hours (or when regions are still missing their climatology)
-const complete = prev.climatology && prev.regions && prev.regions.every(r => prev.climatology[r.id]);
+const complete = prev.climatology && prev.regions && prev.regions.every(r => prev.climatology[r.id] && prevWinters[r.id]);
 if (prev.updated && Date.now() - prev.updated < 6 * 3600e3 && complete && !process.env.FORCE) {
   await writeFile(outPath, JSON.stringify(prev) + "\n");
+  await writeFile(climatePath, JSON.stringify({ regions: prevWinters }) + "\n");
   console.log("outlook.json is recent, kept");
   process.exit(0);
 }
@@ -98,8 +101,14 @@ try {
 // ---------- Climatology 1991–2020 (ERA5) per region, by day of year (±7-day window). Kept once computed ----------
 const prevClim = prev.climatology || {};
 out.climatology = {};
+const winters = {};
+let fetches = 0;   // the 30-year request is heavy: at most 3 regions per run, the rest follow in later runs
 for (const r of regions) {
-  if (prevClim[r.id]) { out.climatology[r.id] = prevClim[r.id]; continue; }
+  if (prevClim[r.id] && prevWinters[r.id]) { out.climatology[r.id] = prevClim[r.id]; winters[r.id] = prevWinters[r.id]; continue; }
+  if (prevClim[r.id]) out.climatology[r.id] = prevClim[r.id];
+  if (prevWinters[r.id]) winters[r.id] = prevWinters[r.id];
+  if (fetches >= 3) continue;
+  fetches++;
   try {
     const q = new URLSearchParams({ latitude: r.lat, longitude: r.lon, elevation: ELEV, start_date: "1991-01-01", end_date: "2020-12-31",
       daily: "snowfall_sum,temperature_2m_max,temperature_2m_min", timezone: "Europe/Vienna" });
@@ -115,6 +124,18 @@ for (const r of regions) {
     }
     // [mean daily snowfall cm, share of days with 10 cm+, mean max °C, mean min °C, share of days above +2 °C]
     out.climatology[r.id] = { fields: ["snow", "p10", "tmax", "tmin", "pthaw"], days };
+    // daily weather of each winter, 1 Oct – 31 May, for the snowpack scenarios in the trip check
+    const idx = new Map(d.time.map((t, i) => [t, i]));
+    const ws = [];
+    for (let y = 1991; y <= 2019; y++) {
+      const snow = [], tmean = [];
+      for (let t = Date.parse(`${y}-10-01T00:00:00Z`); t <= Date.parse(`${y + 1}-05-31T00:00:00Z`); t += 864e5) {
+        const i = idx.get(new Date(t).toISOString().slice(0, 10));
+        snow.push(i == null ? 0 : round(d.snowfall_sum[i] || 0)); tmean.push(i == null ? null : round((d.temperature_2m_max[i] + d.temperature_2m_min[i]) / 2));
+      }
+      ws.push({ y, snow, tmean });
+    }
+    winters[r.id] = { start: "10-01", winters: ws };
     await new Promise(res => setTimeout(res, 3000));
   } catch (e) { console.warn("climatology", r.id, e.message); }
 }
@@ -170,5 +191,6 @@ for (const r of regions) {
 }
 
 await writeFile(outPath, JSON.stringify(out) + "\n");
+await writeFile(climatePath, JSON.stringify({ regions: winters }) + "\n");
 console.log(`outlook.json: ENSO ${out.enso?.latest?.anom}, AO ${out.ao?.fc?.at(-1)?.mean}, vortex ${out.vortex?.days?.at(-1)?.u} m/s, ` +
   `${Object.keys(out.climatology).length} climatologies, ${Object.keys(out.ensemble).length} ensembles, ${Object.keys(out.seasonal).length} seasonal`);

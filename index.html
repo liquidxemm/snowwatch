@@ -273,6 +273,12 @@ h2 .mute, h2 .seg { font-weight: 400; }
 .drv .dsub { font-size: 12px; color: var(--mute); }
 .drv p { font-size: 13px; line-height: 1.4; margin: 6px 0 0; max-width: 46ch; }
 .ichart { width: 100%; height: 64px; display: block; margin-top: 8px; }
+.figs.pack { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.packchart { margin-top: 18px; position: relative; }
+.pchart { width: 100%; height: 150px; display: block; border-bottom: 1px solid var(--ink); }
+.paxis { position: relative; height: 18px; font-size: 11px; color: var(--mute); }
+.paxis span { position: absolute; top: 4px; white-space: nowrap; } .paxis span:not(:first-child) { transform: translateX(-50%); }
+.paxis .pmax { position: absolute; top: -168px; right: 0; transform: none; }
 .drvnote { font-size: 14px; line-height: 1.45; max-width: 70ch; margin: 20px 0 0; padding-left: 12px; border-left: 2px solid var(--accent); }
 .drvnote b { font-weight: 600; }
 .ptab.wk td { font-size: 14px; } .ptab.wk td b { display: inline; font-size: 16px; }
@@ -414,6 +420,7 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   .cmp .side { grid-column: 1 / -1; }
   .figs { grid-template-columns: 1fr 1fr; }
   .figs .wide2 { grid-column: 1 / -1; }
+  .figs.pack { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .tile .frame img { transition: none; } .loading::after { animation: none; } }
 </style>
@@ -625,6 +632,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxb5kmz6"></script>
+<script type="module" src="app.js?v=mxb5v3vk"></script>
 </body>
 </html>
