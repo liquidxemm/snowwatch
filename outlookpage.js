@@ -1,7 +1,7 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxb5v3vk";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxb5v3vk";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxb5xzmj";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxb5xzmj";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 const CLIMATE_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/climate.json";
@@ -206,6 +206,7 @@ async function renderTrip(ctx) {
     : "Nah genug für die Wettermodelle.";
   const when = lead > 1 ? `in ${lead} Tagen` : lead === 1 ? "ab morgen" : lead === 0 ? "ab heute" : "läuft schon";
 
+  let thawFrom = "max";
   // ---- snowpack until the trip: today's depth, then the weather of 29 past winters (models for the first days) ----
   const nowDepth = base ? base.s.hs : modelDepth;
   const winters = (await loadClimate())[region]?.winters;
@@ -242,7 +243,8 @@ async function renderTrip(ctx) {
       n: sc.length, chart: { sc, normal, o0, oA, oE },
     };
     // beyond the ensemble the scenarios are the better estimate for the stay itself
-    if (lead > 35) { snow = pack.stayMed; pAny10 = 1 - pack.stayP; src = new Set(["29 Wetterjahre, Saisonprognose"]); thaw = pack.thaw; climDays = 1; }
+    if (lead > 35) { snow = pack.stayMed; pAny10 = 1 - pack.stayP; src = new Set(["29 Wetterjahre, Saisonprognose"]); thaw = pack.thaw; climDays = 1; thawFrom = "scen"; }
+    else if (!climDays) { thaw = pack.thaw; climDays = 1; thawFrom = "scen"; }
   }
   const pPowderFinal = 1 - pAny10;
   el.innerHTML = `<p class="olead">${esc(r.name)}, ${dLabel(from)} bis ${dLabel(to)}: ${lead < 0 ? `noch ${days.length} Tage` : `${days.length} Tage, ${when}`}. ${tone}</p>
@@ -255,7 +257,7 @@ async function renderTrip(ctx) {
     <dl class="figs">
       <div class="${snow >= 20 ? "hot" : ""}"><dt>Neuschnee während deines Aufenthalts</dt><dd>${f0(snow)} cm<span>${[...src].join(", ")} · auf ${ol.elev} m</span></dd></div>
       <div><dt>Chance auf einen Pulvertag</dt><dd>${pct(pPowderFinal)}<span>mindestens ein Tag mit 10 cm+ Neuschnee</span></dd></div>
-      <div><dt>Tauwetter-Tage</dt><dd>${climDays ? pct(thaw / climDays) : "–"}<span>Tage über +2 °C${climDays ? "" : ", noch nicht abschätzbar"}</span></dd></div>
+      <div><dt>Tauwetter-Tage</dt><dd>${climDays ? pct(thaw / climDays) : "–"}<span>${thawFrom === "scen" ? "Tage mit Tagesmittel über 0 °C, aus den Wetterjahren" : "Tage über +2 °C"}${climDays ? "" : ", noch nicht abschätzbar"}</span></dd></div>
       <div><dt>Schneelage jetzt</dt><dd>${base ? `${f0(base.s.hs)} cm` : modelDepth != null ? `${f0(modelDepth)} cm` : "–"}<span>${base ? `gemessen, Station ${esc(base.s.name)} (${base.s.elev} m)` : modelDepth != null ? `Modell, auf Höhe der Cam ${esc(cams[0].name)} (keine Messstation in der Nähe)` : "keine Daten"}</span></dd></div>
     </dl>
     ${cond.length ? `<h3 class="sub">Erwarteter Schneezustand</h3><div class="conds">${cond.map(x => `<div class="cnd ${x.type}"><b>${dLabel(x.d)}</b><span>${x.label}</span><small>${esc(x.why)}</small></div>`).join("")}</div>` : ""}
