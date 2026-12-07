@@ -1,6 +1,6 @@
-// Map view: cams, rain/snow radar (RainViewer) and forecast snowfall as a grid (Open-Meteo).
-import { fetchGrid } from "./snow.js?v=mxd660ig";
-import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached } from "./util.js?v=mxd660ig";
+// Map view: relief, ski areas, cams, rain/snow radar (RainViewer) and the DWD snow map (grid.json).
+import { AREAS } from "./areas.js?v=mxd8w6zl";
+import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached } from "./util.js?v=mxd8w6zl";
 
 const LEAFLET = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
 let L, map, layers = {}, radar = { frames: [], idx: 0, timer: null }, mode = "radar", ctxRef;
@@ -21,12 +21,22 @@ export async function renderMap(ctx) {
   if (!map) {
     try { L = await loadLeaflet(); } catch { $("map").innerHTML = `<p class="note">Die Karte konnte nicht geladen werden.</p>`; return; }
     map = L.map("map", { zoomControl: true, attributionControl: true, minZoom: 5, maxZoom: 12 }).setView([46.75, 10.2], 7);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19, className: "basemap", attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-    }).addTo(map);
-    layers.cams = L.layerGroup().addTo(map);
+    // Relief (Esri hillshade) with borders and place names on top; both grey, quiet under the snow colours
+    const esri = p => `https://server.arcgisonline.com/ArcGIS/rest/services/${p}/MapServer/tile/{z}/{y}/{x}`;
+    L.tileLayer(esri("Elevation/World_Hillshade"), { maxNativeZoom: 13, maxZoom: 19, className: "basemap", attribution: 'Relief © Esri' }).addTo(map);
+    map.createPane("labels").style.zIndex = 450; map.getPane("labels").style.pointerEvents = "none";
     layers.grid = L.layerGroup();
     layers.radar = L.layerGroup().addTo(map);
+    L.tileLayer(esri("Reference/World_Boundaries_and_Places"), { pane: "labels", maxZoom: 19, className: "labels", attribution: 'Orte © Esri · Schnee: DWD ICON über <a href="https://open-meteo.com/">Open-Meteo</a>' }).addTo(map);
+    layers.areas = L.layerGroup().addTo(map);
+    layers.cams = L.layerGroup().addTo(map);
+    const Probe = L.Control.extend({ options: { position: "bottomleft" }, onAdd: () => { const d = L.DomUtil.create("div", "probe"); d.hidden = true; return d; } });
+    probeCtl = new Probe().addTo(map);
+    map.on("mousemove click", probe);
+    map.on("mouseout", () => probe());
+    const zoomClass = () => map.getContainer().classList.toggle("z-near", map.getZoom() >= 8);
+    map.on("zoomend", zoomClass); zoomClass();
+    drawAreas();
   }
   setTimeout(() => map.invalidateSize(), 50);
   drawCams();
@@ -56,7 +66,8 @@ function setMode(m) {
   $("radarCtl").hidden = m !== "radar";
   clearInterval(radar.timer); radar.timer = null; $("radarPlay").textContent = "▶ Abspielen";
   if (m === "radar") { map.removeLayer(layers.grid); layers.radar.addTo(map); loadRadar(); legend("radar"); }
-  else { map.removeLayer(layers.radar); layers.grid.addTo(map); loadGrid(+m); legend("snow"); }
+  else { map.removeLayer(layers.radar); layers.grid.addTo(map); $("mapLegend").innerHTML = ""; loadGrid(m); }
+  probe();
 }
 
 // RainViewer: radar frames of the past 2 h (10 min apart), snow shown in its own colours
@@ -80,31 +91,96 @@ function showRadar(i) {
   $("radarTime").textContent = f ? `${fmtTime(f.time)}${f.future ? " · Vorhersage" : ""}` : "";
 }
 
-// Forecast grid over the Alps: about 0.2° × 0.3° cells, snowfall summed over 1–3 days
-export const GRID = (() => { const p = []; for (let la = 45.7; la <= 47.95; la += .2) for (let lo = 5.9; lo <= 13.9; lo += .3) p.push([+la.toFixed(2), +lo.toFixed(2)]); return p; })();
-async function loadGrid(days) {
-  layers.grid.clearLayers();
-  $("mapNote").textContent = "Prognose wird geladen …";
-  let g;
-  try { g = await cached("grid3", 60 * 60e3, () => fetchGrid(GRID, 3)); }
-  catch { $("mapNote").textContent = "Prognose gerade nicht verfügbar."; return; }
-  const accent = css("--accent");
-  for (const p of g) {
-    const sum = p.snow.slice(0, days).reduce((s, v) => s + v, 0);
-    if (sum < .5) continue;
-    const a = Math.min(.8, .12 + sum / 40 * .68);
-    L.rectangle([[p.lat - .1, p.lon - .15], [p.lat + .1, p.lon + .15]], { stroke: false, fillColor: accent, fillOpacity: a, interactive: true })
-      .bindTooltip(`${f0(sum)} cm in ${days * 24} h · Gitterpunkt ${f0(p.elev)} m`).addTo(layers.grid);
+// Snow map: grid.json from the data branch (DWD ICON-D2 / ICON-EU, 0.15°, rebuilt every 12 h),
+// drawn as a smooth field: bilinear between grid points, coloured per pixel, rows placed in Web Mercator.
+const GRID_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/grid.json";
+const SNOW_STOPS = [[0.5, [150, 190, 255, 0]], [2, [150, 190, 255, .45]], [5, [90, 150, 245, .62]], [10, [40, 105, 230, .72]], [20, [30, 60, 190, .8]], [40, [110, 40, 190, .85]], [80, [200, 40, 160, .9]]];
+const DEPTH_STOPS = [[2, [170, 200, 240, 0]], [10, [170, 200, 240, .4]], [30, [110, 160, 235, .55]], [60, [60, 115, 220, .65]], [100, [35, 70, 185, .75]], [200, [100, 45, 175, .82]], [400, [190, 45, 150, .88]]];
+const LEGEND = { snow: [1, 5, 10, 20, 40, 80], depth: [10, 30, 60, 100, 200, 400] };
+let grid = null, field = null;
+
+function colour(stops, v) {
+  if (!(v >= stops[0][0])) return null;
+  for (let k = 1; k < stops.length; k++) if (v < stops[k][0]) {
+    const [a, ca] = stops[k - 1], [b, cb] = stops[k], t = (v - a) / (b - a);
+    return ca.map((x, n) => x + (cb[n] - x) * t);
   }
-  const t0 = Date.parse(g[0].days[0] + "T12:00:00Z"), t1 = Date.parse(g[0].days[days - 1] + "T12:00:00Z");
-  $("mapNote").textContent = `Neuschnee ${fmtWd(t0)} ${fmtDM(t0)} bis ${fmtWd(t1)} ${fmtDM(t1)} · auf Höhe des Geländes im Gitter, Gipfel bekommen meist mehr`;
+  return stops.at(-1)[1];
+}
+const rgba = c => `rgba(${c.slice(0, 3).map(Math.round).join(",")},${c[3]})`;
+
+function sample(arr, lat, lon) {
+  const { box, step, nx, ny } = grid;
+  const fj = (lat - box.lat0) / step, fi = (lon - box.lon0) / step;
+  if (fj < 0 || fi < 0 || fj > ny - 1 || fi > nx - 1) return null;
+  const j = Math.min(ny - 2, Math.floor(fj)), i = Math.min(nx - 2, Math.floor(fi)), tj = fj - j, ti = fi - i;
+  const v = (jj, ii) => arr[jj * nx + ii] ?? 0;
+  return (v(j, i) * (1 - ti) + v(j, i + 1) * ti) * (1 - tj) + (v(j + 1, i) * (1 - ti) + v(j + 1, i + 1) * ti) * tj;
+}
+
+async function loadGrid(m) {
+  layers.grid.clearLayers();
+  $("mapNote").textContent = "Schneekarte wird geladen …";
+  try { grid ||= await cached("snowgrid", 30 * 60e3, () => fetch(GRID_URL, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })); }
+  catch { $("mapNote").textContent = "Die Schneekarte ist gerade nicht verfügbar. Sie wird zweimal am Tag neu gerechnet."; return; }
+  const depthMode = m === "depth", days = depthMode ? 0 : +m;
+  field = depthMode ? grid.depth : grid.snow.map(s => s.slice(0, days).reduce((a, v) => a + v, 0));
+  const stops = depthMode ? DEPTH_STOPS : SNOW_STOPS, { box, nx, ny, step } = grid;
+  const merc = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+  const W = (nx - 1) * 8, Hh = Math.round((ny - 1) * 8 * 1.45), y0 = merc(box.lat0), y1 = merc(box.lat1);
+  const cv = document.createElement("canvas"); cv.width = W; cv.height = Hh;
+  const g = cv.getContext("2d"), img = g.createImageData(W, Hh);
+  for (let r = 0; r < Hh; r++) {
+    const lat = (2 * Math.atan(Math.exp(y1 - (r + .5) / Hh * (y1 - y0))) - Math.PI / 2) * 180 / Math.PI;
+    for (let c = 0; c < W; c++) {
+      const col = colour(stops, sample(field, lat, box.lon0 + (c + .5) / W * (box.lon1 - box.lon0)));
+      if (!col) continue;
+      const o = (r * W + c) * 4;
+      img.data[o] = col[0]; img.data[o + 1] = col[1]; img.data[o + 2] = col[2]; img.data[o + 3] = col[3] * 255;
+    }
+  }
+  g.putImageData(img, 0, 0);
+  L.imageOverlay(cv.toDataURL(), [[box.lat0, box.lon0], [box.lat1, box.lon1]], { opacity: 1, interactive: false, className: "snowfield" }).addTo(layers.grid);
+  legend(depthMode ? "depth" : "snow");
+  const upd = new Date(grid.updated).toLocaleString("de-AT", { weekday: "short", hour: "2-digit", minute: "2-digit" });
+  const when = depthMode ? "Schneehöhe heute Mittag"
+    : (() => { const t0 = Date.parse(grid.days[0] + "T12:00:00Z"), t1 = Date.parse(grid.days[days - 1] + "T12:00:00Z"); return `Neuschnee ${fmtWd(t0)} ${fmtDM(t0)}${days > 1 ? ` bis ${fmtWd(t1)} ${fmtDM(t1)}` : ""}`; })();
+  $("mapNote").textContent = `${when} · ${grid.model}, Gitter ${String(step).replace(".", ",")}° (rund 12 × 17 km), gerechnet ${upd}. Werte gelten für die Geländehöhe des Gitterpunkts, Gipfel bekommen meist mehr. Fahre über die Karte für den Wert an einer Stelle.`;
+  probe();
+}
+
+// Value under the pointer (or the last tap)
+let probeCtl;
+function probe(e) {
+  if (!probeCtl) return;
+  const el = probeCtl.getContainer();
+  if (mode === "radar" || !grid || !field) { el.hidden = true; return; }
+  if (!e) { el.hidden = true; return; }
+  const { lat, lng } = e.latlng, v = sample(field, lat, lng);
+  if (v == null) { el.hidden = true; return; }
+  const h = sample(grid.elev, lat, lng);
+  el.hidden = false;
+  el.innerHTML = `<b class="tnum">${v < 1 && v > 0 ? "< 1" : f0(v)} cm</b> ${mode === "depth" ? "Schneehöhe" : "Neuschnee"}<br><span>Gelände im Gitter ${f0(h)} m</span>`;
+}
+
+// Areas: square markers, names from zoom 8, click opens the area page
+function drawAreas() {
+  layers.areas.clearLayers();
+  for (const a of AREAS) {
+    L.marker([a.lat, a.lon], { icon: L.divIcon({ className: "areaMk", html: `<i></i><span>${esc(a.name)}</span>`, iconSize: [10, 10], iconAnchor: [5, 5] }), keyboard: false, title: a.name })
+      .on("click", () => { location.hash = "gebiet-" + a.id; }).addTo(layers.areas);
+  }
 }
 
 function legend(kind) {
-  $("mapLegend").innerHTML = kind === "radar"
-    ? `<span>Niederschlagsradar, Schnee in Weiß-Blau-Tönen</span>`
-    : [1, 5, 10, 20, 40].map(v => `<span><i style="background:color-mix(in srgb, var(--accent) ${Math.round(Math.min(.8, .12 + v / 40 * .68) * 100)}%, transparent)"></i>${v} cm</span>`).join("");
-  if (kind === "radar") $("mapNote").textContent = "Radar der letzten 2 Stunden und 30 Minuten Vorhersage, alle 10 Minuten.";
+  if (kind === "radar") {
+    $("mapLegend").innerHTML = `<span>Niederschlagsradar, Schnee in Weiß-Blau-Tönen</span>`;
+    $("mapNote").textContent = "Radar der letzten 2 Stunden und 30 Minuten Vorhersage, alle 10 Minuten.";
+    return;
+  }
+  const stops = kind === "depth" ? DEPTH_STOPS : SNOW_STOPS;
+  $("mapLegend").innerHTML = LEGEND[kind].map(v => `<span><i style="background:${rgba(colour(stops, v))}"></i>${v} cm</span>`).join("")
+    + `<span><i class="sq"></i>Skigebiet</span>`;
 }
 
 export function initMapControls() {

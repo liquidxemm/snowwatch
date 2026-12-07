@@ -1,9 +1,9 @@
 // Finds the latest clear daylight image in a time window, so before/after comparisons show the landscape, not fog.
 // Signals, best first: the visibility history scored by the GitHub check, pixel analysis in the browser
 // (only where the image host allows it, e.g. roundshot), and the weather at the cam as an estimate.
-import { hourIndex } from "./snow.js?v=mxd660ig";
-import { H, isDay } from "./util.js?v=mxd660ig";
-import { findFrame, isPanorama } from "./archive.js?v=mxd660ig";
+import { hourIndex } from "./snow.js?v=mxd8w6zl";
+import { H, isDay } from "./util.js?v=mxd8w6zl";
+import { findFrame, isPanorama } from "./archive.js?v=mxd8w6zl";
 
 const HIST_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis-history.json";
 const CLEAR = 60;

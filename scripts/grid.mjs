@@ -20,14 +20,15 @@ for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) pts.push([+(BOX.lat0 +
 const get = async url => {
   for (let k = 1; ; k++) {
     try { const r = await fetch(url, { headers: { "User-Agent": "snowwatch (github.com/liquidxemm/snowwatch)" } }); if (!r.ok) throw new Error(`${r.status}`); return r.json(); }
-    catch (e) { if (k >= 3) throw e; await new Promise(res => setTimeout(res, 5000 * k)); }
+    catch (e) { if (k >= 4) throw e; await new Promise(res => setTimeout(res, (String(e.message) === "429" ? 65000 : 5000) * k)); }
   }
 };
 
 const snow = [], depth = [], elev = [];
 let days = null;
-for (let a = 0; a < pts.length; a += 100) {
-  const part = pts.slice(a, a + 100);
+// Open-Meteo counts every point × model as one call (limit about 600 a minute): 50 points every 12 s
+for (let a = 0; a < pts.length; a += 50) {
+  const part = pts.slice(a, a + 50);
   const q = new URLSearchParams({
     latitude: part.map(p => p[0]).join(","), longitude: part.map(p => p[1]).join(","),
     daily: "snowfall_sum", hourly: "snow_depth", models: "icon_d2,icon_eu", forecast_days: "3", timezone: "Europe/Vienna",
@@ -43,7 +44,7 @@ for (let a = 0; a < pts.length; a += 100) {
     depth.push(sd == null ? null : Math.round(sd * 100));
     elev.push(Math.round(w.elevation));
   }
-  await new Promise(res => setTimeout(res, 1200));
+  if (a + 50 < pts.length) await new Promise(res => setTimeout(res, 12000));
 }
 
 const out = { updated: Date.now(), model: "DWD ICON-D2 (2,2 km, 2 Tage), danach ICON-EU", box: BOX, step: STEP, nx, ny, days, snow, depth, elev };

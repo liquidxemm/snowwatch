@@ -393,8 +393,17 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 .leaflet-tooltip { font-family: var(--grotesk); font-size: 12px; border-radius: 0; box-shadow: none; border: 1px solid var(--ink); }
 .leaflet-bar a { border-radius: 0 !important; }
 #mapLegend { margin-top: 8px; }
-.basemap { filter: grayscale(1) contrast(.9) brightness(1.05); }
-@media (prefers-color-scheme: dark) { .basemap { filter: grayscale(1) invert(1) contrast(.85) brightness(.9); } }
+.basemap { filter: grayscale(1) contrast(.8) brightness(1.12); }
+.labels { filter: grayscale(1) contrast(.9); opacity: .75; }
+@media (prefers-color-scheme: dark) { .basemap { filter: grayscale(1) invert(1) contrast(.7) brightness(.75); } .labels { filter: grayscale(1) invert(1); opacity: .7; } }
+.areaMk i { position: absolute; inset: 0; background: var(--ink); outline: 2px solid var(--paper); }
+.areaMk span { position: absolute; left: 15px; top: -4px; white-space: nowrap; font-size: 11px; font-weight: 500; letter-spacing: .01em; color: var(--ink); text-shadow: 0 0 3px var(--paper), 0 0 3px var(--paper), 0 0 2px var(--paper); display: none; pointer-events: none; }
+.z-near .areaMk span { display: block; }
+.areaMk:hover span { display: block; }
+.probe { background: var(--paper); color: var(--ink); padding: 7px 10px; font-size: 12px; line-height: 1.35; min-width: 140px; box-shadow: 0 0 0 1px var(--rule); }
+.probe b { font-size: 18px; font-weight: 500; }
+.probe span { color: var(--mute); }
+.legend i.sq { background: var(--ink); width: 8px; height: 8px; outline: 2px solid var(--paper); }
 
 /* season */
 .evrow { display: grid; grid-template-columns: 8em minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--gutter); width: 100%; text-align: left; padding: 10px 0; border-bottom: 1px solid var(--rule); }
@@ -538,7 +547,7 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   <!-- Map -->
   <section id="viewMap" hidden>
     <div class="modebar mapbar">
-      <span class="seg" id="mapMode"><button aria-pressed="true" data-mode="radar">Radar</button><button aria-pressed="false" data-mode="1">Schnee 24 h</button><button aria-pressed="false" data-mode="2">48 h</button><button aria-pressed="false" data-mode="3">72 h</button></span>
+      <span class="seg" id="mapMode"><button aria-pressed="true" data-mode="radar">Radar</button><button aria-pressed="false" data-mode="1">Neuschnee 24 h</button><button aria-pressed="false" data-mode="2">48 h</button><button aria-pressed="false" data-mode="3">72 h</button><button aria-pressed="false" data-mode="depth">Schneehöhe</button></span>
       <span class="ctrl" id="radarCtl"><button class="play" id="radarPlay">▶ Abspielen</button><input type="range" id="radarScrub" min="0" max="12" value="12" aria-label="Radarzeit"><span id="radarTime" class="tnum"></span></span>
       <span class="seg"><button id="mapAll" aria-pressed="false">Alle Cams ab 1500 m</button></span>
     </div>
@@ -716,6 +725,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxd660ig"></script>
+<script type="module" src="app.js?v=mxd8w6zl"></script>
 </body>
 </html>

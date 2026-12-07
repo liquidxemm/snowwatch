@@ -1,9 +1,9 @@
 // Areas: one page per ski area that gathers everything the tool knows about it, and the search that leads there.
-import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxd660ig";
-import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxd660ig";
-import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxd660ig";
-import { loadLog, groupEvents } from "./season.js?v=mxd660ig";
-import { LEVEL_DE, levelSplit } from "./measure.js?v=mxd660ig";
+import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxd8w6zl";
+import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxd8w6zl";
+import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxd8w6zl";
+import { loadLog, groupEvents } from "./season.js?v=mxd8w6zl";
+import { LEVEL_DE, levelSplit } from "./measure.js?v=mxd8w6zl";
 
 // Ski areas: name, other names people search for, centre and radius (km). Cams are assigned by distance.
 export const AREAS = [
