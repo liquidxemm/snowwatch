@@ -2,10 +2,11 @@
 // DWD ICON forecast (icon_seamless via Open-Meteo) at each destination's typical height: snow depth, new snow,
 // rain, sun, wind. From that an activity (skiing, cross-country, sledging, winter hike, sun above the fog),
 // a crowd estimate (weekend, school holidays nearby, fresh snow plus sun) and a ranking with travel time.
-import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxdc5g8a";
-import { loadHolidays } from "./vacation.js?v=mxdc5g8a";
-import { areaOfCam } from "./areas.js?v=mxdc5g8a";
-import { HOME, DEST, fetchWeekend } from "./destinations.js?v=mxdc5g8a";
+import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxdc9xa5";
+import { loadHolidays } from "./vacation.js?v=mxdc9xa5";
+import { packFromDepth, packStep, packDepth } from "./snow.js?v=mxdc9xa5";
+import { areaOfCam } from "./areas.js?v=mxdc9xa5";
+import { HOME, DEST, fetchWeekend } from "./destinations.js?v=mxdc9xa5";
 
 const RESORTS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/resorts.json";
 const NEARBY_STATES = ["HE", "RP", "BW", "BY", "NW"];
@@ -34,9 +35,17 @@ function judge(D, wx, day, home, st, lf) {
   const x = wx.byDay[i], prev = wx.byDay.slice(Math.max(0, i - 3), i);
   const fresh = prev.reduce((s, v) => s + v.snow, 0) + x.snow * .5;
   // measured depth today (DWD station at a similar height) plus what the model adds or melts until the day
-  const mod0 = wx.byDay[wx.days.indexOf(dayKey(Date.now()))]?.depth;
+  // depth: today's measurement (station at a similar height) or the model's depth today, then our own snowpack
+  // (new snow, settling, melt) day by day; the model's own depth jumps where ICON-D2 hands over to ICON-EU
+  const i0 = wx.days.indexOf(dayKey(Date.now()));
   const meas = st && Math.abs(st.elev - D.elev) <= 300 && Date.now() - st.t < 36 * 3600e3 ? st : null;
-  const depth = meas && mod0 != null && x.depth != null ? Math.max(0, meas.hs + (x.depth - mod0)) : x.depth ?? 0;
+  let depth = x.depth ?? 0;
+  const start = meas ? meas.hs : wx.byDay[i0]?.depth;
+  if (i0 >= 0 && start != null && i >= i0) {
+    let pk = packFromDepth(start);
+    for (let k = i0 + 1; k <= i; k++) { const b = wx.byDay[k]; pk = packStep(pk, b.snow, b.tmax != null && b.tmin != null ? (b.tmax + b.tmin) / 2 : null); }
+    depth = packDepth(pk);
+  }
   const cold = prev.concat(x).every(v => v.tmin == null || v.tmin <= -2);
   const thaw = (x.tmax ?? 0) >= 5 || x.rain >= 2;
   const fogHome = home && home.sun < 2 && x.sun >= 4.5;
@@ -61,7 +70,7 @@ function judge(D, wx, day, home, st, lf) {
   }
   if (act === "ski" && liftsOpen) {
     const frac = lf.lifts[0] / lf.lifts[1];
-    if (frac < .3) { liftPenalty = .2 * (1 - frac / .3); why.push(`erst ${lf.lifts[0]} von ${lf.lifts[1]} Liften`); }
+    if (frac < .3) { liftPenalty = (lead <= 2 ? .2 : .08) * (1 - frac / .3); if (lead <= 2) why.push(`erst ${lf.lifts[0]} von ${lf.lifts[1]} Liften offen`); }
   }
   if (act === "ski" && opens && opens > day) {
     act = D.can.includes("nordic") && depth >= 20 ? "nordic" : D.can.includes("sled") && depth >= 8 ? "sled" : x.sun >= 4 && x.rain < 1 ? "sun" : "none";
@@ -74,13 +83,15 @@ function judge(D, wx, day, home, st, lf) {
   if (act === "nordic" && trailsShut && lead <= 2) { act = D.can.includes("sled") && depth >= 8 ? "sled" : "none"; why.push("Loipen nicht gespurt"); }
   if (act === "ski" && depth < skiMin && !liftsOpen) why.push("vor allem Kunstschnee");
   // weather quality of the day itself
-  let q = .35 + .35 * clamp(x.sun / 7) + (act !== "sun" ? .3 * clamp(fresh / 20) : 0);
-  if (act === "ski" || act === "nordic") q += .15 * clamp((depth - 30) / 80);   // a deep base means all runs open, no stones
+  // quarters: a base, sun, fresh snow, and a deep snowpack (all runs open, no stones); walks only need the sun
+  let q = act === "sun" ? .3 + .7 * clamp(x.sun / 7)
+    : .25 + .25 * clamp(x.sun / 7) + .25 * clamp(fresh / 25) + (act === "ski" || act === "nordic" ? .25 * clamp((depth - 10) / 90) : .15);
   if (x.snow >= 10 && x.sun < 2) q -= .15;              // snowing all day: deep but grey
   if (thaw && act !== "sun") { q -= .3; why.push(x.rain >= 2 ? `${f0(x.rain)} mm Regen` : `bis ${f0(x.tmax)} °C, weich`); }
   q -= liftPenalty;
   if (x.gust >= 70) { q -= .2; why.push(`Böen ${f0(x.gust)} km/h`); }
-  if (fresh >= 10 && act !== "sun") why.unshift(`${f0(fresh)} cm Neuschnee`);
+  if (fresh >= 10 && act !== "sun") why.unshift(`${f0(fresh)} cm Neuschnee in 3 Tagen`);
+  if (fresh >= 40 && act !== "none") why.push("Lawinenlage beachten");
   if (x.sun >= 5) why.push(`${f0(x.sun)} h Sonne`);
   return { act, q: clamp(q), x, fresh, depth, why: why.filter(Boolean), fogHome, meas };
 }
@@ -93,17 +104,14 @@ function crowd(D, j, day, hol) {
   if (j.fresh >= 10 && j.x.sun >= 5) v += .3;            // powder plus sun: everyone goes
   else if (j.x.sun >= 6 && j.act !== "none") v += .12;
   if (D.h <= 2 && j.act !== "none") v += .1;             // day trips from Rhein-Main, Stuttgart, Frankfurt
-  if (D.small && j.act === "ski") v += .05;               // few lifts, queues build quickly
+  if (D.small && j.act === "ski") v += .05;
+  if (D.popular && j.act !== "none") v += .1;            // Feldberg, Winterberg, Wasserkuppe, Oberstdorf, Garmisch               // few lifts, queues build quickly
   v = clamp(v);
   return { v, level: v < .4 ? "Ruhig" : v < .7 ? "Mittel" : "Voll", on };
 }
 
-export async function renderWeekend(ctx) {
-  const el = $("weOut"), days = weekendDays();
-  if (!opt.day || !days.includes(opt.day)) opt.day = days[0];
-  $("weDay").innerHTML = days.map(d => `<button data-v="${d}" aria-pressed="${d === opt.day}">${lbl(d)}</button>`).join("");
-  [...$("weMaxH").children].forEach(b => b.dataset.v && b.setAttribute("aria-pressed", String(+b.dataset.v === opt.maxH)));
-  el.innerHTML = `<p class="note">Hole die DWD-Prognose für ${DEST.length} Ziele …</p>`;
+// rank all destinations for one day; shared by the weekend page and the teaser on the home page
+async function compute(days, day, maxH) {
   let wx = null, hol = null, dwd = {}, liftData = {};
   // measurements, lift status and the forecast come precomputed from GitHub; the forecast is fetched live only if that copy is stale
   try {
@@ -113,21 +121,34 @@ export async function renderWeekend(ctx) {
   } catch {}
   if (!wx) {
     try { wx = await cached("weekend:" + days[0], 60 * 60e3, fetchWeekend); }
-    catch { el.innerHTML = `<p class="note">Die Wetterprognose ist gerade nicht erreichbar. Bitte in ein paar Minuten noch einmal.</p>`; return; }
+    catch { return null; }
   }
   try { hol = await loadHolidays(days[0], days.at(-1)); } catch {}
-  const homeDay = wx[0].byDay[wx[0].days.indexOf(opt.day)];
+  const homeDay = wx[0].byDay[wx[0].days.indexOf(day)];
   const rows = DEST.map((D, k) => {
-    const st = dwd[D.dwd], lf = liftData[D.id]; const j = judge(D, wx[k + 1], opt.day, homeDay, st, lf); if (!j) return null;
-    const c = crowd(D, j, opt.day, hol);
+    const st = dwd[D.dwd], lf = liftData[D.id]; const j = judge(D, wx[k + 1], day, homeDay, st, lf); if (!j) return null;
+    const c = crowd(D, j, day, hol);
     const score = ACT[j.act].w * (.4 + .6 * j.q) * (1 - .25 * c.v) - .06 * D.h;
     return { D, j, c, score, st, lf };
-  }).filter(r => r && r.D.h <= opt.maxH).sort((a, b) => b.score - a.score);
+  }).filter(r => r && r.D.h <= maxH).sort((a, b) => b.score - a.score);
+
+  return { rows, homeDay };
+}
+
+export async function renderWeekend(ctx) {
+  const el = $("weOut"), days = weekendDays();
+  if (!opt.day || !days.includes(opt.day)) opt.day = days[0];
+  $("weDay").innerHTML = days.map(d => `<button data-v="${d}" aria-pressed="${d === opt.day}">${lbl(d)}</button>`).join("");
+  [...$("weMaxH").children].forEach(b => b.dataset.v && b.setAttribute("aria-pressed", String(+b.dataset.v === opt.maxH)));
+  el.innerHTML = `<p class="note">Hole die DWD-Prognose für ${DEST.length} Ziele …</p>`;
+  const res = await compute(days, opt.day, opt.maxH);
+  if (!res) { el.innerHTML = `<p class="note">Die Wetterprognose ist gerade nicht erreichbar. Bitte in ein paar Minuten noch einmal.</p>`; return; }
+  const { rows, homeDay } = res;
 
   const top = rows[0];
   const fog = homeDay && homeDay.sun < 2 && rows.some(r => r.j.fogHome);
   const lead = top && top.j.act !== "none"
-    ? `<p class="olead">${lbl(opt.day)}: am besten <b>${esc(top.D.name)}</b> (${esc(top.D.where)}, ${fmtH(top.D.h)}) zum ${ACT[top.j.act].name}${top.j.why.length ? `: ${esc(top.j.why.slice(0, 2).join(", "))}` : ""}.${fog ? ` In Darmstadt bleibt es grau, oben scheint die Sonne.` : ""}</p>`
+    ? `<p class="olead">${headline(opt.day, top, fog)}</p>`
     : `<p class="olead">${lbl(opt.day)}: In der Nähe lohnt sich kaum etwas. Mit mehr Fahrzeit geht mehr.</p>`;
   el.innerHTML = lead + `<div class="welist">${rows.map(r => {
     const area = areaOfCam({ id: "", lat: r.D.lat, lon: r.D.lon });
@@ -166,4 +187,27 @@ const fmtH = h => { const m = Math.round(h * 60); return `${Math.floor(m / 60)}:
 export function initWeekend(ctx) {
   $("weDay").addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (b) { opt.day = b.dataset.v; renderWeekend(ctx); } });
   $("weMaxH").addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (b) { opt.maxH = +b.dataset.v; store.set("weMaxH", opt.maxH); renderWeekend(ctx); } });
+}
+
+const headline = (day, top, fog) => `${lbl(day)}: am besten <b>${esc(top.D.name)}</b> (${esc(top.D.where)}, ${fmtH(top.D.h)}) zum ${ACT[top.j.act].name}${top.j.why.length ? `: ${esc(top.j.why.slice(0, 2).join(", "))}` : ""}.${fog ? ` In Darmstadt bleibt es grau, oben scheint die Sonne.` : ""}`;
+
+// Home page teaser: the best pick for the coming Saturday (or Sunday) within the usual driving time
+export async function weekendTeaser(el) {
+  try {
+    const days = weekendDays(), day = days[0];
+    const res = await compute(days, day, store.get("weMaxH", 3));
+    const top = res?.rows[0];
+    if (!top || top.j.act === "none") { el.hidden = true; return; }
+    const fog = res.homeDay && res.homeDay.sun < 2 && res.rows.some(r => r.j.fogHome);
+    // a clearly better day further away is worth a mention (big powder in the Allgäu, say)
+    let far = "";
+    const maxH = store.get("weMaxH", 3);
+    if (maxH < 4.25) {
+      const all = await compute(days, day, 4.25), best = all?.rows[0];
+      if (best && best.D.id !== top.D.id && best.score > top.score + .08 && best.j.act === "ski")
+        far = ` Lohnt die längere Fahrt: <b>${esc(best.D.name)}</b> (${fmtH(best.D.h)})${best.j.fresh >= 10 ? `, ${f0(best.j.fresh)} cm Neuschnee` : ""}${best.j.x.sun >= 5 ? ` und ${f0(best.j.x.sun)} h Sonne` : ""}.`;
+    }
+    el.innerHTML = `<a href="#wochenende"><span class="k">Wochenende</span> ${headline(day, top, fog)}${far} <span class="go">Alle Ziele ↗</span></a>`;
+    el.hidden = false;
+  } catch { el.hidden = true; }
 }

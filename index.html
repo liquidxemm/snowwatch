@@ -508,6 +508,12 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   .werow { grid-template-columns: 1fr 1fr; gap: 8px 14px; }
   .welinks { grid-column: 1 / -1; }
 }
+
+.teaser { margin: 0 0 22px; font-size: 15px; line-height: 1.45; }
+.teaser a { display: block; padding: 11px 0; border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none; }
+.teaser .k { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-right: 10px; font-weight: 500; }
+.teaser .go { color: var(--mute); white-space: nowrap; margin-left: 6px; }
+.teaser a:hover .go { color: var(--ink); }
 </style>
 </head>
 <body>
@@ -525,6 +531,7 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 
   <!-- Overview -->
   <section id="viewWatch">
+    <p class="teaser" id="weTeaser" hidden></p>
     <div class="hero grid12">
       <p class="big" id="big">–<small>/–</small></p>
       <dl class="facts">
@@ -779,6 +786,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxdc5g8a"></script>
+<script type="module" src="app.js?v=mxdc9xa5"></script>
 </body>
 </html>
