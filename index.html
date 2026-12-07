@@ -500,6 +500,9 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 .werow b { display: block; font-weight: 500; font-size: 15px; }
 .werow span { display: block; color: var(--mute); font-size: 12.5px; margin-top: 2px; }
 .werow .c-voll { color: var(--accent); }
+.werow .lifts { color: var(--ink); margin-top: 6px; }
+.werow .lifts:not(.on) { color: var(--mute); }
+.werow .lifts i { font-style: normal; color: var(--mute); }
 .welinks { display: flex; gap: 14px; font-size: 13px; white-space: nowrap; }
 @media (max-width: 860px) {
   .werow { grid-template-columns: 1fr 1fr; gap: 8px 14px; }
@@ -776,6 +779,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxd9j103"></script>
+<script type="module" src="app.js?v=mxd9u0oo"></script>
 </body>
 </html>

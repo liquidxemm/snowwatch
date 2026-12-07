@@ -2,9 +2,9 @@
 // DWD ICON forecast (icon_seamless via Open-Meteo) at each destination's typical height: snow depth, new snow,
 // rain, sun, wind. From that an activity (skiing, cross-country, sledging, winter hike, sun above the fog),
 // a crowd estimate (weekend, school holidays nearby, fresh snow plus sun) and a ranking with travel time.
-import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxd9j103";
-import { loadHolidays } from "./vacation.js?v=mxd9j103";
-import { areaOfCam } from "./areas.js?v=mxd9j103";
+import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxd9u0oo";
+import { loadHolidays } from "./vacation.js?v=mxd9u0oo";
+import { areaOfCam } from "./areas.js?v=mxd9u0oo";
 
 const HOME = { name: "Darmstadt", lat: 49.87, lon: 8.65 };
 // h: driving hours from Darmstadt without traffic (rough); elev: height the forecast is computed for;
@@ -77,7 +77,7 @@ async function fetchWeekend() {
 }
 
 // what the day is good for, and how good (0–1)
-function judge(D, wx, day, home, st) {
+function judge(D, wx, day, home, st, lf) {
   const i = wx.days.indexOf(day); if (i < 0) return null;
   const x = wx.byDay[i], prev = wx.byDay.slice(Math.max(0, i - 3), i);
   const fresh = prev.reduce((s, v) => s + v.snow, 0) + x.snow * .5;
@@ -95,16 +95,42 @@ function judge(D, wx, day, home, st) {
   else if (D.can.includes("nordic") && depth >= 20) act = "nordic";
   else if (D.can.includes("sled") && depth >= 8) act = "sled";
   else if (x.sun >= 4 && x.rain < 1) act = "sun";
-  if (act === "ski" && depth < skiMin) why.push("vor allem Kunstschnee");
+  // what the operators say today: all lifts (or trails) shut counts, fully so for the next two days
+  const lead = Math.round((Date.parse(day) - Date.parse(dayKey(Date.now()))) / DAY);
+  const liftsShut = lf?.lifts && lf.lifts[1] > 0 && lf.lifts[0] === 0 && Date.now() - lf.t < 36 * 3600e3;
+  const trailsShut = lf?.trails && lf.trails[0] === 0 && (lf.trailsKnown ?? 1) > 0;
+  let liftPenalty = 0;
+  // an opening date the operator announces ("Eröffnung … am 18.12.", "Start … am 11 Dezember")
+  const opens = openingDate(lf?.info, day);
+  const fresh24 = Date.now() - (lf?.t || 0) < 36 * 3600e3;
+  const liftsOpen = lf?.lifts && lf.lifts[0] > 0 && fresh24;
+  if (D.can.includes("ski") && liftsOpen && !thaw && act !== "ski" && !(opens && opens > day)) {
+    act = "ski"; why.push(depth < skiMin ? "auf Kunstschnee" : "");
+  }
+  if (act === "ski" && liftsOpen) {
+    const frac = lf.lifts[0] / lf.lifts[1];
+    if (frac < .3) { liftPenalty = .2 * (1 - frac / .3); why.push(`erst ${lf.lifts[0]} von ${lf.lifts[1]} Liften`); }
+  }
+  if (act === "ski" && opens && opens > day) {
+    act = D.can.includes("nordic") && depth >= 20 ? "nordic" : D.can.includes("sled") && depth >= 8 ? "sled" : x.sun >= 4 && x.rain < 1 ? "sun" : "none";
+    why.push(`Lifte öffnen erst am ${fmtDM(Date.parse(opens + "T12:00:00Z"))}`);
+  }
+  else if (act === "ski" && liftsShut) {
+    if (lead <= 2) { act = D.can.includes("nordic") && depth >= 20 && !trailsShut ? "nordic" : D.can.includes("sled") && depth >= 8 ? "sled" : x.sun >= 4 && x.rain < 1 ? "sun" : "none"; why.push("Lifte heute zu"); }
+    else { liftPenalty = .25; why.push("heute noch alle Lifte zu"); }
+  }
+  if (act === "nordic" && trailsShut && lead <= 2) { act = D.can.includes("sled") && depth >= 8 ? "sled" : "none"; why.push("Loipen nicht gespurt"); }
+  if (act === "ski" && depth < skiMin && !liftsOpen) why.push("vor allem Kunstschnee");
   // weather quality of the day itself
   let q = .35 + .35 * clamp(x.sun / 7) + (act !== "sun" ? .3 * clamp(fresh / 20) : 0);
   if (act === "ski" || act === "nordic") q += .15 * clamp((depth - 30) / 80);   // a deep base means all runs open, no stones
   if (x.snow >= 10 && x.sun < 2) q -= .15;              // snowing all day: deep but grey
   if (thaw && act !== "sun") { q -= .3; why.push(x.rain >= 2 ? `${f0(x.rain)} mm Regen` : `bis ${f0(x.tmax)} °C, weich`); }
+  q -= liftPenalty;
   if (x.gust >= 70) { q -= .2; why.push(`Böen ${f0(x.gust)} km/h`); }
   if (fresh >= 10 && act !== "sun") why.unshift(`${f0(fresh)} cm Neuschnee`);
   if (x.sun >= 5) why.push(`${f0(x.sun)} h Sonne`);
-  return { act, q: clamp(q), x, fresh, depth, why, fogHome, meas };
+  return { act, q: clamp(q), x, fresh, depth, why: why.filter(Boolean), fogHome, meas };
 }
 
 function crowd(D, j, day, hol) {
@@ -130,14 +156,14 @@ export async function renderWeekend(ctx) {
   try { wx = await cached("weekend:" + days[0], 60 * 60e3, fetchWeekend); }
   catch { el.innerHTML = `<p class="note">Die Wetterprognose ist gerade nicht erreichbar. Bitte in ein paar Minuten noch einmal.</p>`; return; }
   try { hol = await loadHolidays(days[0], days.at(-1)); } catch {}
-  let dwd = {};
-  try { dwd = (await cached("resorts", 20 * 60e3, () => fetch(RESORTS_URL, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).dwd || {}; } catch {}
+  let dwd = {}, liftData = {};
+  try { const rs = await cached("resorts", 20 * 60e3, () => fetch(RESORTS_URL, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })); dwd = rs.dwd || {}; liftData = rs.lifts || {}; } catch {}
   const homeDay = wx[0].byDay[wx[0].days.indexOf(opt.day)];
   const rows = DEST.map((D, k) => {
-    const st = dwd[D.dwd]; const j = judge(D, wx[k + 1], opt.day, homeDay, st); if (!j) return null;
+    const st = dwd[D.dwd], lf = liftData[D.id]; const j = judge(D, wx[k + 1], opt.day, homeDay, st, lf); if (!j) return null;
     const c = crowd(D, j, opt.day, hol);
     const score = ACT[j.act].w * (.4 + .6 * j.q) * (1 - .25 * c.v) - .06 * D.h;
-    return { D, j, c, score, st };
+    return { D, j, c, score, st, lf };
   }).filter(r => r && r.D.h <= opt.maxH).sort((a, b) => b.score - a.score);
 
   const top = rows[0];
@@ -149,15 +175,33 @@ export async function renderWeekend(ctx) {
     const area = areaOfCam({ id: "", lat: r.D.lat, lon: r.D.lon });
     return `<div class="werow${r.j.act === "none" ? " dim" : ""}">
       <div class="wewhere"><b>${esc(r.D.name)}</b><span>${esc(r.D.where)} · ${fmtH(r.D.h)} · ${r.D.elev} m</span></div>
-      <div class="weact"><b>${ACT[r.j.act].name}</b><span>${esc(r.j.why.join(", ") || (r.j.act === "none" ? (r.j.depth < 5 ? "kein Schnee" : "zu wenig Schnee, kaum Sonne") : "ruhiges Wetter"))}</span></div>
+      <div class="weact"><b>${ACT[r.j.act].name}</b><span>${esc(r.j.why.join(", ") || (r.j.act === "none" ? (r.j.depth < 5 ? "kein Schnee" : "zu wenig Schnee, kaum Sonne") : "ruhiges Wetter"))}</span>${liftLine(r.lf)}</div>
       <div class="wesnow tnum"><b>${r.j.depth >= 1 ? `${f0(r.j.depth)} cm` : "–"}</b><span>${r.j.meas ? "Messung + Prognose" : "Prognose"}${r.j.x.tmax != null ? ` · ${f0(r.j.x.tmin)} bis ${f0(r.j.x.tmax)} °C` : ""}</span>${r.st ? `<span title="DWD-Station ${esc(r.st.name)}, ${r.st.elev} m">heute ${f0(r.st.hs)} cm gemessen, ${esc(r.st.name)} ${r.st.elev} m</span>` : ""}</div>
       <div class="wecrowd"><b class="c-${r.c.level.toLowerCase()}">${r.c.level}</b><span>${r.c.level === "Voll" ? "vor 9 Uhr da sein" : r.c.on.length ? `Ferien: ${r.c.on.map(s => STATE[s] || s).join(", ")}` : "&nbsp;"}</span></div>
       <div class="welinks">${area ? `<a href="#gebiet-${area.id}">Cams</a>` : ""}<a href="https://duckduckgo.com/?q=${encodeURIComponent(`! site:bergfex.de ${r.D.name} ${r.D.where}`)}" target="_blank" rel="noopener" title="Lifte, Loipen und Schneebericht bei Bergfex">Bergfex ↗</a></div>
     </div>`;
   }).join("")}</div>
-  <p class="note">Prognose: DWD ICON (über Open-Meteo), gerechnet für die angegebene Höhe. Gemessene Schneehöhen von DWD-Wetterstationen, stündlich; liegt die Station ähnlich hoch wie das Ziel, geht ihr Wert in die Schneehöhe ein. Ob Lifte und Loipen laufen, steht bei Bergfex oder beim Betreiber; das kann die Prognose nicht wissen.
+  <p class="note">Prognose: DWD ICON (über Open-Meteo), gerechnet für die angegebene Höhe. Gemessene Schneehöhen von DWD-Wetterstationen, stündlich; liegt die Station ähnlich hoch wie das Ziel, geht ihr Wert in die Schneehöhe ein. Lift-, Pisten- und Loipenstatus von heute direkt von den Betreibern (Intermaps, OK-Bergbahnen, Zugspitzbahn, Liftseiten), alle 30 Minuten; für den Hoherodskopf, den Taunus und den Nordschwarzwald gibt es keine maschinenlesbare Quelle.
     Andrang aus Wochentag, Schulferien in Hessen, Rheinland-Pfalz, Baden-Württemberg, Bayern und NRW, Neuschnee mit Sonne und Nähe zu den Städten. Fahrzeiten ab Darmstadt ohne Stau, grob.
     Veranstaltungen vor Ort fehlen noch: Dafür gibt es keine offene Datenquelle.</p>`;
+}
+// today's status from the operator: "Lifte 4 von 18 offen · Pisten 3 von 40 · Loipen 1 von 8"
+const liftLine = lf => {
+  if (!lf) return "";
+  const p = [["Lifte", lf.lifts], ["Pisten", lf.slopes], ["Loipen", lf.trails]].filter(([, v]) => v).map(([n, v]) => `${n} ${v[0]} von ${v[1]}`);
+  if (lf.snowTop) p.push(`Piste ${lf.snowTop} cm`);
+  const tip = [lf.open?.length ? "Offen: " + lf.open.join(", ") : "", lf.info || ""].filter(Boolean).join(" · ");
+  return p.length ? `<span class="lifts${lf.lifts?.[0] ? " on" : ""}" title="${esc(tip)}">Heute: ${p.join(" · ")}${lf.info ? ` · <i>${esc(lf.info.slice(0, 90))}${lf.info.length > 90 ? " …" : ""}</i>` : ""}</span>` : "";
+};
+const MONTHS = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"];
+function openingDate(info, day) {
+  if (!info || !/(eröffn|saisonstart|start|geplant|voraussichtlich|ab dem)/i.test(info)) return null;
+  const m = info.match(/(\d{1,2})\.\s?(\d{1,2})\./) || info.match(new RegExp(`(\\d{1,2})\\.?\\s+(${MONTHS.join("|")})`, "i"));
+  if (!m) return null;
+  const mon = /^\d+$/.test(m[2]) ? +m[2] : MONTHS.indexOf(m[2].toLowerCase()) + 1, dd = +m[1];
+  if (!(mon >= 1 && mon <= 12 && dd >= 1 && dd <= 31)) return null;
+  let y = +day.slice(0, 4); if (mon < 6 && +day.slice(5, 7) >= 10) y++;
+  return `${y}-${String(mon).padStart(2, "0")}-${String(dd).padStart(2, "0")}`;
 }
 const fmtH = h => { const m = Math.round(h * 60); return `${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")} h`; };
 
