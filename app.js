@@ -1,14 +1,14 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd8w6zl";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd8w6zl";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd8w6zl";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd8w6zl";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd8w6zl";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd8w6zl";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd8w6zl";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd8w6zl";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd8w6zl";
-import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxd8w6zl";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd8w6zl";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd8y6st";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd8y6st";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd8y6st";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd8y6st";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd8y6st";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd8y6st";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd8y6st";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd8y6st";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd8y6st";
+import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxd8y6st";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd8y6st";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };

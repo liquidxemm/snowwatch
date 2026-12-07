@@ -1,11 +1,14 @@
 // Areas: one page per ski area that gathers everything the tool knows about it, and the search that leads there.
-import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxd8w6zl";
-import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxd8w6zl";
-import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxd8w6zl";
-import { loadLog, groupEvents } from "./season.js?v=mxd8w6zl";
-import { LEVEL_DE, levelSplit } from "./measure.js?v=mxd8w6zl";
+import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxd8y6st";
+import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxd8y6st";
+import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxd8y6st";
+import { loadLog, groupEvents } from "./season.js?v=mxd8y6st";
+import { LEVEL_DE, levelSplit } from "./measure.js?v=mxd8y6st";
 
 // Ski areas: name, other names people search for, centre and radius (km). Cams are assigned by distance.
+// Bergfex blocks automated access, so its page addresses can't be checked: DuckDuckGo's "first result" jump finds the right page
+const bergfex = a => `https://duckduckgo.com/?q=${encodeURIComponent(`! site:bergfex.at ${a.name} Schneebericht`)}`;
+
 export const AREAS = [
   { id: "lech-zuers", name: "Lech Zürs", alias: ["lech", "zürs", "oberlech", "arlberg", "mohnenfluh", "rüfikopf", "kriegerhorn"], lat: 47.205, lon: 10.15, r: 6, ids: ["lech", "mohnenfluh", "ruefikopf", "oberlech", "annamarialech", "haldenhof", "schmelzhof"] },
   { id: "st-anton", name: "St. Anton am Arlberg", alias: ["st anton", "sankt anton", "stuben", "st christoph", "arlberg", "valluga", "galzig"], lat: 47.135, lon: 10.24, r: 6 },
@@ -145,7 +148,7 @@ export async function renderArea(ctx, id) {
   const withImg = cams.filter(c => c.img);
   const elevs = cams.map(c => c.elev);
   $("aHead").innerHTML = `<h1>${esc(a.name)}</h1><div class="meta"><span>${cams.length} Cams${elevs.length ? ` · ${Math.min(...elevs)}–${Math.max(...elevs)} m` : ""}</span>
-    <span><button id="aWatchAll"></button>&emsp;<button id="aTrip">Urlaubs-Check ↗</button></span></div>`;
+    <span><button id="aWatchAll"></button>&emsp;<button id="aTrip">Urlaubs-Check ↗</button>&emsp;<a href="${bergfex(a)}" target="_blank" rel="noopener" title="Schneebericht und Lifte bei Bergfex">Bergfex ↗</a></span></div>`;
   const updateWatch = () => {
     const missing = cams.filter(c => !ctx.isWatched(c.id));
     $("aWatchAll").textContent = missing.length ? `□ Alle ${cams.length} beobachten` : "■ Alle beobachtet";

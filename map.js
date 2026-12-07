@@ -1,6 +1,6 @@
 // Map view: relief, ski areas, cams, rain/snow radar (RainViewer) and the DWD snow map (grid.json).
-import { AREAS } from "./areas.js?v=mxd8w6zl";
-import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached } from "./util.js?v=mxd8w6zl";
+import { AREAS } from "./areas.js?v=mxd8y6st";
+import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached, touch } from "./util.js?v=mxd8y6st";
 
 const LEAFLET = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
 let L, map, layers = {}, radar = { frames: [], idx: 0, timer: null }, mode = "radar", ctxRef;
@@ -145,7 +145,7 @@ async function loadGrid(m) {
   const upd = new Date(grid.updated).toLocaleString("de-AT", { weekday: "short", hour: "2-digit", minute: "2-digit" });
   const when = depthMode ? "Schneehöhe heute Mittag"
     : (() => { const t0 = Date.parse(grid.days[0] + "T12:00:00Z"), t1 = Date.parse(grid.days[days - 1] + "T12:00:00Z"); return `Neuschnee ${fmtWd(t0)} ${fmtDM(t0)}${days > 1 ? ` bis ${fmtWd(t1)} ${fmtDM(t1)}` : ""}`; })();
-  $("mapNote").textContent = `${when} · ${grid.model}, Gitter ${String(step).replace(".", ",")}° (rund 12 × 17 km), gerechnet ${upd}. Werte gelten für die Geländehöhe des Gitterpunkts, Gipfel bekommen meist mehr. Fahre über die Karte für den Wert an einer Stelle.`;
+  $("mapNote").textContent = `${when} · ${grid.model}, Gitter ${String(step).replace(".", ",")}° (rund 12 × 17 km), gerechnet ${upd}. Werte gelten für die Geländehöhe des Gitterpunkts, Gipfel bekommen meist mehr. ${touch ? "Tippe" : "Fahre"} auf die Karte für den Wert an einer Stelle.`;
   probe();
 }
 
