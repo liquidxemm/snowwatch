@@ -1,13 +1,13 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxb5xzmj";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxb5xzmj";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxb5xzmj";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxb5xzmj";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxb5xzmj";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxb5xzmj";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxb5xzmj";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxb5xzmj";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxb5xzmj";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxb5xzmj";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd5eh3l";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd5eh3l";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd5eh3l";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd5eh3l";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd5eh3l";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd5eh3l";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd5eh3l";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd5eh3l";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd5eh3l";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd5eh3l";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
