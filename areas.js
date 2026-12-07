@@ -1,9 +1,9 @@
 // Areas: one page per ski area that gathers everything the tool knows about it, and the search that leads there.
-import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxd5x0i9";
-import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxd5x0i9";
-import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxd5x0i9";
-import { loadLog, groupEvents } from "./season.js?v=mxd5x0i9";
-import { LEVEL_DE, levelSplit } from "./measure.js?v=mxd5x0i9";
+import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxd634xo";
+import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxd634xo";
+import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxd634xo";
+import { loadLog, groupEvents } from "./season.js?v=mxd634xo";
+import { LEVEL_DE, levelSplit } from "./measure.js?v=mxd634xo";
 
 // Ski areas: name, other names people search for, centre and radius (km). Cams are assigned by distance.
 export const AREAS = [
@@ -48,6 +48,43 @@ export const areaCams = (a, catalog) => catalog.filter(c => areaOfCam(c) === a).
 
 /* ---------- search ---------- */
 
+// Places that have no cam of their own (Ischgl, Innsbruck, ...) via Open-Meteo geocoding, limited to the Alps.
+const geoCache = new Map();
+export function geocode(q) {
+  const key = norm(q);
+  if (!geoCache.has(key)) geoCache.set(key, fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=10&language=de&format=json`)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j => (j.results || []).filter(p => p.latitude > 44.5 && p.latitude < 48.6 && p.longitude > 5 && p.longitude < 17)
+      .sort((a, b) => (b.population || 0) - (a.population || 0))[0] || null)
+    .catch(() => { geoCache.delete(key); return null; }));   // do not remember failures, try again next time
+  return geoCache.get(key);
+}
+
+// Smart cam search: name, title and id, the area a cam belongs to (and its other names), else the nearest cams to a place.
+export async function findCams(q, catalog) {
+  const n = norm(q);
+  if (n.length < 2) return { hits: [], place: null };
+  const words = n.split(" ");
+  const has = t => words.every(w => norm(t).includes(w));
+  const hits = [];
+  for (const c of catalog) {
+    const a = areaOfCam(c);
+    if (has(`${c.name} ${c.title} ${c.id}`)) hits.push({ c, why: a ? a.name : "", rank: 0 });
+    else if (a && (has(a.name) || a.alias.some(has))) hits.push({ c, why: a.name, rank: 1 });
+  }
+  hits.sort((x, y) => x.rank - y.rank || y.c.elev - x.c.elev);
+  let place = null;
+  if (hits.length < 4) {
+    place = await geocode(q);
+    if (place) {
+      const p = { lat: place.latitude, lon: place.longitude }, seen = new Set(hits.map(h => h.c.id));
+      catalog.map(c => ({ c, d: km(p, c) })).filter(x => x.d <= 40 && !seen.has(x.c.id)).sort((x, y) => x.d - y.d).slice(0, 12)
+        .forEach(x => hits.push({ c: x.c, why: `${x.d < 10 ? x.d.toFixed(1).replace(".", ",") : Math.round(x.d)} km von ${place.name}`, rank: 2, d: x.d }));
+    }
+  }
+  return { hits, place };
+}
+
 export function search(q, catalog) {
   const n = norm(q);
   if (n.length < 2) return [];
@@ -67,10 +104,24 @@ export function initSearch(ctx) {
     box.hidden = !results.length;
     box.innerHTML = results.map((r, i) => `<button role="option" data-i="${i}" aria-selected="${i === sel}">${r.type === "area"
       ? `<b>${esc(r.a.name)}</b><span>Gebiet · ${r.count} Cams</span>`
-      : `<b>${esc(r.c.name)}</b><span>Cam · ${r.c.elev} m${areaOfCam(r.c) ? ` · ${esc(areaOfCam(r.c).name)}` : ""}</span>`}</button>`).join("")
+      : `<b>${esc(r.c.name)}</b><span>Cam · ${r.c.elev} m${r.why ? ` · ${esc(r.why)}` : areaOfCam(r.c) ? ` · ${esc(areaOfCam(r.c).name)}` : ""}</span>`}</button>`).join("")
       || "";
   };
-  input.addEventListener("input", () => { results = search(input.value, ctx.catalog()); sel = 0; draw(); if (input.value.trim().length >= 2 && !results.length) { box.hidden = false; box.innerHTML = `<p class="note">Nichts gefunden.</p>`; } });
+  let typed = 0;
+  input.addEventListener("input", async () => {
+    const q = input.value, my = ++typed;
+    results = search(q, ctx.catalog()); sel = 0; draw();
+    if (q.trim().length < 3 || results.length >= 3) return;
+    // no area or cam of that name: look the place up and offer its nearest cams
+    const place = await geocode(q.trim());
+    if (my !== typed) return;
+    if (place) {
+      const near = await findCams(q.trim(), ctx.catalog());
+      const nearest = near.hits.filter(h => h.rank === 2).slice(0, 4);
+      results = [...results, ...nearest.map(h => ({ type: "cam", c: h.c, why: h.why }))];
+      draw();
+    } else if (!results.length) { box.hidden = false; box.innerHTML = `<p class="note">Nichts gefunden.</p>`; }
+  });
   input.addEventListener("keydown", e => {
     if (e.key === "ArrowDown") { e.preventDefault(); sel = Math.min(results.length - 1, sel + 1); draw(); }
     else if (e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(0, sel - 1); draw(); }

@@ -1,14 +1,14 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd5x0i9";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd5x0i9";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd5x0i9";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd5x0i9";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd5x0i9";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd5x0i9";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd5x0i9";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd5x0i9";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd5x0i9";
-import { initSearch, renderArea } from "./areas.js?v=mxd5x0i9";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd5x0i9";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd634xo";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd634xo";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd634xo";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd634xo";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd634xo";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd634xo";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd634xo";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd634xo";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd634xo";
+import { initSearch, renderArea, findCams } from "./areas.js?v=mxd634xo";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd634xo";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -135,15 +135,26 @@ function renderBoard(list) {
 
 function renderWatch() { const list = watched(); renderHero(list); renderOutlook(ctx); renderWall(list); renderBoard(list); }
 
-function renderCatalog() {
-  const q = $("q").value.trim().toLowerCase(), cc = $("country").value, min = +$("minElev").value;
-  const hits = catalog.filter(c => c.elev >= min && (!cc || c.country === cc) && (!q || (c.name + " " + c.title + " " + c.id).toLowerCase().includes(q)));
-  $("catCount").textContent = `${hits.length} von ${catalog.length} Cams`;
+let catToken = 0;
+async function renderCatalog() {
+  const q = $("q").value.trim(), cc = $("country").value, min = +$("minElev").value, my = ++catToken;
+  let hits, why = {};
+  if (q) {
+    // searching ignores the altitude filter: names, areas and other names, else the cams nearest to the place
+    const r = await findCams(q, catalog);
+    if (my !== catToken) return;
+    hits = r.hits.map(h => h.c).filter(c => !cc || c.country === cc);
+    r.hits.forEach(h => { why[h.c.id] = h.why; });
+    $("catCount").textContent = hits.length ? `${hits.length} Cams zu „${q}“${r.place && r.hits.some(h => h.rank === 2) ? `, nächste zu ${r.place.name} (${r.place.admin1 || r.place.country})` : ""}` : `Nichts gefunden zu „${q}“`;
+  } else {
+    hits = catalog.filter(c => c.elev >= min && (!cc || c.country === cc));
+    $("catCount").textContent = `${hits.length} von ${catalog.length} Cams`;
+  }
   const thumbOf = c => c.img.includes("foto-webcam.eu") ? c.img.replace("/816.jpg", "/400.jpg") : c.source === "panomax" ? c.img.replace(/recent_\w+\.jpg$/, "recent_small.jpg") : c.img.replace(/\/medium$/, "/thumbnail");
   $("catalog").innerHTML = hits.slice(0, 250).map(c => `<div class="brow crow">
       <span class="alt">${c.elev}</span>
       <button data-open="${esc(c.id)}">${c.img ? `<img class="thumb" src="${esc(thumbOf(c))}" alt="" loading="lazy">` : `<span class="thumb"></span>`}</button>
-      <button class="title" data-open="${esc(c.id)}"><b style="font-weight:500">${esc(c.name)}</b><span>${esc(c.title)}</span></button>
+      <button class="title" data-open="${esc(c.id)}"><b style="font-weight:500">${esc(c.name)}</b><span>${why[c.id] ? `${esc(why[c.id])} · ` : ""}${esc(c.title)}</span></button>
       <span class="cc mute">${c.country.toUpperCase()}</span>
       <button class="tog ${isWatched(c.id) ? "on" : ""}" data-toggle="${esc(c.id)}">${isWatched(c.id) ? "■ Beobachtet" : "□ Beobachten"}</button></div>`).join("");
 }
