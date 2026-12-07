@@ -3,9 +3,9 @@
 // Snow: each region's snowpack from today's measured depth through the weather of 29 past winters,
 // nudged by the GFS ensemble (5 weeks) and the CFSv2 seasonal forecast; powder chance from the same runs.
 // Crowds: school holidays in Germany, the Netherlands, Belgium, Austria and Switzerland (OpenHolidays API).
-import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxd94s8x";
-import { snowScenarios } from "./snow.js?v=mxd94s8x";
-import { loadOutlook, loadClimate, qtl, seasonOff, setTrip } from "./outlookpage.js?v=mxd94s8x";
+import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxd9cl43";
+import { snowScenarios } from "./snow.js?v=mxd9cl43";
+import { loadOutlook, loadClimate, qtl, seasonOff, setTrip } from "./outlookpage.js?v=mxd9cl43";
 
 // Driving time from Darmstadt in hours, without traffic (rough)
 const TRAVEL = { zugspitze: 4.25, arlberg: 4.5, "stubai-tux": 5, oberland: 5, oetztal: 5.25, saastal: 5.75, tauern: 6, suedtirol: 6, dolomiten: 7.5 };
@@ -30,7 +30,7 @@ const range = (a, b) => { const out = []; for (let t = Date.parse(a + "T12:00:00
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 
 // ---------- holidays ----------
-async function loadHolidays(from, to) {
+export async function loadHolidays(from, to) {
   return cached(`holidays:${from}:${to}`, 3 * DAY, async () => {
     const q = (path, c, extra = "") => fetch(`${OH}${path}?countryIsoCode=${c}&languageIsoCode=DE&validFrom=${from}&validTo=${to}${extra}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
     const [pub, ...school] = await Promise.all([q("PublicHolidays", "DE", "&subdivisionCode=DE-HE"), ...["DE", "NL", "BE", "AT", "CH"].map(c => q("SchoolHolidays", c))]);

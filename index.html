@@ -492,6 +492,19 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   .vrow { grid-template-columns: 1fr 1fr; gap: 10px 14px; }
   .vgo { grid-column: 1 / -1; justify-self: start; }
 }
+
+/* weekend trips */
+.welist { margin-top: 14px; border-top: 1px solid var(--ink); }
+.werow { display: grid; grid-template-columns: 1.4fr 1.6fr .8fr .9fr auto; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); align-items: start; }
+.werow.dim { opacity: .5; }
+.werow b { display: block; font-weight: 500; font-size: 15px; }
+.werow span { display: block; color: var(--mute); font-size: 12.5px; margin-top: 2px; }
+.werow .c-voll { color: var(--accent); }
+.welinks { display: flex; gap: 14px; font-size: 13px; white-space: nowrap; }
+@media (max-width: 860px) {
+  .werow { grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+  .welinks { grid-column: 1 / -1; }
+}
 </style>
 </head>
 <body>
@@ -628,6 +641,17 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   </section>
 
   <!-- Outlook -->
+  <!-- Weekend trips -->
+  <section id="viewWeekend" hidden>
+    <div class="camhead grid12"><h1>Wochenende</h1>
+      <div class="meta"><span>Wohin schnell von Darmstadt, und wofür</span></div></div>
+    <div class="modebar vacbar">
+      <span class="seg" id="weDay" aria-label="Tag"></span>
+      <span class="seg" id="weMaxH" aria-label="Fahrzeit"><span class="mute">Fahrt bis</span><button data-v="2">2 h</button><button data-v="3">3 h</button><button data-v="4.25">4 h</button></span>
+    </div>
+    <div id="weOut"></div>
+  </section>
+
   <!-- Vacation finder -->
   <section id="viewVacation" hidden>
     <div class="camhead grid12"><h1>Urlaub finden</h1>
@@ -752,6 +776,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxd94s8x"></script>
+<script type="module" src="app.js?v=mxd9cl43"></script>
 </body>
 </html>

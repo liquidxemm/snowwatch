@@ -1,15 +1,16 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd94s8x";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd94s8x";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd94s8x";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd94s8x";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd94s8x";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd94s8x";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd94s8x";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd94s8x";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd94s8x";
-import { renderVacation, initVacation } from "./vacation.js?v=mxd94s8x";
-import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxd94s8x";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd94s8x";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd9cl43";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd9cl43";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd9cl43";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd9cl43";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd9cl43";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd9cl43";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd9cl43";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd9cl43";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd9cl43";
+import { renderWeekend, initWeekend } from "./weekend.js?v=mxd9cl43";
+import { renderVacation, initVacation } from "./vacation.js?v=mxd9cl43";
+import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxd9cl43";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd9cl43";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -560,12 +561,12 @@ function renderAreas() {
     return `<a class="acard" href="#gebiet-${a.id}"><span class="frame">${pic ? `<img src="${esc(thumb(pic))}" alt="" loading="lazy">` : ""}</span><b>${esc(a.name)}</b>
       <span>${cams.length} Cams · ${Math.min(...el)}–${Math.max(...el)} m${w ? ` · ${w} beobachtet` : ""}</span></a>`; }).join("")}</div></div>`).join("");
 }
-const VIEWS = { areas: "viewAreas", more: "viewMore", area: "viewArea", outlook: "viewOutlook", vacation: "viewVacation", widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
+const VIEWS = { areas: "viewAreas", more: "viewMore", area: "viewArea", outlook: "viewOutlook", vacation: "viewVacation", weekend: "viewWeekend", widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
 // Five sections; each view belongs to one, sections with several pages get a sub-navigation.
 const SECTIONS = {
   heute: { views: ["watch"], sub: [] },
   gebiete: { views: ["areas", "area", "map", "all"], sub: [["gebiete", "Gebiete", ["areas", "area"]], ["karte", "Karte", ["map"]], ["alle", "Alle Cams", ["all"]]] },
-  planen: { views: ["plan", "vacation", "outlook"], sub: [["planen", "7 Tage", ["plan"]], ["urlaub", "Urlaub finden", ["vacation"]], ["ausblick", "Ausblick", ["outlook"]]] },
+  planen: { views: ["plan", "weekend", "vacation", "outlook"], sub: [["planen", "7 Tage", ["plan"]], ["wochenende", "Wochenende", ["weekend"]], ["urlaub", "Urlaub finden", ["vacation"]], ["ausblick", "Ausblick", ["outlook"]]] },
   saison: { views: ["season", "event"], sub: [] },
   mehr: { views: ["more", "widget"], sub: [["mehr", "Einstellungen", ["more"]], ["widget", "iPhone-Widget", ["widget"]]] },
 };
@@ -588,6 +589,7 @@ function route() {
   else if (id === "mehr") { showView("more"); $("moreWatch").textContent = `${watched().length} Cams, davon ${added.size} nur in diesem Browser hinzugefügt.`; }
   else if (id.startsWith("gebiet-")) { showView("area"); window.scrollTo(0, 0); renderArea(ctx, id.slice(7)); }
   else if (id === "ausblick") { showView("outlook"); renderOutlookPage(ctx); }
+  else if (id === "wochenende") { showView("weekend"); renderWeekend(ctx); }
   else if (id === "urlaub") { showView("vacation"); renderVacation(ctx); }
   else if (id === "widget") { showView("widget"); renderWidgetPage(); }
   else if (id === "planen") { showView("plan"); renderPlanner(ctx); }
@@ -601,6 +603,7 @@ window.addEventListener("hashchange", route);
 $("home").onclick = () => { location.hash = ""; };
 initOutlookPage(ctx);
 initVacation(ctx);
+initWeekend(ctx);
 initSearch(ctx);
 initWidgetPage();
 
