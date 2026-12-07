@@ -1,6 +1,6 @@
 // Map view: relief, ski areas, cams, rain/snow radar (RainViewer) and the DWD snow map (grid.json).
-import { AREAS } from "./areas.js?v=mxd9cl43";
-import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached, touch } from "./util.js?v=mxd9cl43";
+import { AREAS } from "./areas.js?v=mxd9j103";
+import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached, touch } from "./util.js?v=mxd9j103";
 
 const LEAFLET = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
 let L, map, layers = {}, radar = { frames: [], idx: 0, timer: null }, mode = "radar", ctxRef;

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/visibility.mjs, scripts/stations.mjs, scripts/widget.mjs, scripts/outlook.mjs, scripts/grid.mjs, watchlist.json]
+    paths: [scripts/visibility.mjs, scripts/stations.mjs, scripts/widget.mjs, scripts/outlook.mjs, scripts/grid.mjs, scripts/resorts.mjs, watchlist.json]
 
 permissions:
   contents: write
@@ -33,10 +33,14 @@ jobs:
           git show origin/data:outlook.json > prev-outlook.json || true
           git show origin/data:climate.json > prev-climate.json || true
           git show origin/data:grid.json > prev-grid.json || true
+          git show origin/data:resorts.json > prev-resorts.json || true
       - name: Score cam images
         run: node scripts/visibility.mjs prev-vis.json vis.json prev-vis-history.json vis-history.json
       - name: Collect measured snow depth
         run: node scripts/stations.mjs stations.json
+      - name: Weekend destinations (DWD stations)
+        continue-on-error: true
+        run: node scripts/resorts.mjs resorts.json
       - name: Build long-range outlook (every 6 h)
         continue-on-error: true
         run: node scripts/outlook.mjs prev-outlook.json outlook.json prev-climate.json climate.json
@@ -49,7 +53,7 @@ jobs:
       # Scores live on their own branch (one commit, replaced each run) so main stays clean.
       - name: Publish to data branch
         run: |
-          mkdir out && cp vis.json vis-history.json stations.json out/ && { [ -s outlook.json ] && cp outlook.json out/ || { [ -s prev-outlook.json ] && cp prev-outlook.json out/outlook.json; } || true; } && { [ -s climate.json ] && cp climate.json out/ || { [ -s prev-climate.json ] && cp prev-climate.json out/climate.json; } || true; } && { [ -s grid.json ] && cp grid.json out/ || { [ -s prev-grid.json ] && cp prev-grid.json out/grid.json; } || true; } && { [ -f widget.json ] && cp widget.json out/ || { [ -s prev-widget.json ] && cp prev-widget.json out/widget.json; } || true; } && cd out
+          mkdir out && cp vis.json vis-history.json stations.json out/ && { [ -s outlook.json ] && cp outlook.json out/ || { [ -s prev-outlook.json ] && cp prev-outlook.json out/outlook.json; } || true; } && { [ -s climate.json ] && cp climate.json out/ || { [ -s prev-climate.json ] && cp prev-climate.json out/climate.json; } || true; } && { [ -s grid.json ] && cp grid.json out/ || { [ -s prev-grid.json ] && cp prev-grid.json out/grid.json; } || true; } && { [ -s resorts.json ] && cp resorts.json out/ || { [ -s prev-resorts.json ] && cp prev-resorts.json out/resorts.json; } || true; } && { [ -f widget.json ] && cp widget.json out/ || { [ -s prev-widget.json ] && cp prev-widget.json out/widget.json; } || true; } && cd out
           git init -q -b data
           git config user.name "snowwatch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
