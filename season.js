@@ -1,8 +1,8 @@
 // Season: first snow per season, snow events from the log, and the same-day comparison across years.
-import { fetchArchiveDaily, fetchHistory, snowBetween, snowEventStart } from "./snow.js?v=mxd8y6st";
-import { findClear, lastSnowHour } from "./clarity.js?v=mxd8y6st";
-import { hasArchive, findFrame, latestUrl } from "./archive.js?v=mxd8y6st";
-import { H, DAY, $, esc, f0, f1, fmtDM, fmtWhen, fmtDate, fmtSpan, dayKey, noonOf, lastDaylight, nextDaylight, cached } from "./util.js?v=mxd8y6st";
+import { fetchArchiveDaily, fetchHistory, snowBetween, snowEventStart } from "./snow.js?v=mxd94s8x";
+import { findClear, lastSnowHour } from "./clarity.js?v=mxd94s8x";
+import { hasArchive, findFrame, latestUrl } from "./archive.js?v=mxd94s8x";
+import { H, DAY, $, esc, f0, f1, fmtDM, fmtWhen, fmtDate, fmtSpan, dayKey, noonOf, lastDaylight, nextDaylight, cached } from "./util.js?v=mxd94s8x";
 
 const FIRST_CM = 2;         // a day with at least this much new snow counts as "first snow"
 const SEASONS_BACK = 5;

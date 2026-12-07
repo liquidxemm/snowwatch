@@ -1,6 +1,6 @@
 // Map view: relief, ski areas, cams, rain/snow radar (RainViewer) and the DWD snow map (grid.json).
-import { AREAS } from "./areas.js?v=mxd8y6st";
-import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached, touch } from "./util.js?v=mxd8y6st";
+import { AREAS } from "./areas.js?v=mxd94s8x";
+import { $, esc, f0, fmtTime, fmtWd, fmtDM, cached, touch } from "./util.js?v=mxd94s8x";
 
 const LEAFLET = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
 let L, map, layers = {}, radar = { frames: [], idx: 0, timer: null }, mode = "radar", ctxRef;
@@ -133,16 +133,19 @@ async function loadGrid(m) {
   for (let r = 0; r < Hh; r++) {
     const lat = (2 * Math.atan(Math.exp(y1 - (r + .5) / Hh * (y1 - y0))) - Math.PI / 2) * 180 / Math.PI;
     for (let c = 0; c < W; c++) {
-      const col = colour(stops, sample(field, lat, box.lon0 + (c + .5) / W * (box.lon1 - box.lon0)));
+      const lon = box.lon0 + (c + .5) / W * (box.lon1 - box.lon0);
+      const col = colour(stops, sample(field, lat, lon));
       if (!col) continue;
+      // fade out over the outer grid cell so the field has no hard rectangle edge
+      const edge = Math.min(lat - box.lat0, box.lat1 - lat, lon - box.lon0, box.lon1 - lon) / step;
       const o = (r * W + c) * 4;
-      img.data[o] = col[0]; img.data[o + 1] = col[1]; img.data[o + 2] = col[2]; img.data[o + 3] = col[3] * 255;
+      img.data[o] = col[0]; img.data[o + 1] = col[1]; img.data[o + 2] = col[2]; img.data[o + 3] = col[3] * 255 * Math.min(1, Math.max(0, edge));
     }
   }
   g.putImageData(img, 0, 0);
   L.imageOverlay(cv.toDataURL(), [[box.lat0, box.lon0], [box.lat1, box.lon1]], { opacity: 1, interactive: false, className: "snowfield" }).addTo(layers.grid);
   legend(depthMode ? "depth" : "snow");
-  const upd = new Date(grid.updated).toLocaleString("de-AT", { weekday: "short", hour: "2-digit", minute: "2-digit" });
+  const upd = new Date(grid.updated).toLocaleString("de-DE", { weekday: "short", hour: "2-digit", minute: "2-digit" });
   const when = depthMode ? "Schneehöhe heute Mittag"
     : (() => { const t0 = Date.parse(grid.days[0] + "T12:00:00Z"), t1 = Date.parse(grid.days[days - 1] + "T12:00:00Z"); return `Neuschnee ${fmtWd(t0)} ${fmtDM(t0)}${days > 1 ? ` bis ${fmtWd(t1)} ${fmtDM(t1)}` : ""}`; })();
   $("mapNote").textContent = `${when} · ${grid.model}, Gitter ${String(step).replace(".", ",")}° (rund 12 × 17 km), gerechnet ${upd}. Werte gelten für die Geländehöhe des Gitterpunkts, Gipfel bekommen meist mehr. ${touch ? "Tippe" : "Fahre"} auf die Karte für den Wert an einer Stelle.`;

@@ -477,6 +477,21 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   .figs.pack { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .tile .frame img { transition: none; } .loading::after { animation: none; } }
+
+/* vacation finder */
+.vacbar { flex-wrap: wrap; row-gap: 8px; }
+.vacbar .seg .mute { margin-right: 8px; }
+.vbig { border-left: 3px solid var(--accent); padding: 8px 12px; margin: 18px 0 6px; font-size: 14px; }
+.vlist { margin-top: 14px; border-top: 1px solid var(--ink); }
+.vrow { display: grid; grid-template-columns: 1.3fr 1.1fr 1.4fr 1fr auto; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--rule); align-items: start; }
+.vrow b { display: block; font-weight: 500; font-size: 15px; }
+.vrow span { display: block; color: var(--mute); font-size: 12.5px; margin-top: 2px; }
+.vrow .c-voll { color: var(--accent); }
+.vgo { font-size: 13px; white-space: nowrap; }
+@media (max-width: 860px) {
+  .vrow { grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+  .vgo { grid-column: 1 / -1; justify-self: start; }
+}
 </style>
 </head>
 <body>
@@ -613,6 +628,18 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   </section>
 
   <!-- Outlook -->
+  <!-- Vacation finder -->
+  <section id="viewVacation" hidden>
+    <div class="camhead grid12"><h1>Urlaub finden</h1>
+      <div class="meta"><span>Wenig Urlaubstage, viel Skifahren: Feiertage in Hessen, Schnee, Andrang</span></div></div>
+    <div class="modebar vacbar">
+      <span class="seg" id="vacBudget" aria-label="Urlaubstage"><span class="mute">Urlaubstage</span><button data-v="0">0</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button><button data-v="8">8</button><button data-v="10">10</button></span>
+      <span class="seg" id="vacTravel" aria-label="Fahrzeit"><span class="mute">Fahrt bis</span><button data-v="4.5">4½ h</button><button data-v="5.5">5½ h</button><button data-v="6">6 h</button><button data-v="9">egal</button></span>
+      <span class="seg" id="vacSort" aria-label="Sortierung"><span class="mute">Sortieren</span><button data-v="best">Ausbeute</button><button data-v="snow">Schnee</button><button data-v="quiet">Ruhe</button><button data-v="cheap">Wenig Urlaub</button></span>
+    </div>
+    <div id="vacOut"></div>
+  </section>
+
   <section id="viewOutlook" hidden>
     <div class="camhead grid12"><h1>Ausblick</h1>
       <div class="meta"><span>Urlaubs-Check, Großwetterlage und Saisonprognose</span><span id="olUpdated"></span></div></div>
@@ -725,6 +752,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxd8y6st"></script>
+<script type="module" src="app.js?v=mxd94s8x"></script>
 </body>
 </html>

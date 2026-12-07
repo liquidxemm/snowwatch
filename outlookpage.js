@@ -1,15 +1,15 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxd8y6st";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxd8y6st";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxd94s8x";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxd94s8x";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 const CLIMATE_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/climate.json";
 let ol = null, region = null, trip = null, climateP = null;
-const loadClimate = () => (climateP ||= fetch(CLIMATE_URL + "?t=" + Math.floor(Date.now() / 6 / 3600e3)).then(r => r.json()).then(j => j.regions || {}).catch(() => ({})));
-const qtl = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); return a.length ? a[Math.min(a.length - 1, Math.floor(q * (a.length - 1) + .5))] : null; };
+export const loadClimate = () => (climateP ||= fetch(CLIMATE_URL + "?t=" + Math.floor(Date.now() / 6 / 3600e3)).then(r => r.json()).then(j => j.regions || {}).catch(() => ({})));
+export const qtl = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); return a.length ? a[Math.min(a.length - 1, Math.floor(q * (a.length - 1) + .5))] : null; };
 // days since 1 October of the winter a date belongs to
-const seasonOff = d => { const y = +d.slice(0, 4), m = +d.slice(5, 7), sy = m >= 10 ? y : y - 1; return Math.round((Date.parse(d + "T12:00:00Z") - Date.parse(`${sy}-10-01T12:00:00Z`)) / DAY); };
+export const seasonOff = d => { const y = +d.slice(0, 4), m = +d.slice(5, 7), sy = m >= 10 ? y : y - 1; return Math.round((Date.parse(d + "T12:00:00Z") - Date.parse(`${sy}-10-01T12:00:00Z`)) / DAY); };
 
 export async function loadOutlook() {
   if (!ol) ol = await fetch(OUTLOOK_URL + "?t=" + Math.floor(Date.now() / 1800e3)).then(r => r.json());
@@ -107,7 +107,7 @@ function renderDrivers() {
   if (ol.nao) cards.push(["Nordatlantische Oszillation (NAO)", indexText(ol.nao, "NAO"), indexChart(ol.nao)]);
   $("olDrivers").innerHTML = cards.map(([title, t, chart]) => `<div class="drv${t.ssw ? " hot" : ""}"><dt>${title}</dt>
     <dd><b>${t.value}</b><span class="dname">${t.name}</span><span class="dsub">${t.sub}</span>${chart}<p>${t.alps}</p></dd></div>`).join("");
-  $("olUpdated").textContent = `Stand ${new Date(ol.updated).toLocaleString("de-AT", { day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" })}`;
+  $("olUpdated").textContent = `Stand ${new Date(ol.updated).toLocaleString("de-DE", { day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" })}`;
 }
 
 // 5-week ensemble and seasonal tables for one region (also used on the area pages)
@@ -124,7 +124,7 @@ export function seasonHtml(sea) {
   const maxS = Math.max(150, ...(sea?.months || []).map(m => m.snowPct || 0));
   return sea ? `<div class="scrollx"><table class="ptab wk"><thead><tr><th class="l">Monat</th><th>Neuschnee</th><th>im Vergleich zum Mittel 1991–2020</th><th>Temperatur</th><th>Abweichung</th></tr></thead><tbody>
     ${sea.months.map(m => { const t = Date.parse(m.month + "-15T12:00:00Z"), p = m.snowPct;
-      return `<tr><th class="l">${new Date(t).toLocaleDateString("de-AT", { month: "long", year: "numeric" })}</th>
+      return `<tr><th class="l">${new Date(t).toLocaleDateString("de-DE", { month: "long", year: "numeric" })}</th>
       <td><b>${f0(m.snow)} cm</b><span class="rng">${f0(m.snowLo)}–${f0(m.snowHi)}</span></td>
       <td>${p == null ? "–" : `<span class="spct"><i style="width:${Math.min(100, p / maxS * 100)}%" class="${p >= 110 ? "up" : p <= 90 ? "down" : ""}"></i><em style="left:${100 / maxS * 100}%"></em></span>${p} %`}</td>
       <td>${f1(m.temp)} °C</td><td class="${m.tempAnom > .5 ? "warm" : m.tempAnom < -.5 ? "cold" : ""}">${m.tempAnom == null ? "–" : `${sign(m.tempAnom)} °C`}</td></tr>`; }).join("")}</tbody></table></div>
@@ -279,7 +279,7 @@ function packChart(c, today) {
   const max = Math.max(20, ...band.flatMap(b => [b[2], b[3]])) * 1.08;
   const x = k => (k / Math.max(1, n - 1)) * W, y = v => Hh - (v / max) * Hh;
   const a = c.oA - c.o0;
-  const ticks = []; for (let k = 0; k < n; k++) { const d = new Date(Date.parse(today + "T12:00:00Z") + k * DAY); if (d.getUTCDate() === 1 || k === 0) ticks.push([k, k === 0 ? "heute" : d.toLocaleDateString("de-AT", { month: "short", timeZone: "UTC" })]); }
+  const ticks = []; for (let k = 0; k < n; k++) { const d = new Date(Date.parse(today + "T12:00:00Z") + k * DAY); if (d.getUTCDate() === 1 || k === 0) ticks.push([k, k === 0 ? "heute" : d.toLocaleDateString("de-DE", { month: "short", timeZone: "UTC" })]); }
   return `<svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" class="pchart" role="img" aria-label="Erwartete Schneehöhe bis zur Abreise">
       <rect x="${x(a)}" y="0" width="${Math.max(2, x(n - 1) - x(a))}" height="${Hh}" fill="var(--faint)"/>
       <polygon points="${band.map((b, k) => `${x(k).toFixed(1)},${y(b[2]).toFixed(1)}`).join(" ")} ${band.slice().reverse().map((b, i) => `${x(n - 1 - i).toFixed(1)},${y(b[0]).toFixed(1)}`).join(" ")}" fill="color-mix(in srgb, var(--accent) 20%, transparent)"/>
@@ -306,4 +306,10 @@ export function conditionStrip(h) {
   return `<div class="conds">${show.map(x => `<div class="cnd ${x.type}${x.d === today ? " now" : ""}"><b>${x.d === today ? "Heute" : dLabel(x.d)}</b><span>${x.label}</span><small>${esc(x.why)}</small></div>`).join("")}</div>
     <p class="note">Beschneiung: in ${mkPast} der letzten ${past7.length} Nächte kalt und trocken genug (Feuchttemperatur unter −2,5 °C, mindestens 4 Stunden), in den nächsten ${next.length} Nächten ${mkNext}.
     Wie viel davon wirklich Kunstschnee ist, veröffentlichen die Skigebiete nicht. Der Zustand ist aus dem Wetter abgeleitet, auf Höhe der Cam.</p>`;
+}
+
+// Open the trip check for a region and dates (used by the vacation finder)
+export function setTrip(regionId, from, to) {
+  region = regionId; store.set("olRegion", regionId);
+  $("tripFrom").value = from; $("tripTo").value = to;
 }
