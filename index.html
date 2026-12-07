@@ -261,6 +261,30 @@ h2 .mute, h2 .seg { font-weight: 400; }
 .orow .days i { font-style: normal; font-size: 11px; height: 26px; display: grid; place-items: center; font-variant-numeric: tabular-nums;
   background: color-mix(in srgb, var(--accent) calc(var(--h) * 70%), var(--faint)); color: var(--ink); }
 
+/* sections and sub-navigation */
+.bar .sections { display: flex; gap: 22px; }
+.bar .sections a { color: var(--mute); text-decoration: none; font-size: 14px; }
+.bar .sections a:hover, .bar .sections a[aria-current="page"] { color: var(--ink); }
+.bar .sections a[aria-current="page"] { font-weight: 600; }
+.bar .stat { color: var(--mute); font-size: 12px; }
+.subnav { display: flex; gap: 18px; flex-wrap: wrap; padding: 10px 0 0; font-size: 13px; }
+.subnav a { color: var(--mute); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
+.subnav a:hover { color: var(--ink); } .subnav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.moreitem { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--gutter); align-items: center; padding: 14px 0; border-bottom: 1px solid var(--rule); max-width: 820px; }
+.moreitem b { display: block; font-weight: 500; } .moreitem span { font-size: 13px; color: var(--mute); }
+.moreitem .wbtn { text-decoration: none; display: inline-block; }
+.sources { list-style: none; padding: 0; margin: 14px 0 0; max-width: 820px; display: grid; gap: 8px; font-size: 14px; }
+.sources b { display: inline-block; min-width: 14em; font-weight: 500; }
+.agroup h3 { font-size: 12px; color: var(--mute); font-weight: 600; margin: 26px 0 10px; text-transform: uppercase; letter-spacing: .06em; }
+.agrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 22px var(--gutter); }
+.acard { text-align: left; display: block; text-decoration: none; color: inherit; }
+.acard .frame { display: block; aspect-ratio: 16 / 9; background: var(--faint); overflow: hidden; }
+.acard .frame img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+.acard:hover .frame img { transform: scale(1.03); }
+.acard b { display: block; font-weight: 500; margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--ink); }
+.acard:hover b { color: var(--accent); }
+.acard span { font-size: 12px; color: var(--mute); }
+
 /* search */
 .searchbox { position: relative; flex: 1 1 240px; max-width: 340px; }
 .searchbox input { width: 100%; font: inherit; font-size: 14px; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: 3px 0; }
@@ -431,6 +455,16 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   .figs { grid-template-columns: 1fr 1fr; }
   .figs .wide2 { grid-column: 1 / -1; }
   .searchbox { order: 3; flex-basis: 100%; max-width: none; }
+  /* phone: sections become a bar at the bottom */
+  body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  .bar .sections { position: fixed; z-index: 900; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+    background: var(--paper); border-top: 1px solid var(--ink); padding: 0 max(8px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(8px, env(safe-area-inset-left, 0px)); }
+  .bar .sections a { text-align: center; padding: 14px 0 12px; font-size: 13px; }
+  .bar .sections a[aria-current="page"] { box-shadow: inset 0 2px 0 var(--accent); }
+  .moreitem { grid-template-columns: 1fr; }
+  .moreitem .wbtn { justify-self: start; }
+  .agrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+  .acard b { font-size: 14px; }
   .figs.pack { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .tile .frame img { transition: none; } .loading::after { animation: none; } }
@@ -441,18 +475,12 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   <header class="bar">
     <b id="home">Snowwatch</b>
     <div class="searchbox"><input type="search" id="search" placeholder="Gebiet oder Cam suchen" aria-label="Gebiet oder Cam suchen" autocomplete="off" role="combobox" aria-controls="searchResults"><div id="searchResults" class="sresults" role="listbox" hidden></div></div>
-    <nav role="tablist">
-      <button role="tab" id="tabWatch" aria-selected="true">Übersicht</button>
-      <button role="tab" id="tabPlan" aria-selected="false">Planen</button>
-      <button role="tab" id="tabOutlook" aria-selected="false">Ausblick</button>
-      <button role="tab" id="tabMap" aria-selected="false">Karte</button>
-      <button role="tab" id="tabSeason" aria-selected="false">Saison</button>
-      <button role="tab" id="tabAll" aria-selected="false">Alle Cams</button>
-      <button role="tab" id="tabWidget" aria-selected="false">iPhone-Widget</button>
-      <button id="btnNotify">Ton aus</button>
-      <button id="btnRefresh" title="Jetzt aktualisieren"><span id="status">Lädt</span></button>
+    <nav class="sections" id="sections" aria-label="Bereiche">
+      <a href="#" data-sec="heute">Heute</a><a href="#gebiete" data-sec="gebiete">Gebiete</a><a href="#planen" data-sec="planen">Planen</a><a href="#saison" data-sec="saison">Saison</a><a href="#mehr" data-sec="mehr">Mehr</a>
     </nav>
+    <button id="btnRefresh" class="stat" title="Jetzt aktualisieren"><span id="status">Lädt</span></button>
   </header>
+  <nav class="subnav" id="subnav" aria-label="Unterseiten" hidden></nav>
   <div id="banner" hidden></div>
 
   <!-- Overview -->
@@ -529,6 +557,31 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
     <div id="robust"></div>
     <h2>Log</h2>
     <div class="log" id="log"></div>
+  </section>
+
+  <!-- Areas index -->
+  <section id="viewAreas" hidden>
+    <div class="camhead grid12"><h1>Gebiete</h1><div class="meta"><span>Alles zu einem Skigebiet auf einer Seite</span><span id="areasCount"></span></div></div>
+    <div id="areasList"></div>
+  </section>
+
+  <!-- More -->
+  <section id="viewMore" hidden>
+    <div class="camhead grid12"><h1>Mehr</h1><div class="meta"><span>Einstellungen und Infos</span></div></div>
+    <h2>Benachrichtigungen</h2>
+    <div class="moreitem"><div><b>Ton und Mitteilungen in diesem Browser</b><span>Ein Signalton und eine Mitteilung, wenn an einer beobachteten Cam Schneefall beginnt, solange die Seite offen ist.</span></div><button id="btnNotify" class="wbtn">Ton aus</button></div>
+    <div class="moreitem"><div><b>iPhone-Widget</b><span>Ausblick und Live-Bilder auf dem Home-Bildschirm, mit der kostenlosen App Scriptable.</span></div><a href="#widget" class="wbtn">Einrichten</a></div>
+    <h2>Beobachtete Cams</h2>
+    <div class="moreitem"><div><b>Deine Auswahl</b><span id="moreWatch"></span></div><a href="#alle" class="wbtn">Cams wählen</a></div>
+    <h2>Datenquellen</h2>
+    <ul class="sources">
+      <li><b>Wetter und Prognosen</b> Open-Meteo: MeteoSchweiz ICON-CH1/CH2, DWD ICON-D2/EU, ECMWF; Ensemble GFS; Saisonprognose CFSv2; Reanalyse ERA5</li>
+      <li><b>Cams</b> foto-webcam.eu, Panomax, Roundshot</li>
+      <li><b>Schneehöhe gemessen</b> SLF (IMIS), Lawinenwarndienste Tirol, Südtirol, Trentino</li>
+      <li><b>Lawinenberichte</b> SLF, avalanche.report (EUREGIO); Regionen EAWS</li>
+      <li><b>Großwetterlage</b> NOAA CPC (El Niño, AO, NAO), GFS (Polarwirbel)</li>
+      <li><b>Radar und Karte</b> RainViewer, OpenStreetMap</li>
+    </ul>
   </section>
 
   <!-- Area -->
@@ -663,6 +716,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxd634xo"></script>
+<script type="module" src="app.js?v=mxd660ig"></script>
 </body>
 </html>

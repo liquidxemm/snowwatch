@@ -21,6 +21,10 @@ Alpine webcams in one place, with a ping to your phone when it starts snowing at
 
 Snow detection uses [Open-Meteo](https://open-meteo.com) forecasts downscaled to each cam's altitude, not image analysis. It can be off by an hour or miss very local showers.
 
+## Structure
+
+Five sections (a bar at the bottom on phones): **Heute** (your cams, snow outlook, table), **Gebiete** (area index and area pages, map, all cams), **Planen** (7 days, trip check and large-scale weather), **Saison** (snow events, first snow, log), **Mehr** (notifications, iPhone widget, data sources). Search is in the top bar on every page. Old links keep working.
+
 ## Setup (once)
 
 1. **Turn on the dashboard**: repo *Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save*. After a minute it's at `https://liquidxemm.github.io/snowwatch/`.

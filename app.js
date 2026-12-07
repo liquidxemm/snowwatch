@@ -1,14 +1,14 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd634xo";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd634xo";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd634xo";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd634xo";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd634xo";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd634xo";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd634xo";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd634xo";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd634xo";
-import { initSearch, renderArea, findCams } from "./areas.js?v=mxd634xo";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd634xo";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd660ig";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd660ig";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd660ig";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd660ig";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd660ig";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd660ig";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd660ig";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd660ig";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd660ig";
+import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxd660ig";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd660ig";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -546,16 +546,45 @@ async function refresh() {
 }
 
 /* ---------- navigation ---------- */
-const VIEWS = { area: "viewArea", outlook: "viewOutlook", widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
-const TABS = { outlook: "tabOutlook", widget: "tabWidget", watch: "tabWatch", all: "tabAll", plan: "tabPlan", map: "tabMap", season: "tabSeason", event: "tabSeason" };
+// Areas index: every area with a picture of its highest cam that has one, grouped by country
+const COUNTRY = { at: "Österreich", ch: "Schweiz", it: "Italien", de: "Deutschland", fr: "Frankreich" };
+function renderAreas() {
+  const list = AREAS.map(a => ({ a, cams: areaCams(a, catalog) })).filter(x => x.cams.length);
+  const groups = {};
+  list.forEach(x => { (groups[x.cams[0].country] ||= []).push(x); });
+  $("areasCount").textContent = `${list.length} Gebiete · ${list.reduce((s, x) => s + x.cams.length, 0)} Cams`;
+  const thumb = c => c.img.includes("foto-webcam.eu") ? c.img.replace("/816.jpg", "/400.jpg") : c.source === "panomax" ? c.img.replace(/recent_\w+\.jpg$/, "recent_optimized.jpg") : c.img;
+  $("areasList").innerHTML = Object.keys(COUNTRY).filter(k => groups[k]).map(k => `<div class="agroup"><h3>${COUNTRY[k]}</h3><div class="agrid">${groups[k].sort((x, y) => x.a.name.localeCompare(y.a.name, "de")).map(({ a, cams }) => {
+    const pic = cams.find(c => c.img), w = cams.filter(c => isWatched(c.id)).length, el = cams.map(c => c.elev);
+    return `<a class="acard" href="#gebiet-${a.id}"><span class="frame">${pic ? `<img src="${esc(thumb(pic))}" alt="" loading="lazy">` : ""}</span><b>${esc(a.name)}</b>
+      <span>${cams.length} Cams · ${Math.min(...el)}–${Math.max(...el)} m${w ? ` · ${w} beobachtet` : ""}</span></a>`; }).join("")}</div></div>`).join("");
+}
+const VIEWS = { areas: "viewAreas", more: "viewMore", area: "viewArea", outlook: "viewOutlook", widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
+// Five sections; each view belongs to one, sections with several pages get a sub-navigation.
+const SECTIONS = {
+  heute: { views: ["watch"], sub: [] },
+  gebiete: { views: ["areas", "area", "map", "all"], sub: [["gebiete", "Gebiete", ["areas", "area"]], ["karte", "Karte", ["map"]], ["alle", "Alle Cams", ["all"]]] },
+  planen: { views: ["plan", "outlook"], sub: [["planen", "7 Tage", ["plan"]], ["ausblick", "Urlaub und Großwetterlage", ["outlook"]]] },
+  saison: { views: ["season", "event"], sub: [] },
+  mehr: { views: ["more", "widget"], sub: [["mehr", "Einstellungen", ["more"]], ["widget", "iPhone-Widget", ["widget"]]] },
+};
+let lastSection = "heute";
 function showView(v) {
   for (const [k, id] of Object.entries(VIEWS)) $(id).hidden = k !== v;
-  for (const [k, id] of Object.entries(TABS)) if (k !== "event") $(id).setAttribute("aria-selected", TABS[v] === id);
+  // a cam view stays in the section it was opened from
+  const sec = v === "cam" ? lastSection : Object.keys(SECTIONS).find(k => SECTIONS[k].views.includes(v)) || "heute";
+  lastSection = sec;
+  document.querySelectorAll("#sections a").forEach(a => { if (a.dataset.sec === sec) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  const sub = SECTIONS[sec].sub;
+  $("subnav").hidden = !sub.length || v === "cam";
+  $("subnav").innerHTML = sub.map(([hash, label, views]) => `<a href="#${hash}"${views.includes(v) ? ' aria-current="page"' : ""}>${label}</a>`).join("");
   if (v !== "cam") { cv.playing = false; cv.token++; }
 }
 function route() {
   const id = decodeURIComponent(location.hash.slice(1));
   if (id === "alle") { showView("all"); renderCatalog(); }
+  else if (id === "gebiete") { showView("areas"); renderAreas(); }
+  else if (id === "mehr") { showView("more"); $("moreWatch").textContent = `${watched().length} Cams, davon ${added.size} nur in diesem Browser hinzugefügt.`; }
   else if (id.startsWith("gebiet-")) { showView("area"); window.scrollTo(0, 0); renderArea(ctx, id.slice(7)); }
   else if (id === "ausblick") { showView("outlook"); renderOutlookPage(ctx); }
   else if (id === "widget") { showView("widget"); renderWidgetPage(); }
@@ -567,17 +596,11 @@ function route() {
   else { showView("watch"); renderWatch(); }
 }
 window.addEventListener("hashchange", route);
-$("tabWatch").onclick = () => { location.hash = ""; };
 $("home").onclick = () => { location.hash = ""; };
-$("tabAll").onclick = () => { location.hash = "alle"; };
-$("tabPlan").onclick = () => { location.hash = "planen"; };
-$("tabWidget").onclick = () => { location.hash = "widget"; };
-$("tabOutlook").onclick = () => { location.hash = "ausblick"; };
 initOutlookPage(ctx);
 initSearch(ctx);
 initWidgetPage();
-$("tabMap").onclick = () => { location.hash = "karte"; };
-$("tabSeason").onclick = () => { location.hash = "saison"; };
+
 $("planSort").addEventListener("change", () => renderPlanner(ctx));
 initMapControls();
 initOutlook(ctx);
