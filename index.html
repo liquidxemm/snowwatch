@@ -261,6 +261,16 @@ h2 .mute, h2 .seg { font-weight: 400; }
 .orow .days i { font-style: normal; font-size: 11px; height: 26px; display: grid; place-items: center; font-variant-numeric: tabular-nums;
   background: color-mix(in srgb, var(--accent) calc(var(--h) * 70%), var(--faint)); color: var(--ink); }
 
+/* search */
+.searchbox { position: relative; flex: 1 1 240px; max-width: 340px; }
+.searchbox input { width: 100%; font: inherit; font-size: 14px; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: 3px 0; }
+.searchbox input:focus { border-bottom-color: var(--ink); outline: none; }
+.sresults { position: absolute; z-index: 1000; left: 0; right: 0; top: calc(100% + 6px); background: var(--paper); border: 1px solid var(--ink); display: grid; max-height: 70vh; overflow: auto; }
+.sresults button { display: grid; gap: 1px; text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+.sresults button b { font-weight: 500; } .sresults button span { font-size: 12px; color: var(--mute); }
+.sresults button[aria-selected="true"], .sresults button:hover { background: var(--faint); }
+.sresults .note { margin: 8px 10px; }
+
 /* outlook */
 .tripin { display: inline-flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; font-weight: 400; }
 .tripin input, .tripin select { font: inherit; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; padding: 2px 0; }
@@ -420,6 +430,7 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   .cmp .side { grid-column: 1 / -1; }
   .figs { grid-template-columns: 1fr 1fr; }
   .figs .wide2 { grid-column: 1 / -1; }
+  .searchbox { order: 3; flex-basis: 100%; max-width: none; }
   .figs.pack { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .tile .frame img { transition: none; } .loading::after { animation: none; } }
@@ -429,6 +440,7 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 <div class="wrap">
   <header class="bar">
     <b id="home">Snowwatch</b>
+    <div class="searchbox"><input type="search" id="search" placeholder="Gebiet oder Cam suchen" aria-label="Gebiet oder Cam suchen" autocomplete="off" role="combobox" aria-controls="searchResults"><div id="searchResults" class="sresults" role="listbox" hidden></div></div>
     <nav role="tablist">
       <button role="tab" id="tabWatch" aria-selected="true">Übersicht</button>
       <button role="tab" id="tabPlan" aria-selected="false">Planen</button>
@@ -517,6 +529,25 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
     <div id="robust"></div>
     <h2>Log</h2>
     <div class="log" id="log"></div>
+  </section>
+
+  <!-- Area -->
+  <section id="viewArea" hidden>
+    <div class="camhead grid12" id="aHead"></div>
+    <dl class="figs" id="aFacts"></dl>
+    <div id="aLead"></div>
+    <h2>Cams <span class="mute">Klick öffnet Zeitraffer, Vorher/Nachher und Saisons</span></h2>
+    <div class="wall" id="aWall"></div>
+    <h2>Nächste 7 Tage <span class="mute">Neuschnee in cm, Median der Modelle</span></h2>
+    <div id="aPlan"></div>
+    <h2>Schneezustand <span class="mute">aus dem Wetter abgeleitet</span></h2>
+    <div id="aCond"></div>
+    <h2>Nächste 5 Wochen <span class="mute">Ensemble</span></h2>
+    <div id="aWeeks"></div>
+    <h2>Saison <span class="mute">im Vergleich zum Mittel</span></h2>
+    <div id="aSeason"></div>
+    <h2>Schneeereignisse</h2>
+    <div id="aEvents"></div>
   </section>
 
   <!-- Outlook -->
@@ -632,6 +663,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxd5eh3l"></script>
+<script type="module" src="app.js?v=mxd5x0i9"></script>
 </body>
 </html>

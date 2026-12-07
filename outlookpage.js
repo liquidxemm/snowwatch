@@ -1,7 +1,7 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxd5eh3l";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxd5eh3l";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxd5x0i9";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxd5x0i9";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 const CLIMATE_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/climate.json";
@@ -11,7 +11,7 @@ const qtl = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); retu
 // days since 1 October of the winter a date belongs to
 const seasonOff = d => { const y = +d.slice(0, 4), m = +d.slice(5, 7), sy = m >= 10 ? y : y - 1; return Math.round((Date.parse(d + "T12:00:00Z") - Date.parse(`${sy}-10-01T12:00:00Z`)) / DAY); };
 
-async function loadOutlook() {
+export async function loadOutlook() {
   if (!ol) ol = await fetch(OUTLOOK_URL + "?t=" + Math.floor(Date.now() / 1800e3)).then(r => r.json());
   return ol;
 }
@@ -110,17 +110,19 @@ function renderDrivers() {
   $("olUpdated").textContent = `Stand ${new Date(ol.updated).toLocaleString("de-AT", { day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" })}`;
 }
 
-function renderRegion() {
-  const ens = ol.ensemble?.[region], sea = ol.seasonal?.[region];
-  $("olWeeks").innerHTML = ens ? `<div class="scrollx"><table class="ptab wk"><thead><tr><th class="l">Woche</th><th>Neuschnee (Median)</th><th>Spanne 10–90 %</th><th>Chance 10 cm+</th><th>Chance 30 cm+</th><th>Temperatur</th></tr></thead><tbody>
+// 5-week ensemble and seasonal tables for one region (also used on the area pages)
+export function weeksHtml(ens) {
+  return ens ? `<div class="scrollx"><table class="ptab wk"><thead><tr><th class="l">Woche</th><th>Neuschnee (Median)</th><th>Spanne 10–90 %</th><th>Chance 10 cm+</th><th>Chance 30 cm+</th><th>Temperatur</th></tr></thead><tbody>
     ${ens.weeks.map((w, i) => `<tr><th class="l">${i + 1} · ${dLabel(w.from)} – ${dLabel(w.to)}</th>
       <td><b>${f0(w.med)} cm</b></td><td>${f0(w.lo)}–${f0(w.hi)} cm</td>
       <td><span class="pbar"><i style="width:${Math.round(w.p10 * 100)}%"></i></span>${pct(w.p10)}</td><td><span class="pbar"><i style="width:${Math.round(w.p30 * 100)}%"></i></span>${pct(w.p30)}</td>
       <td>${f1(w.t)} °C</td></tr>`).join("")}</tbody></table></div>
     <p class="note">${ens.model}, ${ens.members} Läufe, auf ${ol.elev} m. Je weiter weg die Woche, desto mehr sagen die Chancen und desto weniger die Zentimeter.</p>`
     : `<p class="note">Noch keine Ensemble-Daten für diese Region.</p>`;
+}
+export function seasonHtml(sea) {
   const maxS = Math.max(150, ...(sea?.months || []).map(m => m.snowPct || 0));
-  $("olSeason").innerHTML = sea ? `<div class="scrollx"><table class="ptab wk"><thead><tr><th class="l">Monat</th><th>Neuschnee</th><th>im Vergleich zum Mittel 1991–2020</th><th>Temperatur</th><th>Abweichung</th></tr></thead><tbody>
+  return sea ? `<div class="scrollx"><table class="ptab wk"><thead><tr><th class="l">Monat</th><th>Neuschnee</th><th>im Vergleich zum Mittel 1991–2020</th><th>Temperatur</th><th>Abweichung</th></tr></thead><tbody>
     ${sea.months.map(m => { const t = Date.parse(m.month + "-15T12:00:00Z"), p = m.snowPct;
       return `<tr><th class="l">${new Date(t).toLocaleDateString("de-AT", { month: "long", year: "numeric" })}</th>
       <td><b>${f0(m.snow)} cm</b><span class="rng">${f0(m.snowLo)}–${f0(m.snowHi)}</span></td>
@@ -128,6 +130,10 @@ function renderRegion() {
       <td>${f1(m.temp)} °C</td><td class="${m.tempAnom > .5 ? "warm" : m.tempAnom < -.5 ? "cold" : ""}">${m.tempAnom == null ? "–" : `${sign(m.tempAnom)} °C`}</td></tr>`; }).join("")}</tbody></table></div>
     <p class="note">${sea.model}, ${sea.members} Läufe. Saisonprognosen treffen in Mitteleuropa nur knapp besser als das langjährige Mittel. Nimm sie als Tendenz, nicht als Zusage.</p>`
     : `<p class="note">Noch keine Saisonprognose für diese Region.</p>`;
+}
+function renderRegion() {
+  $("olWeeks").innerHTML = weeksHtml(ol.ensemble?.[region]);
+  $("olSeason").innerHTML = seasonHtml(ol.seasonal?.[region]);
 }
 
 /* ---------- trip check ---------- */
