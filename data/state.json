@@ -113,5 +113,30 @@
   "status": "dry",
   "lastSnowAt": 1796007600000,
   "soonAt": 0
+ },
+ "gurgl-obergurgl": {
+  "status": "dry",
+  "lastSnowAt": 0,
+  "soonAt": 0
+ },
+ "soelden-tiefenbachkogl": {
+  "status": "dry",
+  "lastSnowAt": 0,
+  "soonAt": 0
+ },
+ "soelden-rettenbach": {
+  "status": "dry",
+  "lastSnowAt": 0,
+  "soonAt": 0
+ },
+ "soelden-gaislachkogl": {
+  "status": "dry",
+  "lastSnowAt": 0,
+  "soonAt": 0
+ },
+ "soelden-hochsoelden": {
+  "status": "dry",
+  "lastSnowAt": 0,
+  "soonAt": 0
  }
 }

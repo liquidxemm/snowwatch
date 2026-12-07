@@ -1,13 +1,14 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mx8xkwy1";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mx8xkwy1";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mx8xkwy1";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mx8xkwy1";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mx8xkwy1";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mx8xkwy1";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mx8xkwy1";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mx8xkwy1";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mx8xkwy1";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mx8xkwy1";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxd5tkjs";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxd5tkjs";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxd5tkjs";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxd5tkjs";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxd5tkjs";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxd5tkjs";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxd5tkjs";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxd5tkjs";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxd5tkjs";
+import { initSearch, renderArea } from "./areas.js?v=mxd5tkjs";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxd5tkjs";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -29,6 +30,7 @@ const ctx = {
   watched: () => watched(), catalog: () => catalog, byId: id => byId(id), get analyses() { return analyses; },
   statusOf: c => statusOf(c), stateText: c => stateText(c),
   stationFor: c => stationFor(c), bulletinFor: c => bulletinFor(c), levelBadge,
+  isWatched: id => isWatched(id), toggleWatch: id => toggleWatch(id),
 };
 function toggleWatch(id) {
   if (isWatched(id)) { added.delete(id); if (repoWatch.includes(id)) removed.add(id); }
@@ -532,7 +534,7 @@ async function refresh() {
 }
 
 /* ---------- navigation ---------- */
-const VIEWS = { outlook: "viewOutlook", widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
+const VIEWS = { area: "viewArea", outlook: "viewOutlook", widget: "viewWidget", watch: "viewWatch", all: "viewAll", cam: "viewCam", plan: "viewPlan", map: "viewMap", season: "viewSeason", event: "viewEvent" };
 const TABS = { outlook: "tabOutlook", widget: "tabWidget", watch: "tabWatch", all: "tabAll", plan: "tabPlan", map: "tabMap", season: "tabSeason", event: "tabSeason" };
 function showView(v) {
   for (const [k, id] of Object.entries(VIEWS)) $(id).hidden = k !== v;
@@ -542,6 +544,7 @@ function showView(v) {
 function route() {
   const id = decodeURIComponent(location.hash.slice(1));
   if (id === "alle") { showView("all"); renderCatalog(); }
+  else if (id.startsWith("gebiet-")) { showView("area"); window.scrollTo(0, 0); renderArea(ctx, id.slice(7)); }
   else if (id === "ausblick") { showView("outlook"); renderOutlookPage(ctx); }
   else if (id === "widget") { showView("widget"); renderWidgetPage(); }
   else if (id === "planen") { showView("plan"); renderPlanner(ctx); }
@@ -559,6 +562,7 @@ $("tabPlan").onclick = () => { location.hash = "planen"; };
 $("tabWidget").onclick = () => { location.hash = "widget"; };
 $("tabOutlook").onclick = () => { location.hash = "ausblick"; };
 initOutlookPage(ctx);
+initSearch(ctx);
 initWidgetPage();
 $("tabMap").onclick = () => { location.hash = "karte"; };
 $("tabSeason").onclick = () => { location.hash = "saison"; };

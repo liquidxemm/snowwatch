@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:39:56.337Z",
+ "updated": "2026-12-07T10:49:11.513Z",
  "cams": [
   {
    "id": "aiguille-du-midi",
@@ -157,6 +157,21 @@
    "region": "AT-07-22"
   },
   {
+   "id": "soelden-tiefenbachkogl",
+   "name": "Sölden Tiefenbachkogl",
+   "title": "Tiefenbachkogl, Felssteg above the Tiefenbach glacier, 360° panorama",
+   "country": "at",
+   "lat": 46.9213,
+   "lon": 10.9185,
+   "elev": 3210,
+   "img": "https://live-image.panomax.com/cams/6660/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/tiefenbachkogl-felssteg",
+   "source": "panomax",
+   "pm": 6660,
+   "interval": 600,
+   "region": "AT-07-20"
+  },
+  {
    "id": "saasgrund-hohsaas",
    "name": "Hohsaas 3200",
    "title": "Hohsaas above Saas-Grund, 360° panorama",
@@ -171,20 +186,6 @@
    "region": "CH-4223"
   },
   {
-   "id": "becherhaus",
-   "name": "Becherhaus",
-   "title": "Übeltalferner | Ghiacciaio di Malavalle - Ridnaun, Südtirol | Val Ridanna, Alto Adige",
-   "country": "it",
-   "lat": 46.9608,
-   "lon": 11.1923,
-   "elev": 3195,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/becherhaus/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/becherhaus/",
-   "source": "foto-webcam.eu",
-   "region": "IT-32-BZ-04-01"
-  },
-  {
    "id": "ridnaun",
    "name": "Ridnaun",
    "title": "Becherhaus - Blick nach Südosten ins Ridnauntal",
@@ -195,6 +196,20 @@
    "interval": 1800,
    "img": "https://www.foto-webcam.eu/webcam/ridnaun/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/ridnaun/",
+   "source": "foto-webcam.eu",
+   "region": "IT-32-BZ-04-01"
+  },
+  {
+   "id": "becherhaus",
+   "name": "Becherhaus",
+   "title": "Übeltalferner | Ghiacciaio di Malavalle - Ridnaun, Südtirol | Val Ridanna, Alto Adige",
+   "country": "it",
+   "lat": 46.9608,
+   "lon": 11.1923,
+   "elev": 3195,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/becherhaus/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/becherhaus/",
    "source": "foto-webcam.eu",
    "region": "IT-32-BZ-04-01"
   },
@@ -253,6 +268,21 @@
    "source": "kitzsteinhorn.at",
    "interval": 600,
    "region": "AT-05-10"
+  },
+  {
+   "id": "soelden-schwarzeschneid",
+   "name": "Sölden Schwarze Schneid",
+   "title": "Schwarze Schneid, between the glaciers, 360° panorama",
+   "country": "at",
+   "lat": 46.9345,
+   "lon": 10.9248,
+   "elev": 2973,
+   "img": "https://live-image.panomax.com/cams/216/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/schwarzeschneid",
+   "source": "panomax",
+   "pm": 216,
+   "interval": 600,
+   "region": "AT-07-20"
   },
   {
    "id": "oberwalderhuette",
@@ -395,18 +425,18 @@
    "region": "IT-32-BZ-12"
   },
   {
-   "id": "bockkogel",
-   "name": "Bockkogel",
-   "title": "Bockkogel - Blick zum Schrankogel",
+   "id": "goldbergkees",
+   "name": "Goldbergkees",
+   "title": "Goldbergkees - Blick nach Südosten",
    "country": "at",
-   "lat": 47.0253,
-   "lon": 11.0953,
-   "elev": 2920,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/bockkogel/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/bockkogel/",
+   "lat": 47.0517,
+   "lon": 12.9644,
+   "elev": 2932,
+   "interval": 1800,
+   "img": "https://www.foto-webcam.eu/webcam/goldbergkees/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/goldbergkees/",
    "source": "foto-webcam.eu",
-   "region": "AT-07-22"
+   "region": "AT-05-05"
   },
   {
    "id": "jamtalferner",
@@ -421,6 +451,35 @@
    "page": "https://www.foto-webcam.eu/webcam/jamtalferner/",
    "source": "foto-webcam.eu",
    "region": "CH-7122"
+  },
+  {
+   "id": "bockkogel",
+   "name": "Bockkogel",
+   "title": "Bockkogel - Blick zum Schrankogel",
+   "country": "at",
+   "lat": 47.0253,
+   "lon": 11.0953,
+   "elev": 2920,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/bockkogel/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/bockkogel/",
+   "source": "foto-webcam.eu",
+   "region": "AT-07-22"
+  },
+  {
+   "id": "soelden-tiefenbach",
+   "name": "Sölden Tiefenbachferner",
+   "title": "Tiefenbach glacier, valley station, 360° panorama",
+   "country": "at",
+   "lat": 46.924,
+   "lon": 10.9477,
+   "elev": 2865,
+   "img": "https://live-image.panomax.com/cams/195/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/tiefenbach",
+   "source": "panomax",
+   "pm": 195,
+   "interval": 600,
+   "region": "AT-07-20"
   },
   {
    "id": "konkordiahuette",
@@ -479,6 +538,20 @@
    "region": "AT-02-01-02-01"
   },
   {
+   "id": "ankogel-sued",
+   "name": "Ankogel Süd",
+   "title": "Ankogel Bergbahnen / Mittelstation - Blick nach Südwesten",
+   "country": "at",
+   "lat": 47.027,
+   "lon": 13.1906,
+   "elev": 2795,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/ankogel-sued/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/ankogel-sued/",
+   "source": "foto-webcam.eu",
+   "region": "AT-02-03-01-01"
+  },
+  {
    "id": "gletscher-nord",
    "name": "Gletscher - Panorama",
    "title": "Mölltaler Gletscher / Bergstation Panoramabahn Klühspies - Blick nach Nordosten",
@@ -493,18 +566,18 @@
    "region": "AT-02-01-02-01"
   },
   {
-   "id": "ankogel-sued",
-   "name": "Ankogel Süd",
-   "title": "Ankogel Bergbahnen / Mittelstation - Blick nach Südwesten",
+   "id": "goldbergkees2",
+   "name": "Goldbergkees 2",
+   "title": "Goldbergkees 2 / Blick nach Nordwesten zum Hohen Sonnblick",
    "country": "at",
-   "lat": 47.027,
-   "lon": 13.1906,
-   "elev": 2795,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/ankogel-sued/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/ankogel-sued/",
+   "lat": 47.0387,
+   "lon": 12.9679,
+   "elev": 2765,
+   "interval": 1800,
+   "img": "https://www.foto-webcam.eu/webcam/goldbergkees2/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/goldbergkees2/",
    "source": "foto-webcam.eu",
-   "region": "AT-02-03-01-01"
+   "region": "AT-02-01-02-01"
   },
   {
    "id": "chavalatsch",
@@ -575,6 +648,21 @@
    "page": "https://www.foto-webcam.eu/webcam/feldkopf-west/",
    "source": "foto-webcam.eu",
    "region": "AT-02-02"
+  },
+  {
+   "id": "soelden-rettenbach",
+   "name": "Sölden Rettenbachferner",
+   "title": "Rettenbach glacier, 360° panorama",
+   "country": "at",
+   "lat": 46.9412,
+   "lon": 10.9316,
+   "elev": 2685,
+   "img": "https://live-image.panomax.com/cams/196/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/rettenbach",
+   "source": "panomax",
+   "pm": 196,
+   "interval": 600,
+   "region": "AT-07-20"
   },
   {
    "id": "rauris",
@@ -687,6 +775,21 @@
    "page": "https://www.foto-webcam.eu/webcam/sonnalpin/",
    "source": "foto-webcam.eu",
    "region": "DE-BY-30"
+  },
+  {
+   "id": "soelden-schwarzkogl",
+   "name": "Sölden Schwarzkogl",
+   "title": "Schwarzkogl valley station, 360° panorama",
+   "country": "at",
+   "lat": 46.9575,
+   "lon": 10.9505,
+   "elev": 2570,
+   "img": "https://live-image.panomax.com/cams/6666/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/schwarzkogl-talstation",
+   "source": "panomax",
+   "pm": 6666,
+   "interval": 600,
+   "region": "AT-07-20"
   },
   {
    "id": "kuersingerhuette",
@@ -998,6 +1101,20 @@
    "region": "IT-32-BZ-19"
   },
   {
+   "id": "rittnerhorn",
+   "name": "Rittner Horn",
+   "title": "Rittner Horn - Blick über das Grödnertal zur Sellagruppe",
+   "country": "it",
+   "lat": 46.6155,
+   "lon": 11.4604,
+   "elev": 2260,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/rittnerhorn/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/rittnerhorn/",
+   "source": "foto-webcam.eu",
+   "region": "IT-32-BZ-08-03"
+  },
+  {
    "id": "cortina-5torri",
    "name": "Cortina 5 Torri",
    "title": "Cinque Torri, 360° panorama",
@@ -1097,6 +1214,21 @@
    "region": "AT-05-04"
   },
   {
+   "id": "soelden-gaislachkogl",
+   "name": "Sölden Gaislachkogl Mitte",
+   "title": "Gaislachkoglbahn middle station, 360° panorama",
+   "country": "at",
+   "lat": 46.9501,
+   "lon": 10.9886,
+   "elev": 2170,
+   "img": "https://live-image.panomax.com/cams/6657/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/gaislachkogl-mittelstation",
+   "source": "panomax",
+   "pm": 6657,
+   "interval": 600,
+   "region": "AT-07-20"
+  },
+  {
    "id": "cortina-colgallina",
    "name": "Cortina Col Gallina",
    "title": "Col Gallina below Lagazuoi, 360° panorama",
@@ -1133,7 +1265,7 @@
    "lat": 46.8543,
    "lon": 13.8234,
    "elev": 2145,
-   "interval": 1800,
+   "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/falkert-nord/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/falkert-nord/",
    "source": "foto-webcam.eu",
@@ -1169,20 +1301,6 @@
    "region": "IT-34-BL-02"
   },
   {
-   "id": "feuersang",
-   "name": "Feuersang",
-   "title": "Feuersang - Blick nach Südwesten",
-   "country": "at",
-   "lat": 47.0866,
-   "lon": 13.1459,
-   "elev": 2100,
-   "interval": 1800,
-   "img": "https://www.foto-webcam.eu/webcam/feuersang/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/feuersang/",
-   "source": "foto-webcam.eu",
-   "region": "AT-05-05"
-  },
-  {
    "id": "auernig",
    "name": "Auernig",
    "title": "Mallnitz / Auernig - Blick nach Nordwesten",
@@ -1195,6 +1313,20 @@
    "page": "https://www.foto-webcam.eu/webcam/auernig/",
    "source": "foto-webcam.eu",
    "region": "AT-02-03-01-01"
+  },
+  {
+   "id": "feuersang",
+   "name": "Feuersang",
+   "title": "Feuersang - Blick nach Südwesten",
+   "country": "at",
+   "lat": 47.0866,
+   "lon": 13.1459,
+   "elev": 2100,
+   "interval": 1800,
+   "img": "https://www.foto-webcam.eu/webcam/feuersang/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/feuersang/",
+   "source": "foto-webcam.eu",
+   "region": "AT-05-05"
   },
   {
    "id": "cortina-ducadaosta",
@@ -1266,6 +1398,21 @@
    "page": "https://www.foto-webcam.eu/webcam/berlinerhuette/",
    "source": "foto-webcam.eu",
    "region": "AT-07-23-02"
+  },
+  {
+   "id": "soelden-hochsoelden",
+   "name": "Hochsölden",
+   "title": "Hochsölden, 360° panorama",
+   "country": "at",
+   "lat": 46.9759,
+   "lon": 10.9832,
+   "elev": 2070,
+   "img": "https://live-image.panomax.com/cams/501/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/hochsoelden",
+   "source": "panomax",
+   "pm": 501,
+   "interval": 600,
+   "region": "AT-07-20"
   },
   {
    "id": "diedamskopf",
@@ -1451,6 +1598,21 @@
    "region": "AT-07-04-01"
   },
   {
+   "id": "gurgl-obergurgl",
+   "name": "Obergurgl",
+   "title": "Obergurgl, Hotel Edelweiss & Gurgl, 360° panorama",
+   "country": "at",
+   "lat": 46.8694,
+   "lon": 11.0269,
+   "elev": 1930,
+   "img": "https://live-image.panomax.com/cams/539/recent_reduced.jpg",
+   "page": "https://obergurgl.panomax.com",
+   "source": "panomax",
+   "pm": 539,
+   "interval": 600,
+   "region": "AT-07-21"
+  },
+  {
    "id": "hopfgarten",
    "name": "Hopfgarten",
    "title": "Hopfgarten im Defereggental - Blick nach Osten",
@@ -1465,16 +1627,16 @@
    "region": "AT-07-27"
   },
   {
-   "id": "grossglockner-zoom",
-   "name": "Großglockner Zoom",
-   "title": "Großglockner Zoomkamera - Blick zum Großglocknergipfel",
+   "id": "glocknerwinkel",
+   "name": "Glocknerwinkel",
+   "title": "Glocknerwinkel / Blick nach Norden zum Großglockner",
    "country": "at",
-   "lat": 47.021,
-   "lon": 12.688,
+   "lat": 47.0218,
+   "lon": 12.6896,
    "elev": 1920,
    "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/grossglockner-zoom/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/grossglockner-zoom/",
+   "img": "https://www.foto-webcam.eu/webcam/glocknerwinkel/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/glocknerwinkel/",
    "source": "foto-webcam.eu",
    "region": "AT-07-26-01"
   },
@@ -1489,20 +1651,6 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/lucknerhaus/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/lucknerhaus/",
-   "source": "foto-webcam.eu",
-   "region": "AT-07-26-01"
-  },
-  {
-   "id": "glocknerwinkel",
-   "name": "Glocknerwinkel",
-   "title": "Glocknerwinkel / Blick nach Norden zum Großglockner",
-   "country": "at",
-   "lat": 47.0218,
-   "lon": 12.6896,
-   "elev": 1920,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/glocknerwinkel/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/glocknerwinkel/",
    "source": "foto-webcam.eu",
    "region": "AT-07-26-01"
   },
@@ -1563,20 +1711,6 @@
    "region": "AT-05-14"
   },
   {
-   "id": "turrach-ost",
-   "name": "Turrach Ost",
-   "title": "Turracher Höhe / Hirschkogel - Blick nach Osten",
-   "country": "at",
-   "lat": 46.9211,
-   "lon": 13.8605,
-   "elev": 1900,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/turrach-ost/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/turrach-ost/",
-   "source": "foto-webcam.eu",
-   "region": "AT-06-18-03"
-  },
-  {
    "id": "graun",
    "name": "Graun im Vinschgau",
    "title": "Hotel Langtaufererhof - Graun im Vinschgau",
@@ -1589,6 +1723,20 @@
    "page": "https://www.foto-webcam.eu/webcam/graun/",
    "source": "foto-webcam.eu",
    "region": "IT-32-BZ-02-01"
+  },
+  {
+   "id": "turrach-ost",
+   "name": "Turrach Ost",
+   "title": "Turracher Höhe / Hirschkogel - Blick nach Osten",
+   "country": "at",
+   "lat": 46.9211,
+   "lon": 13.8605,
+   "elev": 1900,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/turrach-ost/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/turrach-ost/",
+   "source": "foto-webcam.eu",
+   "region": "AT-06-18-03"
   },
   {
    "id": "hasenbuehel",
@@ -1619,6 +1767,20 @@
    "region": "DE-BY-60"
   },
   {
+   "id": "nockalm-berg",
+   "name": "BKK - Nockalm",
+   "title": "Bad Kleinkirchheim / Nockalm - Blick nach Bad Kleinkirchheim",
+   "country": "at",
+   "lat": 46.8281,
+   "lon": 13.7424,
+   "elev": 1870,
+   "interval": 300,
+   "img": "https://www.foto-webcam.eu/webcam/nockalm-berg/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/nockalm-berg/",
+   "source": "foto-webcam.eu",
+   "region": "AT-02-04-01"
+  },
+  {
    "id": "wiesernock",
    "name": "BKK - Wiesernock",
    "title": "Bad Kleinkirchheim / Wiesernock - Blick zum Priedröf",
@@ -1633,18 +1795,18 @@
    "region": "AT-02-04-01"
   },
   {
-   "id": "nockalm-berg",
-   "name": "BKK - Nockalm",
-   "title": "Bad Kleinkirchheim / Nockalm - Blick nach Bad Kleinkirchheim",
-   "country": "at",
-   "lat": 46.8281,
-   "lon": 13.7424,
-   "elev": 1870,
-   "interval": 300,
-   "img": "https://www.foto-webcam.eu/webcam/nockalm-berg/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/nockalm-berg/",
+   "id": "gantkofel",
+   "name": "Gantkofel",
+   "title": "Gantkofel / Mt. Macaion - Blick über Bozen in die Dolomiten",
+   "country": "it",
+   "lat": 46.4932,
+   "lon": 11.2106,
+   "elev": 1866,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/gantkofel/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/gantkofel/",
    "source": "foto-webcam.eu",
-   "region": "AT-02-04-01"
+   "region": "IT-32-BZ-16"
   },
   {
    "id": "spitzeck-berg",
@@ -1885,6 +2047,34 @@
    "region": "AT-07-28"
   },
   {
+   "id": "hochstaufen",
+   "name": "Bad Reichenhall",
+   "title": "Reichenhaller Haus am Hochstaufen - Blick über Bad Reichenhall nach Süden",
+   "country": "de",
+   "lat": 47.755,
+   "lon": 12.8498,
+   "elev": 1750,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/hochstaufen/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hochstaufen/",
+   "source": "foto-webcam.eu",
+   "region": "DE-BY-52"
+  },
+  {
+   "id": "salzburg",
+   "name": "Hochstaufen Ost",
+   "title": "Reichenhaller Haus am Hochstaufen - Blick über Salzburg nach Osten",
+   "country": "de",
+   "lat": 47.755,
+   "lon": 12.8498,
+   "elev": 1750,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/salzburg/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/salzburg/",
+   "source": "foto-webcam.eu",
+   "region": "DE-BY-52"
+  },
+  {
    "id": "gernkogel",
    "name": "Gernkogel",
    "title": "Buchau-Hütte am Gernkogel - St. Johann im Pongau - Blick nach Norden",
@@ -1925,34 +2115,6 @@
    "page": "https://www.foto-webcam.eu/webcam/faschingalm/",
    "source": "foto-webcam.eu",
    "region": "AT-07-28"
-  },
-  {
-   "id": "hochstaufen",
-   "name": "Bad Reichenhall",
-   "title": "Reichenhaller Haus am Hochstaufen - Blick über Bad Reichenhall nach Süden",
-   "country": "de",
-   "lat": 47.755,
-   "lon": 12.8498,
-   "elev": 1750,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/hochstaufen/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/hochstaufen/",
-   "source": "foto-webcam.eu",
-   "region": "DE-BY-52"
-  },
-  {
-   "id": "salzburg",
-   "name": "Hochstaufen Ost",
-   "title": "Reichenhaller Haus am Hochstaufen - Blick über Salzburg nach Osten",
-   "country": "de",
-   "lat": 47.755,
-   "lon": 12.8498,
-   "elev": 1750,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/salzburg/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/salzburg/",
-   "source": "foto-webcam.eu",
-   "region": "DE-BY-52"
   },
   {
    "id": "lindauerhuette",
@@ -1997,20 +2159,6 @@
    "region": "AT-02-04-01"
   },
   {
-   "id": "hochkar",
-   "name": "Hochkar",
-   "title": "Hochkar - Blick über Wildalpen nach Südosten zum Hochschwab",
-   "country": "at",
-   "lat": 47.709,
-   "lon": 14.9126,
-   "elev": 1730,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/hochkar/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/hochkar/",
-   "source": "foto-webcam.eu",
-   "region": "AT-06-10-01"
-  },
-  {
    "id": "tegelberg",
    "name": "Tegelberg",
    "title": "Tegelberg - Ostallgäu - Blick auf Füssen, Schwangau und den Forggensee",
@@ -2023,6 +2171,20 @@
    "page": "https://www.foto-webcam.eu/webcam/tegelberg/",
    "source": "foto-webcam.eu",
    "region": "DE-BY-20"
+  },
+  {
+   "id": "hochkar",
+   "name": "Hochkar",
+   "title": "Hochkar - Blick über Wildalpen nach Südosten zum Hochschwab",
+   "country": "at",
+   "lat": 47.709,
+   "lon": 14.9126,
+   "elev": 1730,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/hochkar/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hochkar/",
+   "source": "foto-webcam.eu",
+   "region": "AT-06-10-01"
   },
   {
    "id": "wendelstein-west",
@@ -2179,6 +2341,20 @@
    "region": "AT-07-17-02"
   },
   {
+   "id": "schlappin",
+   "name": "Schlappin",
+   "title": "Schlappin - Klosters",
+   "country": "ch",
+   "lat": 46.909,
+   "lon": 9.8989,
+   "elev": 1658,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/schlappin/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/schlappin/",
+   "source": "foto-webcam.eu",
+   "region": "CH-5111"
+  },
+  {
    "id": "buchstein",
    "name": "Buchstein Süd",
    "title": "www.foto-webcam.org: Roß- und Buchstein - Tegernseer Hütte - Blick nach Süden",
@@ -2305,6 +2481,20 @@
    "region": "AT-05-05"
   },
   {
+   "id": "herzogstand",
+   "name": "Herzogstand Süd",
+   "title": "Herzogstand / Fahrenbergkopf - Blick über den Walchensee ins Karwendel",
+   "country": "de",
+   "lat": 47.6066,
+   "lon": 11.3161,
+   "elev": 1600,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/herzogstand/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/herzogstand/",
+   "source": "foto-webcam.eu",
+   "region": "DE-BY-41"
+  },
+  {
    "id": "rein",
    "name": "Rein in Taufers",
    "title": "Hotel Berger - Rein in Taufers - Blick nach Südosten",
@@ -2361,20 +2551,6 @@
    "region": "AT-04-05"
   },
   {
-   "id": "hochries-sued",
-   "name": "Hochries Süd",
-   "title": "Hochrieshütte - DAV Sektion Rosenheim - Blick nach Süden",
-   "country": "de",
-   "lat": 47.7467,
-   "lon": 12.2492,
-   "elev": 1569,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/hochries-sued/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/hochries-sued/",
-   "source": "foto-webcam.eu",
-   "region": "DE-BY-51"
-  },
-  {
    "id": "hochries",
    "name": "Hochries West",
    "title": "Hochrieshütte - DAV Sektion Rosenheim - Blick nach Westen",
@@ -2385,6 +2561,20 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/hochries/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/hochries/",
+   "source": "foto-webcam.eu",
+   "region": "DE-BY-51"
+  },
+  {
+   "id": "hochries-sued",
+   "name": "Hochries Süd",
+   "title": "Hochrieshütte - DAV Sektion Rosenheim - Blick nach Süden",
+   "country": "de",
+   "lat": 47.7467,
+   "lon": 12.2492,
+   "elev": 1569,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/hochries-sued/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hochries-sued/",
    "source": "foto-webcam.eu",
    "region": "DE-BY-51"
   },
@@ -2403,20 +2593,6 @@
    "region": "DE-BY-51"
   },
   {
-   "id": "pendling-west",
-   "name": "Pendling West",
-   "title": "Pendlinghaus - Kufstein - Blick über Hinterthiersee nach Nordwesten",
-   "country": "at",
-   "lat": 47.5729,
-   "lon": 12.112,
-   "elev": 1565,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/pendling-west/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/pendling-west/",
-   "source": "foto-webcam.eu",
-   "region": "AT-07-05"
-  },
-  {
    "id": "pendling-ost",
    "name": "Pendling Ost",
    "title": "Pendlinghaus - Kufstein - Blick nach Osten ins Kaisergebirge",
@@ -2427,6 +2603,20 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/pendling-ost/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/pendling-ost/",
+   "source": "foto-webcam.eu",
+   "region": "AT-07-05"
+  },
+  {
+   "id": "pendling-west",
+   "name": "Pendling West",
+   "title": "Pendlinghaus - Kufstein - Blick über Hinterthiersee nach Nordwesten",
+   "country": "at",
+   "lat": 47.5729,
+   "lon": 12.112,
+   "elev": 1565,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/pendling-west/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/pendling-west/",
    "source": "foto-webcam.eu",
    "region": "AT-07-05"
   },
@@ -2473,20 +2663,6 @@
    "region": "AT-05-16"
   },
   {
-   "id": "st-kassian",
-   "name": "San Cassiano",
-   "title": "Alta Badia / San Cassiano - La Villa",
-   "country": "it",
-   "lat": 46.5815,
-   "lon": 11.919,
-   "elev": 1530,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/st-kassian/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/st-kassian/",
-   "source": "foto-webcam.eu",
-   "region": "IT-32-BZ-19"
-  },
-  {
    "id": "hochries-ost",
    "name": "Hochries Ost",
    "title": "Hochries Bergstation - Blick nach Nordosten",
@@ -2499,6 +2675,20 @@
    "page": "https://www.foto-webcam.eu/webcam/hochries-ost/",
    "source": "foto-webcam.eu",
    "region": "DE-BY-51"
+  },
+  {
+   "id": "st-kassian",
+   "name": "San Cassiano",
+   "title": "Alta Badia / San Cassiano - La Villa",
+   "country": "it",
+   "lat": 46.5815,
+   "lon": 11.919,
+   "elev": 1530,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/st-kassian/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/st-kassian/",
+   "source": "foto-webcam.eu",
+   "region": "IT-32-BZ-19"
   },
   {
    "id": "leutasch",
@@ -2529,6 +2719,20 @@
    "region": "DE-BY-51"
   },
   {
+   "id": "heutal",
+   "name": "Unken-Heutal",
+   "title": "terra-hd.com: Unken-Heutal",
+   "country": "at",
+   "lat": 47.667,
+   "lon": 12.6132,
+   "elev": 1520,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/heutal/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/heutal/",
+   "source": "foto-webcam.eu",
+   "region": "AT-05-21"
+  },
+  {
    "id": "seefeld",
    "name": "Seefeld",
    "title": "Seefeld in Tirol / Brunschkopf - Blick nach Osten",
@@ -2541,6 +2745,20 @@
    "page": "https://www.foto-webcam.eu/webcam/seefeld/",
    "source": "foto-webcam.eu",
    "region": "AT-07-03"
+  },
+  {
+   "id": "kals-nord",
+   "name": "Kals Nord",
+   "title": "Kals am Großglockner - Blick nach Nordosten",
+   "country": "at",
+   "lat": 46.9833,
+   "lon": 12.6269,
+   "elev": 1500,
+   "interval": 1800,
+   "img": "https://www.foto-webcam.eu/webcam/kals-nord/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/kals-nord/",
+   "source": "foto-webcam.eu",
+   "region": "AT-07-26-02"
   },
   {
    "id": "fanningberg",
@@ -2569,20 +2787,6 @@
    "page": "https://www.foto-webcam.eu/webcam/stjakob/",
    "source": "foto-webcam.eu",
    "region": "AT-07-25"
-  },
-  {
-   "id": "kals-nord",
-   "name": "Kals Nord",
-   "title": "Kals am Großglockner - Blick nach Nordosten",
-   "country": "at",
-   "lat": 46.9833,
-   "lon": 12.6269,
-   "elev": 1500,
-   "interval": 1800,
-   "img": "https://www.foto-webcam.eu/webcam/kals-nord/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/kals-nord/",
-   "source": "foto-webcam.eu",
-   "region": "AT-07-26-02"
   },
   {
    "id": "stveit",
@@ -2620,7 +2824,7 @@
    "lat": 47.088,
    "lon": 11.4205,
    "elev": 1485,
-   "interval": 1800,
+   "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/trins/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/trins/",
    "source": "foto-webcam.eu",
@@ -2767,6 +2971,21 @@
    "region": "IT-32-BZ-08-03"
   },
   {
+   "id": "soelden-ort",
+   "name": "Sölden Ort",
+   "title": "Sölden village, 360° panorama",
+   "country": "at",
+   "lat": 46.9687,
+   "lon": 11.0117,
+   "elev": 1410,
+   "img": "https://live-image.panomax.com/cams/5572/recent_reduced.jpg",
+   "page": "https://soelden.panomax.com/ort",
+   "source": "panomax",
+   "pm": 5572,
+   "interval": 600,
+   "region": "AT-07-22"
+  },
+  {
    "id": "dreizinnenblick",
    "name": "Drei Zinnenblick",
    "title": "Toblach / Dobbiaco - Drei-Zinnen-Blick / Vista Tre Cime / View of the Three Peaks",
@@ -2823,18 +3042,18 @@
    "region": "AT-07-26-01"
   },
   {
-   "id": "olang",
-   "name": "Olang Geiselsberg",
-   "title": "Berghotel Zirm - Olang / Geiselsberg",
-   "country": "it",
-   "lat": 46.7464,
-   "lon": 12.0012,
+   "id": "hotel-berghaus",
+   "name": "Alpinhotel Berghaus",
+   "title": "Tux / Alpinhotel Berghaus - Blick nach Südwesten zum Hintertuxer Gletscher",
+   "country": "at",
+   "lat": 47.1261,
+   "lon": 11.6967,
    "elev": 1400,
    "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/olang/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/olang/",
+   "img": "https://www.foto-webcam.eu/webcam/hotel-berghaus/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hotel-berghaus/",
    "source": "foto-webcam.eu",
-   "region": "IT-32-BZ-19"
+   "region": "AT-07-15"
   },
   {
    "id": "damuels",
@@ -2863,20 +3082,6 @@
    "page": "https://www.foto-webcam.eu/webcam/schulterkogel/",
    "source": "foto-webcam.eu",
    "region": "AT-02-06-02"
-  },
-  {
-   "id": "hotel-berghaus",
-   "name": "Alpinhotel Berghaus",
-   "title": "Tux / Alpinhotel Berghaus - Blick nach Südwesten zum Hintertuxer Gletscher",
-   "country": "at",
-   "lat": 47.1261,
-   "lon": 11.6967,
-   "elev": 1400,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/hotel-berghaus/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/hotel-berghaus/",
-   "source": "foto-webcam.eu",
-   "region": "AT-07-15"
   },
   {
    "id": "balderschwang-kreuzle",
@@ -2935,20 +3140,6 @@
    "region": "IT-32-BZ-07-02"
   },
   {
-   "id": "virgen-nord",
-   "name": "Virgen Würfelehütte",
-   "title": "Virgen / Würfelehütte - Blick nach Norden",
-   "country": "at",
-   "lat": 46.9906,
-   "lon": 12.4477,
-   "elev": 1360,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/virgen-nord/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/virgen-nord/",
-   "source": "foto-webcam.eu",
-   "region": "AT-07-25"
-  },
-  {
    "id": "eibsee-nord",
    "name": "Eibsee Nord",
    "title": "Seilbahn Zugspitze - Weltrekord-Stütze - Blick über den Eibsee nach Norden",
@@ -2961,6 +3152,20 @@
    "page": "https://www.foto-webcam.eu/webcam/eibsee-nord/",
    "source": "foto-webcam.eu",
    "region": "DE-BY-30"
+  },
+  {
+   "id": "virgen-nord",
+   "name": "Virgen Würfelehütte",
+   "title": "Virgen / Würfelehütte - Blick nach Norden",
+   "country": "at",
+   "lat": 46.9906,
+   "lon": 12.4477,
+   "elev": 1360,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/virgen-nord/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/virgen-nord/",
+   "source": "foto-webcam.eu",
+   "region": "AT-07-25"
   },
   {
    "id": "sonnleitenlift",
@@ -3019,20 +3224,6 @@
    "region": "DE-BY-43"
   },
   {
-   "id": "hausberg",
-   "name": "Hausberg",
-   "title": "Hausberg - Garmisch-Classic - Blick nach Südwesten",
-   "country": "de",
-   "lat": 47.4634,
-   "lon": 11.0944,
-   "elev": 1320,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/hausberg/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/hausberg/",
-   "source": "foto-webcam.eu",
-   "region": "DE-BY-30"
-  },
-  {
    "id": "taisten",
    "name": "Taisten Pustertal",
    "title": "Hotel Alpen Tesitin - Taisten / Pustertal - Blick nach Südosten",
@@ -3045,6 +3236,20 @@
    "page": "https://www.foto-webcam.eu/webcam/taisten/",
    "source": "foto-webcam.eu",
    "region": "IT-32-BZ-13"
+  },
+  {
+   "id": "hausberg",
+   "name": "Hausberg",
+   "title": "Hausberg - Garmisch-Classic - Blick nach Südwesten",
+   "country": "de",
+   "lat": 47.4634,
+   "lon": 11.0944,
+   "elev": 1320,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/hausberg/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hausberg/",
+   "source": "foto-webcam.eu",
+   "region": "DE-BY-30"
   },
   {
    "id": "vorderaelpele",
@@ -3173,20 +3378,6 @@
    "region": "IT-32-BZ-20"
   },
   {
-   "id": "moertschach",
-   "name": "Mörtschachberg",
-   "title": "Mörtschach / Mörtschachberg - Blick in die Lienzer Dolomiten",
-   "country": "at",
-   "lat": 46.9282,
-   "lon": 12.9163,
-   "elev": 1220,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/moertschach/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/moertschach/",
-   "source": "foto-webcam.eu",
-   "region": "AT-02-01-02-01"
-  },
-  {
    "id": "st-johann-in-tirol",
    "name": "St. Johann i.T. Ost",
    "title": "St. Johann in Tirol - Blick zum Kitzbüheler Horn",
@@ -3199,6 +3390,20 @@
    "page": "https://www.foto-webcam.eu/webcam/st-johann-in-tirol/",
    "source": "foto-webcam.eu",
    "region": "AT-07-06"
+  },
+  {
+   "id": "moertschach",
+   "name": "Mörtschachberg",
+   "title": "Mörtschach / Mörtschachberg - Blick in die Lienzer Dolomiten",
+   "country": "at",
+   "lat": 46.9282,
+   "lon": 12.9163,
+   "elev": 1220,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/moertschach/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/moertschach/",
+   "source": "foto-webcam.eu",
+   "region": "AT-02-01-02-01"
   },
   {
    "id": "kueren",
@@ -3644,20 +3849,6 @@
    "source": "foto-webcam.eu"
   },
   {
-   "id": "pointenhof",
-   "name": "Pointenhof",
-   "title": "St. Johann in Tirol – Blick zur Jodlalmbahn-Baustelle",
-   "country": "at",
-   "lat": 47.5035,
-   "lon": 12.4361,
-   "elev": 992,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/pointenhof/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/pointenhof/",
-   "source": "foto-webcam.eu",
-   "region": "AT-07-18"
-  },
-  {
    "id": "peissenberg",
    "name": "Hohenpeißenberg",
    "title": "Hohenpeißenberg / Restaurant Bayerischer Rigi - Blick nach Osten",
@@ -4038,20 +4229,6 @@
    "region": "AT-07-17-02"
   },
   {
-   "id": "burg-altpernstein",
-   "name": "Burg Altpernstein",
-   "title": "Burg Altpernstein - Blick auf Micheldorf und das Kremstal",
-   "country": "at",
-   "lat": 47.8851,
-   "lon": 14.157,
-   "elev": 800,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/burg-altpernstein/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/burg-altpernstein/",
-   "source": "foto-webcam.eu",
-   "region": "AT-04-08"
-  },
-  {
    "id": "dellach",
    "name": "Dellach im Drautal",
    "title": "Dellach im Drautal - Blick nach Norden",
@@ -4080,6 +4257,20 @@
    "region": "DE-BY-41"
   },
   {
+   "id": "burg-altpernstein",
+   "name": "Burg Altpernstein",
+   "title": "Burg Altpernstein - Blick auf Micheldorf und das Kremstal",
+   "country": "at",
+   "lat": 47.8851,
+   "lon": 14.157,
+   "elev": 800,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/burg-altpernstein/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/burg-altpernstein/",
+   "source": "foto-webcam.eu",
+   "region": "AT-04-08"
+  },
+  {
    "id": "hintersee",
    "name": "Ramsau Hintersee",
    "title": "terra-hd.com: Ramsau Hintersee",
@@ -4094,18 +4285,18 @@
    "region": "DE-BY-60"
   },
   {
-   "id": "saalfelden",
-   "name": "Saalfelden",
-   "title": "Saalfelden / Ritzensee - Blick nach Norden",
-   "country": "at",
-   "lat": 47.4167,
-   "lon": 12.8478,
-   "elev": 790,
+   "id": "meran",
+   "name": "Meran",
+   "title": "Marlinger Berg - Meran - Blick nach Nordosten",
+   "country": "it",
+   "lat": 46.6623,
+   "lon": 11.1279,
+   "elev": 780,
    "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/saalfelden/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/saalfelden/",
+   "img": "https://www.foto-webcam.eu/webcam/meran/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/meran/",
    "source": "foto-webcam.eu",
-   "region": "AT-05-13"
+   "region": "IT-32-BZ-15"
   },
   {
    "id": "sachrang",
@@ -4205,19 +4396,6 @@
    "region": "AT-05-14"
   },
   {
-   "id": "hochwald",
-   "name": "Hochwaldturm",
-   "title": "terra-hd.com: Hochwaldturm im Zittauer Gebirge",
-   "country": "de",
-   "lat": 50.8257,
-   "lon": 14.7277,
-   "elev": 750,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/hochwald/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/hochwald/",
-   "source": "foto-webcam.eu"
-  },
-  {
    "id": "hochwald2",
    "name": "Hochwald-West",
    "title": "terra-hd.com: Hochwald-West",
@@ -4228,6 +4406,19 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/hochwald2/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/hochwald2/",
+   "source": "foto-webcam.eu"
+  },
+  {
+   "id": "hochwald",
+   "name": "Hochwaldturm",
+   "title": "terra-hd.com: Hochwaldturm im Zittauer Gebirge",
+   "country": "de",
+   "lat": 50.8257,
+   "lon": 14.7277,
+   "elev": 750,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/hochwald/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hochwald/",
    "source": "foto-webcam.eu"
   },
   {
@@ -4398,24 +4589,10 @@
    "lat": 48.9856,
    "lon": 13.2936,
    "elev": 625,
-   "interval": 3600,
+   "interval": 1800,
    "img": "https://www.foto-webcam.eu/webcam/frauenau/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/frauenau/",
    "source": "foto-webcam.eu"
-  },
-  {
-   "id": "lofer",
-   "name": "Lofer",
-   "title": "Saalach - Teufelssteg | lofer.com",
-   "country": "at",
-   "lat": 47.5884,
-   "lon": 12.6947,
-   "elev": 623,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/lofer/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/lofer/",
-   "source": "foto-webcam.eu",
-   "region": "AT-05-21"
   },
   {
    "id": "eppan-berg",
@@ -4487,6 +4664,19 @@
    "source": "foto-webcam.eu"
   },
   {
+   "id": "deutschesmuseum",
+   "name": "Deutsches Museum NO",
+   "title": "terra-hd.com: Deutsches Museum München NO",
+   "country": "de",
+   "lat": 48.1298,
+   "lon": 11.582,
+   "elev": 600,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/deutschesmuseum/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/deutschesmuseum/",
+   "source": "foto-webcam.eu"
+  },
+  {
    "id": "bernau1",
    "name": "Bernau-Bergham",
    "title": "terra-hd.com: Bernau-Bergham",
@@ -4499,19 +4689,6 @@
    "page": "https://www.foto-webcam.eu/webcam/bernau1/",
    "source": "foto-webcam.eu",
    "region": "DE-BY-51"
-  },
-  {
-   "id": "deutschesmuseum",
-   "name": "Deutsches Museum NO",
-   "title": "terra-hd.com: Deutsches Museum München NO",
-   "country": "de",
-   "lat": 48.1298,
-   "lon": 11.582,
-   "elev": 600,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/deutschesmuseum/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/deutschesmuseum/",
-   "source": "foto-webcam.eu"
   },
   {
    "id": "stadt-traunstein",
@@ -4636,6 +4813,19 @@
    "source": "foto-webcam.eu"
   },
   {
+   "id": "poertschach-a-w",
+   "name": "Pörtschach Süd",
+   "title": "Pörtschach am Wörthersee - Windischberg - Blick nach Südosten",
+   "country": "at",
+   "lat": 46.6439,
+   "lon": 14.13,
+   "elev": 540,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/poertschach-a-w/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/poertschach-a-w/",
+   "source": "foto-webcam.eu"
+  },
+  {
    "id": "woerthsee",
    "name": "Wörthsee",
    "title": "foto-webcam.net: Il Kiosko am Wörthsee, Blick Richtung Süd-Westen",
@@ -4672,19 +4862,6 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/fuerstenfeld/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/fuerstenfeld/",
-   "source": "foto-webcam.eu"
-  },
-  {
-   "id": "tiroler-achen",
-   "name": "Tiroler Achen",
-   "title": "terra-hd.com: Tiroler Achen",
-   "country": "de",
-   "lat": 47.8119,
-   "lon": 12.4988,
-   "elev": 530,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/tiroler-achen/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/tiroler-achen/",
    "source": "foto-webcam.eu"
   },
   {
@@ -4795,19 +4972,6 @@
    "source": "foto-webcam.eu"
   },
   {
-   "id": "wormbach-ost",
-   "name": "Wormbach Ost",
-   "title": "sauerland.camera: Wormbach Ost",
-   "country": "de",
-   "lat": 51.1664,
-   "lon": 8.2503,
-   "elev": 483,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/wormbach-ost/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/wormbach-ost/",
-   "source": "foto-webcam.eu"
-  },
-  {
    "id": "wormbach-west",
    "name": "Wormbach West",
    "title": "sauerland.camera: Wormbach West",
@@ -4818,6 +4982,19 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/wormbach-west/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/wormbach-west/",
+   "source": "foto-webcam.eu"
+  },
+  {
+   "id": "wormbach-ost",
+   "name": "Wormbach Ost",
+   "title": "sauerland.camera: Wormbach Ost",
+   "country": "de",
+   "lat": 51.1664,
+   "lon": 8.2503,
+   "elev": 483,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/wormbach-ost/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/wormbach-ost/",
    "source": "foto-webcam.eu"
   },
   {
@@ -4875,20 +5052,6 @@
    "region": "CH-2133"
   },
   {
-   "id": "roethis-ost",
-   "name": "Röthis Ost",
-   "title": "Röthis - METZLER GmbH & Co KG - Blick nach Osten",
-   "country": "at",
-   "lat": 47.3066,
-   "lon": 9.618,
-   "elev": 436,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/roethis-ost/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/roethis-ost/",
-   "source": "foto-webcam.eu",
-   "region": "AT-08-01"
-  },
-  {
    "id": "roethis-west",
    "name": "Röthis West",
    "title": "Röthis - METZLER GmbH & Co KG - Blick nach Westen",
@@ -4899,6 +5062,20 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/roethis-west/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/roethis-west/",
+   "source": "foto-webcam.eu",
+   "region": "AT-08-01"
+  },
+  {
+   "id": "roethis-ost",
+   "name": "Röthis Ost",
+   "title": "Röthis - METZLER GmbH & Co KG - Blick nach Osten",
+   "country": "at",
+   "lat": 47.3066,
+   "lon": 9.618,
+   "elev": 436,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/roethis-ost/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/roethis-ost/",
    "source": "foto-webcam.eu",
    "region": "AT-08-01"
   },
@@ -4929,6 +5106,19 @@
    "source": "foto-webcam.eu"
   },
   {
+   "id": "yc-hard-sued",
+   "name": "YC Hard Süd",
+   "title": "Yachtclub Hard - Blick nach Süden",
+   "country": "at",
+   "lat": 47.499,
+   "lon": 9.6862,
+   "elev": 396,
+   "interval": 600,
+   "img": "https://www.foto-webcam.eu/webcam/yc-hard-sued/current/816.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/yc-hard-sued/",
+   "source": "foto-webcam.eu"
+  },
+  {
    "id": "yc-hard-nord",
    "name": "YC Hard Nord",
    "title": "Yachtclub Hard - Blick nach Norden",
@@ -4952,19 +5142,6 @@
    "interval": 600,
    "img": "https://www.foto-webcam.eu/webcam/yc-hard-ost/current/816.jpg",
    "page": "https://www.foto-webcam.eu/webcam/yc-hard-ost/",
-   "source": "foto-webcam.eu"
-  },
-  {
-   "id": "yc-hard-sued",
-   "name": "YC Hard Süd",
-   "title": "Yachtclub Hard - Blick nach Süden",
-   "country": "at",
-   "lat": 47.499,
-   "lon": 9.6862,
-   "elev": 396,
-   "interval": 600,
-   "img": "https://www.foto-webcam.eu/webcam/yc-hard-sued/current/816.jpg",
-   "page": "https://www.foto-webcam.eu/webcam/yc-hard-sued/",
    "source": "foto-webcam.eu"
   },
   {
