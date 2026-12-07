@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/visibility.mjs, scripts/stations.mjs, scripts/widget.mjs, scripts/outlook.mjs, scripts/grid.mjs, scripts/resorts.mjs, watchlist.json]
+    paths: [scripts/visibility.mjs, scripts/stations.mjs, scripts/widget.mjs, scripts/outlook.mjs, scripts/grid.mjs, scripts/resorts.mjs, destinations.js, watchlist.json]
 
 permissions:
   contents: write
@@ -40,7 +40,7 @@ jobs:
         run: node scripts/stations.mjs stations.json
       - name: Weekend destinations (DWD stations)
         continue-on-error: true
-        run: node scripts/resorts.mjs resorts.json
+        run: node scripts/resorts.mjs resorts.json prev-resorts.json
       - name: Build long-range outlook (every 6 h)
         continue-on-error: true
         run: node scripts/outlook.mjs prev-outlook.json outlook.json prev-climate.json climate.json

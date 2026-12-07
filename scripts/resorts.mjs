@@ -1,10 +1,13 @@
 // Weekend destinations: measured snow depth from DWD weather stations (hourly reports, opendata.dwd.de)
 // and lift / slope / trail status from the operators' own public sources (Intermaps feeds, OK-Bergbahnen,
 // Zugspitze, their status pages). Published as resorts.json on the data branch; none of these send CORS headers.
-// Usage: node scripts/resorts.mjs <output resorts.json>
-import { writeFile } from "node:fs/promises";
+// Also the DWD forecast for every destination (every 3 h), so the page needs no weather call of its own.
+// Usage: node scripts/resorts.mjs <output resorts.json> [<previous resorts.json>]
+import { readFile, writeFile } from "node:fs/promises";
+import { fetchWeekend } from "../destinations.js";
 
-const [outPath = "resorts.json"] = process.argv.slice(2);
+const [outPath = "resorts.json", prevPath = "prev-resorts.json"] = process.argv.slice(2);
+const prev = await (async () => { try { return JSON.parse(await readFile(prevPath, "utf8")); } catch { return null; } })();
 // WMO id, name and height of the stations next to the weekend destinations
 export const DWD_STATIONS = {
   10635: ["Kleiner Feldberg (Taunus)", 805], 10534: ["Hoherodskopf", 743], 10544: ["Wasserkuppe", 921],
@@ -126,4 +129,12 @@ for (const [id, fn] of Object.entries(LIFTS)) {
   catch (e) { console.log("lifts", id, "failed", e.message); }
 }
 
-await writeFile(outPath, JSON.stringify({ updated: Date.now(), dwd, lifts }) + "\n");
+
+// ---------- weekend forecast ----------
+let wx = prev?.wx, wxAt = prev?.wxAt || 0;
+if (!wx || Date.now() - wxAt > 3 * 3600e3) {
+  try { wx = await fetchWeekend(); wxAt = Date.now(); console.log("forecast", wx.length, "places, snow depth at", wx.filter(p => p.byDay.some(d => d.depth != null)).length); }
+  catch (e) { console.log("forecast failed", e.message); }
+}
+
+await writeFile(outPath, JSON.stringify({ updated: Date.now(), dwd, lifts, wx, wxAt }) + "\n");

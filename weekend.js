@@ -2,34 +2,12 @@
 // DWD ICON forecast (icon_seamless via Open-Meteo) at each destination's typical height: snow depth, new snow,
 // rain, sun, wind. From that an activity (skiing, cross-country, sledging, winter hike, sun above the fog),
 // a crowd estimate (weekend, school holidays nearby, fresh snow plus sun) and a ranking with travel time.
-import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxd9u0oo";
-import { loadHolidays } from "./vacation.js?v=mxd9u0oo";
-import { areaOfCam } from "./areas.js?v=mxd9u0oo";
+import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxdc5g8a";
+import { loadHolidays } from "./vacation.js?v=mxdc5g8a";
+import { areaOfCam } from "./areas.js?v=mxdc5g8a";
+import { HOME, DEST, fetchWeekend } from "./destinations.js?v=mxdc5g8a";
 
-const HOME = { name: "Darmstadt", lat: 49.87, lon: 8.65 };
-// h: driving hours from Darmstadt without traffic (rough); elev: height the forecast is computed for;
-// can: what the place offers (ski = lifts, nordic = cross-country trails, sled = sledging and winter hikes); snowmaking: lifts with snow cannons
-const DEST = [
-  { id: "taunus", dwd: 10635, name: "Großer Feldberg", where: "Taunus", lat: 50.232, lon: 8.457, elev: 850, h: .75, can: ["sled", "nordic"] },
-  { id: "vogelsberg", dwd: 10534, name: "Hoherodskopf", where: "Vogelsberg", lat: 50.508, lon: 9.226, elev: 750, h: 1.25, can: ["ski", "nordic", "sled"], small: true },
-  { id: "rhoen", dwd: 10544, name: "Wasserkuppe", where: "Rhön", lat: 50.498, lon: 9.938, elev: 900, h: 1.75, can: ["ski", "nordic", "sled"], small: true },
-  { id: "nordschwarzwald", dwd: 10815, name: "Mehliskopf und Ruhestein", where: "Nordschwarzwald", lat: 48.6, lon: 8.21, elev: 1000, h: 2, can: ["ski", "nordic", "sled"], small: true, snowmaking: true },
-  { id: "winterberg", dwd: 10427, name: "Winterberg", where: "Sauerland", lat: 51.19, lon: 8.52, elev: 750, h: 2.75, can: ["ski", "nordic", "sled"], snowmaking: true },
-  { id: "feldberg", dwd: 10908, name: "Feldberg", where: "Hochschwarzwald", lat: 47.866, lon: 8.004, elev: 1300, h: 2.75, can: ["ski", "nordic", "sled"], snowmaking: true },
-  { id: "oberhof", dwd: 10552, name: "Oberhof", where: "Thüringer Wald", lat: 50.705, lon: 10.73, elev: 820, h: 2.75, can: ["nordic", "sled"] },
-  { id: "ochsenkopf", dwd: 10686, name: "Ochsenkopf", where: "Fichtelgebirge", lat: 50.031, lon: 11.808, elev: 950, h: 3, can: ["ski", "nordic", "sled"], small: true, snowmaking: true },
-  { id: "oberjoch", dwd: 10948, name: "Oberjoch", where: "Allgäu", lat: 47.515, lon: 10.41, elev: 1300, h: 3.5, can: ["ski", "nordic", "sled"], snowmaking: true },
-  { id: "balderschwang", dwd: 10948, name: "Balderschwang", where: "Allgäu", lat: 47.47, lon: 10.1, elev: 1300, h: 3.75, can: ["ski", "nordic", "sled"], snowmaking: true },
-  { id: "wurmberg", dwd: 10453, name: "Wurmberg", where: "Harz", lat: 51.757, lon: 10.62, elev: 900, h: 3.5, can: ["ski", "nordic", "sled"], snowmaking: true },
-  { id: "oberstdorf", dwd: 10948, name: "Fellhorn, Kanzelwand, Nebelhorn", where: "Oberstdorf", lat: 47.37, lon: 10.27, elev: 1700, h: 3.75, can: ["ski", "nordic", "sled"], snowmaking: true },
-  { id: "kleinwalsertal", dwd: 10948, name: "Ifen", where: "Kleinwalsertal", lat: 47.34, lon: 10.12, elev: 1700, h: 4, can: ["ski", "sled"], snowmaking: true },
-  { id: "damuels", name: "Damüls-Mellau", where: "Bregenzerwald", lat: 47.29, lon: 9.89, elev: 1700, h: 4, can: ["ski", "sled"], snowmaking: true },
-  { id: "garmisch", dwd: 10963, name: "Garmisch-Classic", where: "Werdenfels", lat: 47.46, lon: 11.06, elev: 1500, h: 4, can: ["ski", "nordic", "sled"], snowmaking: true },
-  { id: "zugspitze", name: "Zugspitzplatt", where: "Wetterstein", lat: 47.41, lon: 10.98, elev: 2400, h: 4.25, can: ["ski"] },
-  { id: "arber", dwd: 10791, name: "Großer Arber", where: "Bayerischer Wald", lat: 49.113, lon: 13.135, elev: 1250, h: 4, can: ["ski", "nordic", "sled"], snowmaking: true },
-];
 const RESORTS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/resorts.json";
-const DAILY = ["snowfall_sum", "rain_sum", "sunshine_duration", "temperature_2m_max", "temperature_2m_min", "wind_gusts_10m_max"];
 const NEARBY_STATES = ["HE", "RP", "BW", "BY", "NW"];
 const STATE = { HE: "Hessen", RP: "Rheinland-Pfalz", BW: "Baden-Württemberg", BY: "Bayern", NW: "NRW" };
 const ACT = {
@@ -48,32 +26,6 @@ function weekendDays() {
   const sat = wd === 0 ? iso(Date.parse(today + "T12:00:00Z") - DAY) : iso(Date.parse(today + "T12:00:00Z") + ((6 - wd) % 7) * DAY);
   const sun = iso(Date.parse(sat + "T12:00:00Z") + DAY);
   return (wd === 0 ? [sun] : [sat, sun]);
-}
-
-async function fetchWeekend() {
-  const pts = [HOME, ...DEST];
-  const q = new URLSearchParams({
-    latitude: pts.map(p => p.lat).join(","), longitude: pts.map(p => p.lon).join(","), elevation: pts.map(p => p.elev ?? "nan").join(","),
-    daily: DAILY.join(","), hourly: "snow_depth", models: "icon_seamless", past_days: "3", forecast_days: "7", timezone: "Europe/Berlin",
-  });
-  const r = await fetch("https://api.open-meteo.com/v1/forecast?" + q);
-  if (!r.ok) throw new Error(r.status);
-  const j = await r.json();
-  return (Array.isArray(j) ? j : [j]).map(w => {
-    const d = w.daily, h = w.hourly, get = (k, i) => d[k]?.[i] ?? d[k + "_icon_seamless"]?.[i] ?? null;
-    const depth = h.snow_depth || h.snow_depth_icon_seamless || [];
-    return {
-      days: d.time,
-      byDay: d.time.map((t, i) => {
-        const noon = h.time.indexOf(t + "T12:00");
-        return {
-          d: t, snow: get("snowfall_sum", i) ?? 0, rain: get("rain_sum", i) ?? 0, sun: (get("sunshine_duration", i) ?? 0) / 3600,
-          tmax: get("temperature_2m_max", i), tmin: get("temperature_2m_min", i), gust: get("wind_gusts_10m_max", i) ?? 0,
-          depth: noon >= 0 && depth[noon] != null ? depth[noon] * 100 : null,
-        };
-      }),
-    };
-  });
 }
 
 // what the day is good for, and how good (0–1)
@@ -152,12 +104,18 @@ export async function renderWeekend(ctx) {
   $("weDay").innerHTML = days.map(d => `<button data-v="${d}" aria-pressed="${d === opt.day}">${lbl(d)}</button>`).join("");
   [...$("weMaxH").children].forEach(b => b.dataset.v && b.setAttribute("aria-pressed", String(+b.dataset.v === opt.maxH)));
   el.innerHTML = `<p class="note">Hole die DWD-Prognose für ${DEST.length} Ziele …</p>`;
-  let wx, hol = null;
-  try { wx = await cached("weekend:" + days[0], 60 * 60e3, fetchWeekend); }
-  catch { el.innerHTML = `<p class="note">Die Wetterprognose ist gerade nicht erreichbar. Bitte in ein paar Minuten noch einmal.</p>`; return; }
+  let wx = null, hol = null, dwd = {}, liftData = {};
+  // measurements, lift status and the forecast come precomputed from GitHub; the forecast is fetched live only if that copy is stale
+  try {
+    const rs = await cached("resorts", 20 * 60e3, () => fetch(RESORTS_URL, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+    dwd = rs.dwd || {}; liftData = rs.lifts || {};
+    if (rs.wx && Date.now() - rs.wxAt < 8 * 3600e3 && rs.wx.length === DEST.length + 1 && rs.wx[0].days.includes(days.at(-1))) wx = rs.wx;
+  } catch {}
+  if (!wx) {
+    try { wx = await cached("weekend:" + days[0], 60 * 60e3, fetchWeekend); }
+    catch { el.innerHTML = `<p class="note">Die Wetterprognose ist gerade nicht erreichbar. Bitte in ein paar Minuten noch einmal.</p>`; return; }
+  }
   try { hol = await loadHolidays(days[0], days.at(-1)); } catch {}
-  let dwd = {}, liftData = {};
-  try { const rs = await cached("resorts", 20 * 60e3, () => fetch(RESORTS_URL, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })); dwd = rs.dwd || {}; liftData = rs.lifts || {}; } catch {}
   const homeDay = wx[0].byDay[wx[0].days.indexOf(opt.day)];
   const rows = DEST.map((D, k) => {
     const st = dwd[D.dwd], lf = liftData[D.id]; const j = judge(D, wx[k + 1], opt.day, homeDay, st, lf); if (!j) return null;
