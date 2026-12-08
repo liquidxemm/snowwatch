@@ -1,104 +1,5 @@
 [
  {
-  "t": 1792821025904,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -11.6 °C. 2.2 cm forecast for the next 24 h.",
-  "past24": 1.4,
-  "temp": -11.6
- },
- {
-  "t": 1792821025904,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -11.7 °C. 0.7 cm forecast for the next 24 h.",
-  "past24": 2.2,
-  "temp": -11.7
- },
- {
-  "t": 1792821025904,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -11.8 °C. 0.9 cm forecast for the next 24 h.",
-  "past24": 1.7,
-  "temp": -11.8
- },
- {
-  "t": 1792821025904,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -13.9 °C. 1.2 cm forecast for the next 24 h.",
-  "past24": 2.2,
-  "temp": -13.9
- },
- {
-  "t": 1792836551064,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "stop",
-  "msg": "1.1 cm in the last 24 h.",
-  "past24": 1.1,
-  "temp": -11.2
- },
- {
-  "t": 1792836551064,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "stop",
-  "msg": "1.4 cm in the last 24 h.",
-  "past24": 1.4,
-  "temp": -10.8
- },
- {
-  "t": 1792836551064,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "1.8 cm in the last 24 h.",
-  "past24": 1.8,
-  "temp": -10.9
- },
- {
-  "t": 1792836551064,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "2.4 cm in the last 24 h.",
-  "past24": 2.4,
-  "temp": -10.4
- },
- {
-  "t": 1792836551064,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "1.8 cm in the last 24 h.",
-  "past24": 1.8,
-  "temp": -10.5
- },
- {
-  "t": 1792850430625,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -11.2 °C. 1.1 cm forecast for the next 24 h.",
-  "past24": 1.8,
-  "temp": -11.2
- },
- {
-  "t": 1792850430625,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "1.5 cm in the last 24 h.",
-  "past24": 1.5,
-  "temp": -11.2
- },
- {
   "t": 1792850430625,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4399,104 @@
   "msg": "0.7 cm in the last 24 h.",
   "past24": 0.7,
   "temp": -9.9
+ },
+ {
+  "t": 1796746210783,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -5.0 °C. 2.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5
+ },
+ {
+  "t": 1796746210783,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, -2.1 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.1
+ },
+ {
+  "t": 1796746210783,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "start",
+  "msg": "3250 m, -10.4 °C. 2.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.4
+ },
+ {
+  "t": 1796746210783,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -9.8 °C. 2.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.8
+ },
+ {
+  "t": 1796746210783,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "start",
+  "msg": "3454 m, -12.5 °C. 1.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -12.5
+ },
+ {
+  "t": 1796746210783,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -10.1 °C. 3.9 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -10.1
+ },
+ {
+  "t": 1796746210783,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -10.9 °C. 3.8 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -10.9
+ },
+ {
+  "t": 1796746210783,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -10.5 °C. 3.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.5
+ },
+ {
+  "t": 1796746210783,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -3.1 °C. 2.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.1
+ },
+ {
+  "t": 1796746210783,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "first",
+  "msg": "It's snowing at 3210 m, -9.8 °C. 3.9 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -9.8
+ },
+ {
+  "t": 1796746210783,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "first",
+  "msg": "It's snowing at 2685 m, -5.7 °C. 3.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5.7
  }
 ]

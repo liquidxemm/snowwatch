@@ -15,23 +15,23 @@
   "soonAt": 0
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1796007600000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 0
  },
  "lech": {
-  "status": "dry",
-  "lastSnowAt": 1796007600000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
-  "status": "dry",
-  "lastSnowAt": 1796043600000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
-  "status": "dry",
-  "lastSnowAt": 1796007600000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 0
  },
  "gletscher-schareck": {
@@ -40,8 +40,8 @@
   "soonAt": 1792948116369
  },
  "adlersruhe": {
-  "status": "dry",
-  "lastSnowAt": 1795744800000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
@@ -55,8 +55,8 @@
   "soonAt": 1792948116369
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1796043600000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 0
  },
  "stubai-gletscher": {
@@ -65,13 +65,13 @@
   "soonAt": 0
  },
  "pitztal-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1796043600000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
-  "status": "dry",
-  "lastSnowAt": 1795744800000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 1792948116369
  },
  "jungfraujoch": {
@@ -110,8 +110,8 @@
   "soonAt": 0
  },
  "lech-kriegerhorn": {
-  "status": "dry",
-  "lastSnowAt": 1796007600000,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
@@ -120,13 +120,13 @@
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 0,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 0,
+  "status": "snow",
+  "lastSnowAt": 1796745600000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
