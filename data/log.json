@@ -1,95 +1,5 @@
 [
  {
-  "t": 1792850430625,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "5.2 cm in the last 24 h.",
-  "past24": 5.2,
-  "temp": -10.4
- },
- {
-  "t": 1792850430625,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -9.5 °C. 1.8 cm forecast for the next 24 h.",
-  "past24": 1.3,
-  "temp": -9.5
- },
- {
-  "t": 1792850430625,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -10.7 °C. 3.0 cm forecast for the next 24 h.",
-  "past24": 1.7,
-  "temp": -10.7
- },
- {
-  "t": 1792862752429,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "3.2 cm in the last 24 h.",
-  "past24": 3.2,
-  "temp": -5.6
- },
- {
-  "t": 1792862752429,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "2.9 cm in the last 24 h.",
-  "past24": 2.9,
-  "temp": -3
- },
- {
-  "t": 1792862752429,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -11.8 °C. 0.5 cm forecast for the next 24 h.",
-  "past24": 5.3,
-  "temp": -11.8
- },
- {
-  "t": 1792862752429,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "4.8 cm in the last 24 h.",
-  "past24": 4.8,
-  "temp": -14.2
- },
- {
-  "t": 1792862752429,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "5.7 cm in the last 24 h.",
-  "past24": 5.7,
-  "temp": -12.3
- },
- {
-  "t": 1792862752429,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "1.2 cm in the last 24 h.",
-  "past24": 1.2,
-  "temp": -9.6
- },
- {
-  "t": 1792862752429,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "1.6 cm in the last 24 h.",
-  "past24": 1.6,
-  "temp": -12.3
- },
- {
   "t": 1792862752429,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
@@ -4498,5 +4408,95 @@
   "msg": "It's snowing at 2685 m, -5.7 °C. 3.6 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -5.7
+ },
+ {
+  "t": 1796781026439,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "0.2 cm in the last 24 h.",
+  "past24": 0.2,
+  "temp": -2.8
+ },
+ {
+  "t": 1796781026439,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -10.1 °C. 8.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.1
+ },
+ {
+  "t": 1796781026439,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "start",
+  "msg": "3195 m, -8.7 °C. 9.0 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -8.7
+ },
+ {
+  "t": 1796781026439,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -9.6 °C. 8.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.6
+ },
+ {
+  "t": 1796781026439,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -8.8 °C. 11.6 cm forecast for the next 24 h.",
+  "past24": 0.3,
+  "temp": -8.8
+ },
+ {
+  "t": 1796781026439,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -10
+ },
+ {
+  "t": 1796781026439,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "start",
+  "msg": "2300 m, -3.1 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.1
+ },
+ {
+  "t": 1796781026439,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "0.1 cm in the last 24 h.",
+  "past24": 0.1,
+  "temp": -3.2
+ },
+ {
+  "t": 1796781026439,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -8.9
+ },
+ {
+  "t": 1796781026439,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "first",
+  "msg": "It's snowing at 2170 m, -3.6 °C. 9.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.6
  }
 ]
