@@ -2,11 +2,11 @@
 // DWD ICON forecast (icon_seamless via Open-Meteo) at each destination's typical height: snow depth, new snow,
 // rain, sun, wind. From that an activity (skiing, cross-country, sledging, winter hike, sun above the fog),
 // a crowd estimate (weekend, school holidays nearby, fresh snow plus sun) and a ranking with travel time.
-import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxgn0wpg";
-import { loadHolidays } from "./vacation.js?v=mxgn0wpg";
-import { packFromDepth, packStep, packDepth } from "./snow.js?v=mxgn0wpg";
-import { areaOfCam } from "./areas.js?v=mxgn0wpg";
-import { HOME, DEST, fetchWeekend } from "./destinations.js?v=mxgn0wpg";
+import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxgn95m5";
+import { loadHolidays } from "./vacation.js?v=mxgn95m5";
+import { packFromDepth, packStep, packDepth } from "./snow.js?v=mxgn95m5";
+import { areaOfCam } from "./areas.js?v=mxgn95m5";
+import { HOME, DEST, fetchWeekend } from "./destinations.js?v=mxgn95m5";
 
 const RESORTS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/resorts.json";
 const NEARBY_STATES = ["HE", "RP", "BW", "BY", "NW"];

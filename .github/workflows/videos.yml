@@ -38,7 +38,7 @@ jobs:
           key: frames-${{ github.run_id }}
           restore-keys: frames-
       - name: Previous manifest
-        run: git fetch --depth 1 origin media && git show origin/media:videos.json > prev-videos.json || echo '{}' > prev-videos.json
+        run: git fetch --depth 1 origin media:refs/remotes/origin/media && git show origin/media:videos.json > prev-videos.json || echo '{}' > prev-videos.json
       - name: Build videos
         run: node scripts/videos.mjs prev-videos.json videos.json video-out frame-cache
       - name: Save frame cache
@@ -51,11 +51,25 @@ jobs:
         run: |
           gh release view videos >/dev/null 2>&1 || gh release create videos --title "Snowwatch time-lapses" --notes "Built automatically by the videos workflow from the cams' archive frames." --prerelease
           if ls video-out/*.mp4 >/dev/null 2>&1; then gh release upload videos video-out/*.mp4 --clobber; fi
-      - name: Publish manifest to media branch
+      - name: Publish manifest, videos and posters to the media branch
+        # Safari will not play release assets (served as downloads), so the files also live on the media
+        # branch, where raw.githubusercontent.com serves them with CORS and the page plays them as blobs.
+        # One parentless commit each run; pushing from this clone lets git skip blobs the remote has.
         run: |
-          mkdir media && cp videos.json media/ && cd media
-          git init -q -b media
+          mkdir -p media
+          git rev-parse -q --verify origin/media >/dev/null && git --work-tree=media checkout origin/media -- . && git reset -q
+          cp videos.json media/
+          if ls video-out/*.mp4 >/dev/null 2>&1; then cp video-out/*.mp4 media/; fi
+          gh release download videos -p '*.mp4' -D media --skip-existing || true
+          node -e 'const m=require("./videos.json"),fs=require("fs");const keep=new Set(["videos.json"]);const add=v=>{keep.add(v.file);keep.add(v.file.replace(/\.mp4$/,".jpg"))};Object.values(m.season).forEach(add);Object.values(m.daily).forEach(add);Object.values(m.events).forEach(e=>e.cams.forEach(add));for(const f of fs.readdirSync("media"))if(!keep.has(f))fs.rmSync("media/"+f)'
+          for f in media/*.mp4; do
+            j="${f%.mp4}.jpg"
+            if [ ! -f "$j" ] || [ "$f" -nt "$j" ]; then ffmpeg -loglevel error -y -sseof -0.4 -i "$f" -frames:v 1 -vf scale=640:-2 -q:v 5 "$j"; fi
+          done
+          du -sh media
           git config user.name "snowwatch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A && git commit -qm "Video manifest"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" media
+          export GIT_INDEX_FILE="$PWD/media.idx"
+          git --work-tree=media add -A
+          commit=$(git commit-tree "$(git write-tree)" -m "Videos")
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$commit:refs/heads/media"

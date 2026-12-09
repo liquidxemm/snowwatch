@@ -519,6 +519,10 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 .vids { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 22px; margin-top: 12px; }
 .vid { margin: 0; }
 .vid video { width: 100%; height: auto; display: block; background: var(--faint); }
+.vbox { position: relative; background: var(--faint); }
+.vbox video { height: 100%; object-fit: cover; }
+.vplay { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; border: 0; background: rgba(0,0,0,.55); color: #fff; font-size: 22px; cursor: pointer; }
+.vplay:disabled { width: auto; padding: 0 16px; border-radius: 32px; font-size: 14px; }
 .vid figcaption { font-size: 13px; margin-top: 6px; display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; }
 .vid figcaption b { font-weight: 500; }
 .vid figcaption span { color: var(--mute); flex: 1; }
@@ -798,6 +802,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxgn0wpg"></script>
+<script type="module" src="app.js?v=mxgn95m5"></script>
 </body>
 </html>

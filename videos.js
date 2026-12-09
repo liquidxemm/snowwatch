@@ -1,21 +1,40 @@
 // Time-lapse videos built by the videos workflow (scripts/videos.mjs): season, snowfall events, yesterday.
 // The manifest lives on the "media" branch, the MP4 files are assets of the release "videos".
-import { esc, fmtDM, cached } from "./util.js?v=mxgn0wpg";
+import { esc, fmtDM, cached } from "./util.js?v=mxgn95m5";
 
-const MANIFEST = "https://raw.githubusercontent.com/liquidxemm/snowwatch/media/videos.json";
+const RAW = "https://raw.githubusercontent.com/liquidxemm/snowwatch/media/";
+const MANIFEST = RAW + "videos.json";
 // Served next to the site (Pages deploy, proper video/mp4) when available, else from the release
 const getJson = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 export const loadVideos = () => cached("videos", 30 * 60e3, async () => {
   try { const m = await getJson("videos/videos.json"); return { ...m, base: "videos/" }; }
-  catch { return getJson(MANIFEST); }
+  catch { return { ...(await getJson(MANIFEST)), raw: true }; }
 });
 
 const dm = d => fmtDM(Date.parse(d + "T12:00:00Z"));
+// Same-origin (Pages deploy): plain <video>. Otherwise the file comes from the media branch via
+// raw.githubusercontent.com (CORS, but served as text/octet-stream, which Safari refuses to play),
+// so it is fetched on tap and played from a blob with the right type. Poster = last frame.
 function figure(m, v, title, sub) {
-  const url = `${m.base}${v.file}?v=${v.built}`;
-  return `<figure class="vid"><video src="${esc(url)}#t=0.1" controls playsinline muted loop preload="metadata"${v.w ? ` width="${v.w}" height="${v.h}"` : ""}></video>
-    <figcaption><b>${esc(title)}</b> <span>${esc(sub)}</span> <a href="${esc(url)}" download>Speichern ↓</a></figcaption></figure>`;
+  const dl = `${m.base}${v.file}`;
+  if (!m.raw) return `<figure class="vid"><video src="${esc(dl)}?v=${v.built}#t=0.1" controls playsinline muted loop preload="metadata"${v.w ? ` width="${v.w}" height="${v.h}"` : ""}></video>
+    <figcaption><b>${esc(title)}</b> <span>${esc(sub)}</span> <a href="${esc(dl)}" download>Speichern ↓</a></figcaption></figure>`;
+  const src = `${RAW}${v.file}?v=${v.built}`, poster = `${RAW}${v.file.replace(/\.mp4$/, ".jpg")}?v=${v.built}`;
+  return `<figure class="vid"><div class="vbox"${v.w ? ` style="aspect-ratio:${v.w}/${v.h}"` : ""}><video data-src="${esc(src)}" poster="${esc(poster)}" playsinline muted loop preload="none"></video><button class="vplay" aria-label="Abspielen">▶</button></div>
+    <figcaption><b>${esc(title)}</b> <span>${esc(sub)}</span> <a href="${esc(dl)}" download>Speichern ↓</a></figcaption></figure>`;
 }
+
+async function startBlob(btn) {
+  const video = btn.parentElement.querySelector("video");
+  btn.disabled = true; btn.textContent = "lädt …";
+  try {
+    const r = await fetch(video.dataset.src); if (!r.ok) throw new Error(r.status);
+    const blob = new Blob([await r.arrayBuffer()], { type: "video/mp4" });
+    video.src = URL.createObjectURL(blob); video.controls = true; btn.remove();
+    await video.play().catch(() => {});
+  } catch { btn.disabled = false; btn.textContent = "▶"; btn.title = "Laden fehlgeschlagen, nochmal tippen"; }
+}
+document.addEventListener("click", e => { const b = e.target.closest(".vplay"); if (b) startBlob(b); });
 
 // cam view: yesterday, the season so far, the latest snowfalls at this cam
 export async function camVideos(id, el) {
