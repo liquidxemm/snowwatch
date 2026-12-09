@@ -1,0 +1,59 @@
+name: Pages with videos
+
+# Deploys the site together with the time-lapse videos, so the videos are served as video/mp4 (iPhone Safari
+# is picky; release downloads come as application/octet-stream attachments). Only active once the repository's
+# Pages source is set to "GitHub Actions" (Settings → Pages); until then every run skips quietly.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Time-lapse videos"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      active: ${{ steps.mode.outputs.active }}
+    steps:
+      - id: mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mode=$(gh api "repos/${{ github.repository }}/pages" -q .build_type 2>/dev/null || echo none)
+          echo "Pages build type: $mode"
+          echo "active=$([ "$mode" = workflow ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: check
+    if: needs.check.outputs.active == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble site and videos
+        run: |
+          mkdir _site && git ls-files -z | xargs -0 -I{} cp --parents {} _site/ && rm -rf _site/.github
+          touch _site/.nojekyll
+          mkdir -p _site/videos
+          gh release download videos -R "${{ github.repository }}" -D _site/videos -p '*.mp4' || true
+          git fetch --depth 1 origin media && git show origin/media:videos.json > _site/videos/videos.json || true
+          du -sh _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

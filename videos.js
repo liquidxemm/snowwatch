@@ -1,9 +1,14 @@
 // Time-lapse videos built by the videos workflow (scripts/videos.mjs): season, snowfall events, yesterday.
 // The manifest lives on the "media" branch, the MP4 files are assets of the release "videos".
-import { esc, fmtDM, cached } from "./util.js?v=mxgl6cxs";
+import { esc, fmtDM, cached } from "./util.js?v=mxgm77sf";
 
 const MANIFEST = "https://raw.githubusercontent.com/liquidxemm/snowwatch/media/videos.json";
-export const loadVideos = () => cached("videos", 30 * 60e3, () => fetch(MANIFEST, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+// Served next to the site (Pages deploy, proper video/mp4) when available, else from the release
+const getJson = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+export const loadVideos = () => cached("videos", 30 * 60e3, async () => {
+  try { const m = await getJson("videos/videos.json"); return { ...m, base: "videos/" }; }
+  catch { return getJson(MANIFEST); }
+});
 
 const dm = d => fmtDM(Date.parse(d + "T12:00:00Z"));
 function figure(m, v, title, sub) {
