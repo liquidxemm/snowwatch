@@ -1,17 +1,17 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxgm77sf";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxgm77sf";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxgm77sf";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxgm77sf";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxgm77sf";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxgm77sf";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxgm77sf";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxgm77sf";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxgm77sf";
-import { camVideos } from "./videos.js?v=mxgm77sf";
-import { renderWeekend, initWeekend, weekendTeaser } from "./weekend.js?v=mxgm77sf";
-import { renderVacation, initVacation } from "./vacation.js?v=mxgm77sf";
-import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxgm77sf";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxgm77sf";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxgn0wpg";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxgn0wpg";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxgn0wpg";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxgn0wpg";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxgn0wpg";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxgn0wpg";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxgn0wpg";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxgn0wpg";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxgn0wpg";
+import { camVideos } from "./videos.js?v=mxgn0wpg";
+import { renderWeekend, initWeekend, weekendTeaser } from "./weekend.js?v=mxgn0wpg";
+import { renderVacation, initVacation } from "./vacation.js?v=mxgn0wpg";
+import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxgn0wpg";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxgn0wpg";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -209,7 +209,8 @@ async function openCam(id) {
   $("cLink").href = c.page;
   $("cWatch").textContent = isWatched(c.id) ? "■ Beobachtet" : "□ Beobachten";
   $("cMode").hidden = !hasArchive(c);
-  camVideos(c.id, $("cVideos"));
+  $("cVidBtn").hidden = true;
+  camVideos(c.id, $("cVideos")).then(n => { if (cv.cam !== c) return; $("cVidBtn").hidden = !n; if (!n && cv.mode === "vid") setMode("tl"); });
   setMode(hasArchive(c) ? cv.mode : "tl");
   $("play").hidden = !hasArchive(c);
   renderModels(c);
@@ -255,14 +256,22 @@ function setMode(m) {
   [...$("cMode").children].forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === m));
   $("cmpBox").hidden = m !== "cmp";
   $("tlCtrl").hidden = m !== "tl";
-  $("stage").hidden = $("tlBox").hidden = m === "yrs";
+  $("stage").hidden = $("tlBox").hidden = m === "yrs" || m === "vid";
   $("yrsBox").hidden = m !== "yrs";
+  $("cVideos").hidden = m !== "vid";
+  if (m !== "vid") $("cVideos").querySelectorAll("video").forEach(v => v.pause());
   renderCam();
 }
 
 function renderCam() {
   const c = cv.cam; if (!c) return;
   const stage = $("stage");
+  if (cv.mode === "vid" && hasArchive(c)) {
+    cv.frames = frameTimes(c, cv.rangeH); cv.idx = cv.frames.length - 1;
+    $("cHint").textContent = "Aus den Archivbildern, jeden Morgen neu gebaut";
+    renderFigs();
+    return;
+  }
   if (cv.mode === "yrs" && hasArchive(c)) {
     cv.frames = frameTimes(c, cv.rangeH); cv.idx = cv.frames.length - 1;
     $("cHint").textContent = "Dieselbe Cam am selben Tag, jeweils um 12 Uhr";

@@ -750,7 +750,7 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
       <div class="meta"><span id="cMeta"></span><span><button id="cWatch"></button>&emsp;<a id="cLink" target="_blank" rel="noopener">Original ↗</a></span></div>
     </div>
     <div class="modebar">
-      <span class="seg" id="cMode"><button aria-pressed="true" data-mode="tl">Zeitraffer</button><button aria-pressed="false" data-mode="cmp">Vorher / Nachher</button><button aria-pressed="false" data-mode="yrs">Saisons</button></span>
+      <span class="seg" id="cMode"><button aria-pressed="true" data-mode="tl">Zeitraffer</button><button aria-pressed="false" data-mode="cmp">Vorher / Nachher</button><button aria-pressed="false" data-mode="yrs">Saisons</button><button aria-pressed="false" data-mode="vid" id="cVidBtn" hidden>Videos</button></span>
       <span class="mute" id="cHint"></span>
     </div>
     <div class="stage" id="stage"></div>
@@ -777,9 +777,10 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
       <div class="years" id="years"></div>
     </div>
 
+    <div id="cVideos" hidden></div>
+
     <dl class="figs" id="figs"></dl>
     <dl class="figs" id="figs2"></dl>
-    <div id="cVideos"></div>
     <h2>Schneezustand <span class="mute">aus dem Wetter abgeleitet</span></h2>
     <div id="cond"><p class="note">Wird geladen …</p></div>
     <h2>Prognose nach Modell <span class="mute">7 Tage</span></h2>
@@ -797,6 +798,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxgm77sf"></script>
+<script type="module" src="app.js?v=mxgn0wpg"></script>
 </body>
 </html>
