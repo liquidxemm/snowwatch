@@ -1,0 +1,59 @@
+name: Time-lapse videos
+
+# Daily: season time-lapses (one clear midday frame per day), snowfall event videos, yesterday for favourite cams.
+# Videos are assets of the release "videos" (not in git history); the manifest goes to the "media" branch.
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/videos.mjs, .github/workflows/videos.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: videos
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund jpeg-js@0.4.4
+      - name: Restore frame cache
+        uses: actions/cache/restore@v4
+        with:
+          path: frame-cache
+          key: frames-${{ github.run_id }}
+          restore-keys: frames-
+      - name: Previous manifest
+        run: git fetch --depth 1 origin media && git show origin/media:videos.json > prev-videos.json || echo '{}' > prev-videos.json
+      - name: Build videos
+        run: node scripts/videos.mjs prev-videos.json videos.json video-out frame-cache
+      - name: Save frame cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: frame-cache
+          key: frames-${{ github.run_id }}
+      - name: Upload videos to the release
+        run: |
+          gh release view videos >/dev/null 2>&1 || gh release create videos --title "Snowwatch time-lapses" --notes "Built automatically by the videos workflow from the cams' archive frames." --prerelease
+          if ls video-out/*.mp4 >/dev/null 2>&1; then gh release upload videos video-out/*.mp4 --clobber; fi
+      - name: Publish manifest to media branch
+        run: |
+          mkdir media && cp videos.json media/ && cd media
+          git init -q -b media
+          git config user.name "snowwatch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Video manifest"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" media

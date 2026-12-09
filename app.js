@@ -1,16 +1,17 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxdc9xa5";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxdc9xa5";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxdc9xa5";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxdc9xa5";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxdc9xa5";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxdc9xa5";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxdc9xa5";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxdc9xa5";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxdc9xa5";
-import { renderWeekend, initWeekend, weekendTeaser } from "./weekend.js?v=mxdc9xa5";
-import { renderVacation, initVacation } from "./vacation.js?v=mxdc9xa5";
-import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxdc9xa5";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxdc9xa5";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxgl6cxs";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxgl6cxs";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxgl6cxs";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxgl6cxs";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxgl6cxs";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxgl6cxs";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxgl6cxs";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxgl6cxs";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxgl6cxs";
+import { camVideos } from "./videos.js?v=mxgl6cxs";
+import { renderWeekend, initWeekend, weekendTeaser } from "./weekend.js?v=mxgl6cxs";
+import { renderVacation, initVacation } from "./vacation.js?v=mxgl6cxs";
+import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxgl6cxs";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxgl6cxs";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -208,6 +209,7 @@ async function openCam(id) {
   $("cLink").href = c.page;
   $("cWatch").textContent = isWatched(c.id) ? "■ Beobachtet" : "□ Beobachten";
   $("cMode").hidden = !hasArchive(c);
+  camVideos(c.id, $("cVideos"));
   setMode(hasArchive(c) ? cv.mode : "tl");
   $("play").hidden = !hasArchive(c);
   renderModels(c);

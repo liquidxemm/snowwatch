@@ -1,8 +1,9 @@
 // Season: first snow per season, snow events from the log, and the same-day comparison across years.
-import { fetchArchiveDaily, fetchHistory, snowBetween, snowEventStart } from "./snow.js?v=mxdc9xa5";
-import { findClear, lastSnowHour } from "./clarity.js?v=mxdc9xa5";
-import { hasArchive, findFrame, latestUrl } from "./archive.js?v=mxdc9xa5";
-import { H, DAY, $, esc, f0, f1, fmtDM, fmtWhen, fmtDate, fmtSpan, dayKey, noonOf, lastDaylight, nextDaylight, cached } from "./util.js?v=mxdc9xa5";
+import { fetchArchiveDaily, fetchHistory, snowBetween, snowEventStart } from "./snow.js?v=mxgl6cxs";
+import { findClear, lastSnowHour } from "./clarity.js?v=mxgl6cxs";
+import { hasArchive, findFrame, latestUrl } from "./archive.js?v=mxgl6cxs";
+import { eventVideos } from "./videos.js?v=mxgl6cxs";
+import { H, DAY, $, esc, f0, f1, fmtDM, fmtWhen, fmtDate, fmtSpan, dayKey, noonOf, lastDaylight, nextDaylight, cached } from "./util.js?v=mxgl6cxs";
 
 const FIRST_CM = 2;         // a day with at least this much new snow counts as "first snow"
 const SEASONS_BACK = 5;
@@ -47,6 +48,7 @@ export async function renderSeason(ctx) {
 }
 
 export async function renderEvent(ctx, key) {
+  eventVideos(key, $("evVideos"));
   const ev = groupEvents(await loadLog()).find(e => e.key === key);
   if (!ev) { $("evHead").innerHTML = `<h1>Ereignis nicht gefunden</h1>`; $("evCams").innerHTML = ""; $("evFigs").innerHTML = ""; return; }
   const end = ev.ongoing ? Date.now() : ev.end;
