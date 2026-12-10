@@ -1,7 +1,7 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxi4ans6";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxi4ans6";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxi5i43d";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxi5i43d";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 const CLIMATE_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/climate.json";

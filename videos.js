@@ -1,6 +1,6 @@
 // Time-lapse videos built by the videos workflow (scripts/videos.mjs): season, snowfall events, yesterday.
 // The manifest lives on the "media" branch, the MP4 files are assets of the release "videos".
-import { esc, fmtDM, cached } from "./util.js?v=mxi4ans6";
+import { esc, fmtDM, cached } from "./util.js?v=mxi5i43d";
 
 const RAW = "https://raw.githubusercontent.com/liquidxemm/snowwatch/media/";
 const MANIFEST = RAW + "videos.json";

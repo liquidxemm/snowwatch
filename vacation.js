@@ -3,9 +3,9 @@
 // Snow: each region's snowpack from today's measured depth through the weather of 29 past winters,
 // nudged by the GFS ensemble (5 weeks) and the CFSv2 seasonal forecast; powder chance from the same runs.
 // Crowds: school holidays in Germany, the Netherlands, Belgium, Austria and Switzerland (OpenHolidays API).
-import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxi4ans6";
-import { snowScenarios } from "./snow.js?v=mxi4ans6";
-import { loadOutlook, loadClimate, qtl, seasonOff, setTrip } from "./outlookpage.js?v=mxi4ans6";
+import { $, esc, f0, fmtWd, fmtDM, dayKey, store, cached, DAY } from "./util.js?v=mxi5i43d";
+import { snowScenarios } from "./snow.js?v=mxi5i43d";
+import { loadOutlook, loadClimate, qtl, seasonOff, setTrip } from "./outlookpage.js?v=mxi5i43d";
 
 // Driving time from Darmstadt in hours, without traffic (rough)
 const TRAVEL = { zugspitze: 4.25, arlberg: 4.5, "stubai-tux": 5, oberland: 5, oetztal: 5.25, saastal: 5.75, tauern: 6, suedtirol: 6, dolomiten: 7.5 };

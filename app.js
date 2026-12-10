@@ -1,17 +1,17 @@
-import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxi4ans6";
-import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxi4ans6";
-import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxi4ans6";
-import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxi4ans6";
-import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxi4ans6";
-import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxi4ans6";
-import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxi4ans6";
-import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxi4ans6";
-import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxi4ans6";
-import { camVideos } from "./videos.js?v=mxi4ans6";
-import { renderWeekend, initWeekend, weekendTeaser } from "./weekend.js?v=mxi4ans6";
-import { renderVacation, initVacation } from "./vacation.js?v=mxi4ans6";
-import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxi4ans6";
-import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxi4ans6";
+import { fetchWeather, fetchHistory, analyse, step, describe, seasonOf, snowBetween, snowEventStart, hourIndex, CODE_TEXT } from "./snow.js?v=mxi5i43d";
+import { hasArchive, isPanorama, findFrame, latestUrl } from "./archive.js?v=mxi5i43d";
+import { H, $, esc, f1, f0, fmtWhen, fmtTime, fmtDay, isDay, lastDaylight, touch, fmtSpan, store, dayKey } from "./util.js?v=mxi5i43d";
+import { renderPlanner, renderModels, renderOutlook, initOutlook } from "./plan.js?v=mxi5i43d";
+import { renderMap, initMapControls, refreshMapCams } from "./map.js?v=mxi5i43d";
+import { loadMeasurements, stationFor, bulletinFor, levelBadge, levelSplit, LEVEL_DE, EAWS_MAP } from "./measure.js?v=mxi5i43d";
+import { findClear, lastSnowHour, clarityLabel } from "./clarity.js?v=mxi5i43d";
+import { renderWidgetPage, initWidgetPage } from "./widgetpage.js?v=mxi5i43d";
+import { renderOutlookPage, initOutlookPage, conditionStrip } from "./outlookpage.js?v=mxi5i43d";
+import { camVideos } from "./videos.js?v=mxi5i43d";
+import { renderWeekend, initWeekend, weekendTeaser } from "./weekend.js?v=mxi5i43d";
+import { renderVacation, initVacation } from "./vacation.js?v=mxi5i43d";
+import { initSearch, renderArea, findCams, AREAS, areaCams } from "./areas.js?v=mxi5i43d";
+import { renderSeason, renderEvent, renderYears } from "./season.js?v=mxi5i43d";
 
 const VIS_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/vis.json";
 const VIS_LABEL = { clear: "klar", drops: "Tropfen / unscharf", fog: "Nebel / Schneetreiben", dark: "dunkel" };
@@ -190,7 +190,8 @@ function renderRobust() {
 const cv = { yrsDate: "", cam: null, hist: null, mode: "tl", rangeH: 48, nightSkip: true, frames: [], idx: 0, playing: false, before: 0, after: 0, beforeKey: "", split: 50, token: 0 };
 
 function frameTimes(c, hours) {
-  const step = Math.max((c.interval || 600) * 1000, hours > 48 ? H : hours > 24 ? 1800e3 : 0);
+  // longer ranges thin out, so a 30-day run stays around 140 daylight frames
+  const step = Math.max((c.interval || 600) * 1000, hours > 168 ? 2 * H : hours > 48 ? H : hours > 24 ? 1800e3 : 0);
   const end = Math.floor(Date.now() / step) * step, out = [];
   for (let t = end - hours * H; t <= end; t += step) if (!cv.nightSkip || isDay(t) || t === end) out.push(t);
   return out;
@@ -241,11 +242,12 @@ async function refineClear(c, ev) {
 }
 
 const histCache = new Map();
+const histDays = () => Math.max(7, Math.ceil(cv.rangeH / 24) + 1);
 async function loadHistory(c, tries = 3) {
-  const hit = histCache.get(c.id);
-  if (hit && Date.now() - hit.at < WEATHER_EVERY) return hit.h;
+  const days = histDays(), hit = histCache.get(c.id);
+  if (hit && hit.days >= days && Date.now() - hit.at < WEATHER_EVERY) return hit.h;
   for (let k = 0; k < tries; k++) {
-    try { const h = await fetchHistory(c, 7); histCache.set(c.id, { h, at: Date.now() }); return h; }
+    try { const h = await fetchHistory(c, days); histCache.set(c.id, { h, at: Date.now(), days }); return h; }
     catch { await new Promise(r => setTimeout(r, 5000 * (k + 1))); if (cv.cam !== c) return null; }
   }
   return null;
@@ -382,25 +384,29 @@ function renderChart() {
   const h = cv.hist, svg = $("chartSvg"), [t0, t1] = chartRange();
   const W = 1000, HH = 96, x = t => ((t - t0) / (t1 - t0)) * W;
   if (!h || t0 < h.t[0] - H) {
-    svg.innerHTML = ""; $("axis").innerHTML = ""; $("maxInfo").textContent = h ? "Wetterdaten reichen nur 7 Tage zurück" : "Wetterdaten nicht verfügbar";
+    svg.innerHTML = ""; $("axis").innerHTML = ""; $("maxInfo").textContent = h ? "Wetterdaten werden geladen …" : "Wetterdaten nicht verfügbar";
     $("band").hidden = true; $("cursorB").hidden = true; updateCursor(); return;
   }
   svg.setAttribute("viewBox", `0 0 ${W} ${HH}`);
   const idx = h.t.map((t, i) => i).filter(i => h.t[i] > t0 && h.t[i] - H < t1);
-  const maxS = Math.max(0.5, ...idx.map(i => h.snow[i]));
+  // beyond 7 days hourly bars get too thin: daily sums instead
+  const daily = t1 - t0 > 8 * 24 * H, per = daily ? 24 * H : H;
+  let bars = idx.map(i => [h.t[i] - H, h.snow[i]]);
+  if (daily) { const m = new Map(); for (const [t, v] of bars) { const d = new Date(t); d.setHours(0, 0, 0, 0); m.set(+d, (m.get(+d) || 0) + v); } bars = [...m]; }
+  const maxS = Math.max(daily ? 2 : 0.5, ...bars.map(b => b[1]));
   const temps = idx.map(i => h.temp[i]).filter(v => v != null);
   const tMin = Math.min(-2, ...temps), tMax = Math.max(2, ...temps), y = v => HH - 6 - ((v - tMin) / (tMax - tMin)) * (HH - 14);
-  const bw = Math.max(1, (H / (t1 - t0)) * W * .7);
-  let out = idx.map(i => { const bh = (h.snow[i] / maxS) * (HH - 10); return bh > 0 ? `<rect x="${(x(h.t[i] - H)).toFixed(1)}" y="${(HH - bh).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" fill="var(--accent)"/>` : ""; }).join("");
+  const bw = Math.max(1, (per / (t1 - t0)) * W * .7);
+  let out = bars.map(([t, v]) => { const bh = (v / maxS) * (HH - 10); return bh > 0 ? `<rect x="${x(t).toFixed(1)}" y="${(HH - bh).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" fill="var(--accent)"/>` : ""; }).join("");
   out += `<line x1="0" x2="${W}" y1="${y(0).toFixed(1)}" y2="${y(0).toFixed(1)}" stroke="var(--mute)" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>`;
   out += `<polyline fill="none" stroke="var(--ink)" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${idx.filter(i => h.temp[i] != null).map(i => `${x(h.t[i]).toFixed(1)},${y(h.temp[i]).toFixed(1)}`).join(" ")}"/>`;
   svg.innerHTML = out;
   // day ticks
   const ticks = [], d0 = new Date(t0); d0.setHours(24, 0, 0, 0);
-  const every = t1 - t0 > 4 * 24 * H ? 24 * H : t1 - t0 > 30 * H ? 12 * H : 6 * H;
+  const span = t1 - t0, every = span > 20 * 24 * H ? 5 * 24 * H : span > 9 * 24 * H ? 2 * 24 * H : span > 4 * 24 * H ? 24 * H : span > 30 * H ? 12 * H : 6 * H;
   for (let t = d0.getTime() - 24 * H; t < t1; t += every) if (t > t0 + (t1 - t0) * .04 && t < t1 - (t1 - t0) * .04) ticks.push(t);
   $("axis").innerHTML = ticks.map(t => `<span style="left:${(x(t) / W * 100).toFixed(2)}%">${new Date(t).getHours() === 0 ? fmtDay(t) : fmtTime(t)}</span>`).join("");
-  $("maxInfo").textContent = `max ${f1(maxS)} cm/h · ${f0(tMin)} bis ${f0(tMax)} °C`;
+  $("maxInfo").textContent = daily ? `max ${f0(maxS)} cm/Tag · Summe ${f0(bars.reduce((a, b) => a + b[1], 0))} cm · ${f0(tMin)} bis ${f0(tMax)} °C` : `max ${f1(maxS)} cm/h · ${f0(tMin)} bis ${f0(tMax)} °C`;
   if (cv.mode === "cmp") {
     const a = Math.min(cv.before, cv.after), b = Math.max(cv.before, cv.after);
     $("band").hidden = false; $("band").style.left = (x(a) / W * 100) + "%"; $("band").style.width = ((x(b) - x(a)) / W * 100) + "%";
@@ -476,6 +482,9 @@ $("tlRange").addEventListener("click", e => {
   const b = e.target.closest("[data-h]"); if (!b) return;
   cv.rangeH = +b.dataset.h; [...$("tlRange").children].forEach(x => x.setAttribute("aria-pressed", x === b));
   cv.token++; renderCam();
+  // longer ranges need more weather history than the 7 days loaded with the cam
+  const c = cv.cam;
+  if (c && (histCache.get(c.id)?.days ?? 0) < histDays()) loadHistory(c).then(h => { if (h && cv.cam === c) { cv.hist = h; renderChart(); } });
 });
 $("cMode").addEventListener("click", e => { const b = e.target.closest("[data-mode]"); if (b) { cv.token++; setMode(b.dataset.mode); } });
 $("cmpBox").addEventListener("click", e => {

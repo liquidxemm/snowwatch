@@ -762,13 +762,13 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
     <div class="timeline" id="tlBox">
       <div class="ctrl" id="tlCtrl">
         <button class="play" id="play">▶ Abspielen</button>
-        <span class="seg" id="tlRange"><button aria-pressed="false" data-h="24">24 h</button><button aria-pressed="true" data-h="48">48 h</button><button aria-pressed="false" data-h="168">7 Tage</button></span>
+        <span class="seg" id="tlRange"><button aria-pressed="false" data-h="24">24 h</button><button aria-pressed="true" data-h="48">48 h</button><button aria-pressed="false" data-h="168">7</button><button aria-pressed="false" data-h="240">10</button><button aria-pressed="false" data-h="336">14</button><button aria-pressed="false" data-h="504">21</button><button aria-pressed="false" data-h="720">30 Tage</button></span>
         <span class="seg"><button id="nightSkip" aria-pressed="true">Nachts überspringen</button></span>
         <span class="mute" id="tlInfo"></span>
       </div>
       <div class="chart" id="chart"><svg id="chartSvg" preserveAspectRatio="none"></svg><div class="band" id="band" hidden></div><div class="cursor b" id="cursorB" hidden></div><div class="cursor" id="cursor"></div><input type="range" id="scrub" min="0" max="100" value="100" aria-label="Zeitpunkt wählen"></div>
       <div class="axis" id="axis"></div>
-      <div class="legend"><span><i style="background:var(--accent)"></i>Schneefall cm/h</span><span><i style="background:none;border-top:1.5px solid var(--ink);height:0;vertical-align:3px"></i>Temperatur</span><span><i style="background:none;border-top:1px dashed var(--mute);height:0;vertical-align:3px"></i>0 °C</span><span id="maxInfo"></span></div>
+      <div class="legend"><span><i style="background:var(--accent)"></i>Schneefall</span><span><i style="background:none;border-top:1.5px solid var(--ink);height:0;vertical-align:3px"></i>Temperatur</span><span><i style="background:none;border-top:1px dashed var(--mute);height:0;vertical-align:3px"></i>0 °C</span><span id="maxInfo"></span></div>
     </div>
 
     <div class="cmp" id="cmpBox" hidden>
@@ -802,6 +802,6 @@ code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; background: 
   window.addEventListener("error", e => { if (/\.js/.test(e.filename || "") || e.message) window.__swFail = e.message; }, true);
   setTimeout(() => { if (!window.__swStarted) document.getElementById("bootfail").hidden = false; }, 12000);
 </script>
-<script type="module" src="app.js?v=mxi4ans6"></script>
+<script type="module" src="app.js?v=mxi5i43d"></script>
 </body>
 </html>
