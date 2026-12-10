@@ -1,0 +1,45 @@
+name: Heartbeat
+
+# GitHub's cron is best-effort and at busy times runs hours late or not at all (the 15-minute snow check
+# ran twice a day). This job stays up ~5.5 h, dispatches the other workflows on time, then re-dispatches
+# itself. The cron entry restarts the chain if it ever breaks; concurrency keeps a single heartbeat.
+# To stop it: disable this workflow in the Actions tab.
+on:
+  schedule:
+    - cron: "3 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: heartbeat
+  cancel-in-progress: false
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Dispatch on schedule
+        run: |
+          fire() { gh api -X POST "repos/$REPO/actions/workflows/$1/dispatches" -f ref=main >/dev/null && echo "$(date -u +%H:%M) $1" || echo "$(date -u +%H:%M) $1 FAILED"; }
+          end=$(( $(date +%s) + 330*60 ))
+          last=""
+          while [ "$(date +%s)" -lt "$end" ]; do
+            h=$(date -u +%H); m=$(date -u +%M)
+            if [ "$h$m" != "$last" ]; then
+              last="$h$m"
+              case $m in 00|15|30|45) fire snowcheck.yml ;; esac
+              case $m in 07|37) fire visibility.yml ;; esac
+              case "$h:$m" in 08:41|16:41) fire videos.yml ;; esac
+            fi
+            sleep 20
+          done
+      - name: Hand over to the next heartbeat
+        if: always()
+        run: gh api -X POST "repos/$REPO/actions/workflows/heartbeat.yml/dispatches" -f ref=main
