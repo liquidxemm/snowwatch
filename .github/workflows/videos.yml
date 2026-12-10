@@ -4,7 +4,7 @@ name: Time-lapse videos
 # Videos are assets of the release "videos" (not in git history); the manifest goes to the "media" branch.
 on:
   schedule:
-    - cron: "41 4 * * *"
+    - cron: "41 9 * * *"   # 10:41 CET: last night is over, yesterday complete
   workflow_dispatch:
   push:
     branches: [main]
@@ -61,7 +61,7 @@ jobs:
           cp videos.json media/
           if ls video-out/*.mp4 >/dev/null 2>&1; then cp video-out/*.mp4 media/; fi
           gh release download videos -p '*.mp4' -D media --skip-existing || true
-          node -e 'const m=require("./videos.json"),fs=require("fs");const keep=new Set(["videos.json"]);const add=v=>{keep.add(v.file);keep.add(v.file.replace(/\.mp4$/,".jpg"))};Object.values(m.season).forEach(add);Object.values(m.daily).forEach(add);Object.values(m.events).forEach(e=>e.cams.forEach(add));for(const f of fs.readdirSync("media"))if(!keep.has(f))fs.rmSync("media/"+f)'
+          node -e 'const m=require("./videos.json"),fs=require("fs");const keep=new Set(["videos.json"]);const add=v=>{keep.add(v.file);keep.add(v.file.replace(/\.mp4$/,".jpg"))};Object.values(m.season).forEach(add);Object.values(m.daily).forEach(add);Object.values(m.night||{}).forEach(add);Object.values(m.events).forEach(e=>e.cams.forEach(add));for(const f of fs.readdirSync("media"))if(!keep.has(f))fs.rmSync("media/"+f)'
           for f in media/*.mp4; do
             j="${f%.mp4}.jpg"
             if [ ! -f "$j" ] || [ "$f" -nt "$j" ]; then ffmpeg -loglevel error -y -sseof -0.4 -i "$f" -frames:v 1 -vf scale=640:-2 -q:v 5 "$j"; fi

@@ -2,6 +2,7 @@
 //  - season:  one clear midday frame per day since October, per watched cam ("der Winter in Sekunden")
 //  - events:  each snowfall from the log, a few hours before the start until after it clears, up to 4 cams
 //  - daily:   yesterday in daylight for a few favourite cams (Mohnenfluh)
+//  - night:   last night (sunset to sunrise) for the same cams; needs the run after ~10:00 local
 // Videos go to the GitHub release "videos" (the workflow uploads everything in <outDir>), the manifest
 // videos.json to the "media" branch. Frames are cached between runs (actions/cache on <cacheDir>).
 // Usage: node scripts/videos.mjs <prev videos.json> <out videos.json> <outDir> <cacheDir>
@@ -31,7 +32,7 @@ const ONLY = process.env.ONLY ? process.env.ONLY.split(",") : null;   // testing
 const watched = (Array.isArray(watch) ? watch : watch.cams || []).map(id => byId[id]).filter(c => c && hasArchive(c) && (!ONLY || ONLY.includes(c.id)));
 const log = await readJson(new URL("data/log.json", root), []);
 
-const out = { updated: Date.now(), base: "https://github.com/liquidxemm/snowwatch/releases/download/videos/", pick: prev.pick || {}, season: prev.season || {}, events: prev.events || {}, daily: prev.daily || {} };
+const out = { updated: Date.now(), base: "https://github.com/liquidxemm/snowwatch/releases/download/videos/", pick: prev.pick || {}, season: prev.season || {}, events: prev.events || {}, daily: prev.daily || {}, night: prev.night || {} };
 await mkdir(outDir, { recursive: true });
 
 // ---------- helpers ----------
@@ -105,13 +106,14 @@ async function encode(files, name, { fps = 10, width }) {
   return { file: `${name}.mp4`, frames: files.length, size, w: W, h: Hh, built: Date.now() };
 }
 // daylight frames of a cam between two times, every <step>
-async function framesBetween(c, from, to, every) {
+// daylight frames (sun above 1°) by default; night = the rest (floodlight / infrared), only black frames dropped
+async function framesBetween(c, from, to, every, night = false) {
   const step = Math.max(stepOf(c), every), ts = [];
-  for (let t = Math.ceil(from / step) * step; t <= to; t += step) if (sunElevation(c.lat, c.lon, t) > 1) ts.push(t);   // daylight only
+  for (let t = Math.ceil(from / step) * step; t <= to; t += step) if ((sunElevation(c.lat, c.lon, t) > 1) !== night) ts.push(t);
   const size = isPanorama(c) ? "view" : "large";
   const files = (await pool(ts, 6, t => getFrame(c, t, size))).filter(Boolean);
   const ms = await pool(files, 4, metrics);
-  return files.filter((f, k) => ms[k] && ms[k].mean >= 40);   // drop the odd dark frame
+  return files.filter((f, k) => ms[k] && ms[k].mean >= (night ? 6 : 40));   // drop the odd dark frame
 }
 
 // ---------- 1. season: one clear midday frame per day ----------
@@ -189,5 +191,17 @@ for (const id of DAILY_CAMS) {
   catch (e) { console.log("daily", id, "failed", e.message); }
 }
 
+// ---------- 4. last night (yesterday's sunset to this morning's sunrise) for the same cams ----------
+for (const id of DAILY_CAMS) {
+  const c = byId[id];
+  if (!c || !hasArchive(c) || out.night[id]?.d === yday || Date.now() > DEADLINE) continue;
+  const end = localTime(today, 10);
+  if (Date.now() < end) { console.log("night", id, "not over yet"); continue; }
+  const files = await framesBetween(c, localTime(yday, 14), end, stepOf(c), true);
+  if (files.length < 8) continue;
+  try { out.night[id] = { d: yday, ...(await encode(files, `night-${id}`, { fps: 10, width: 1200 })) }; }
+  catch (e) { console.log("night", id, "failed", e.message); }
+}
+
 await writeFile(outPath, JSON.stringify(out) + "\n");
-console.log(`videos.json: ${Object.keys(out.season).length} season, ${Object.keys(out.events).length} events, ${Object.keys(out.daily).length} daily`);
+console.log(`videos.json: ${Object.keys(out.season).length} season, ${Object.keys(out.events).length} events, ${Object.keys(out.daily).length} daily, ${Object.keys(out.night).length} night`);
