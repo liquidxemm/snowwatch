@@ -2,7 +2,7 @@
 //  - season:  one clear midday frame per day since October, per watched cam ("der Winter in Sekunden")
 //  - events:  each snowfall from the log, a few hours before the start until after it clears, up to 4 cams
 //  - daily:   yesterday in daylight for a few favourite cams (Mohnenfluh)
-//  - night:   last night (sunset to sunrise) for the same cams; needs the run after ~10:00 local
+//  - night:   last night (sunset to sunrise) for the same cams; needs the run after ~9:00 local
 // Videos go to the GitHub release "videos" (the workflow uploads everything in <outDir>), the manifest
 // videos.json to the "media" branch. Frames are cached between runs (actions/cache on <cacheDir>).
 // Usage: node scripts/videos.mjs <prev videos.json> <out videos.json> <outDir> <cacheDir>
@@ -195,7 +195,7 @@ for (const id of DAILY_CAMS) {
 for (const id of DAILY_CAMS) {
   const c = byId[id];
   if (!c || !hasArchive(c) || out.night[id]?.d === yday || Date.now() > DEADLINE) continue;
-  const end = localTime(today, 10);
+  const end = localTime(today, 9);
   if (Date.now() < end) { console.log("night", id, "not over yet"); continue; }
   const files = await framesBetween(c, localTime(yday, 14), end, stepOf(c), true);
   if (files.length < 8) continue;
