@@ -4,7 +4,7 @@ name: Time-lapse videos
 # Videos are assets of the release "videos" (not in git history); the manifest goes to the "media" branch.
 on:
   schedule:
-    - cron: "41 9 * * *"   # 10:41 CET: last night is over, yesterday complete
+    - cron: "41 8,16 * * *"   # 9:41 CET: last night complete; 17:41 CET: today complete
   workflow_dispatch:
   push:
     branches: [main]

@@ -1,9 +1,9 @@
 // Areas: one page per ski area that gathers everything the tool knows about it, and the search that leads there.
-import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxhaa50r";
-import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxhaa50r";
-import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxhaa50r";
-import { loadLog, groupEvents } from "./season.js?v=mxhaa50r";
-import { LEVEL_DE, levelSplit } from "./measure.js?v=mxhaa50r";
+import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxi4ans6";
+import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxi4ans6";
+import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxi4ans6";
+import { loadLog, groupEvents } from "./season.js?v=mxi4ans6";
+import { LEVEL_DE, levelSplit } from "./measure.js?v=mxi4ans6";
 
 // Ski areas: name, other names people search for, centre and radius (km). Cams are assigned by distance.
 // Bergfex blocks automated access, so its page addresses can't be checked: DuckDuckGo's "first result" jump finds the right page

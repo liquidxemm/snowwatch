@@ -118,6 +118,7 @@ async function framesBetween(c, from, to, every, night = false) {
 
 // ---------- 1. season: one clear midday frame per day ----------
 const today = dayKey(Date.now());
+const yday = dayKey(Date.now() - DAY);
 const seasonStart = `${+today.slice(5, 7) >= 9 ? today.slice(0, 4) : +today.slice(0, 4) - 1}-10-01`;
 for (const c of watched) {
   if (Date.now() > DEADLINE) break;
@@ -180,14 +181,14 @@ for (const ev of groupEvents(log)) {
   if (vids.length) out.events[ev.key] = { start: ev.start, end: ev.end || null, ongoing: ev.ongoing, final: !ev.ongoing && Date.now() > ev.end + 15 * H, built: Date.now(), cams: vids };
 }
 
-// ---------- 3. yesterday for favourite cams ----------
-const yday = dayKey(Date.now() - DAY);
+// ---------- 3. the latest complete day (today once it is past 17:00 local, else yesterday) ----------
+const dayDone = Date.now() > localTime(today, 17) ? today : yday;
 for (const id of DAILY_CAMS) {
   const c = byId[id];
-  if (!c || !hasArchive(c) || out.daily[id]?.d === yday || Date.now() > DEADLINE) continue;
-  const files = await framesBetween(c, localTime(yday, 7), localTime(yday, 18), stepOf(c));
+  if (!c || !hasArchive(c) || (out.daily[id]?.d === dayDone && out.daily[id]?.full) || Date.now() > DEADLINE) continue;
+  const files = await framesBetween(c, localTime(dayDone, 7), localTime(dayDone, 18), stepOf(c));
   if (files.length < 8) continue;
-  try { out.daily[id] = { d: yday, ...(await encode(files, `day-${id}`, { fps: 10, width: 1200 })) }; }
+  try { out.daily[id] = { d: dayDone, full: true, ...(await encode(files, `day-${id}`, { fps: 10, width: 1200 })) }; }
   catch (e) { console.log("daily", id, "failed", e.message); }
 }
 

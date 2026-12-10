@@ -1,6 +1,6 @@
 // Time-lapse videos built by the videos workflow (scripts/videos.mjs): season, snowfall events, yesterday.
 // The manifest lives on the "media" branch, the MP4 files are assets of the release "videos".
-import { esc, fmtDM, cached } from "./util.js?v=mxhaa50r";
+import { esc, fmtDM, cached } from "./util.js?v=mxi4ans6";
 
 const RAW = "https://raw.githubusercontent.com/liquidxemm/snowwatch/media/";
 const MANIFEST = RAW + "videos.json";
@@ -36,12 +36,14 @@ async function startBlob(btn) {
 }
 document.addEventListener("click", e => { const b = e.target.closest(".vplay"); if (b) startBlob(b); });
 
+const relDay = d => { const k = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - Date.parse(d)) / 864e5); return k <= 0 ? "Heute" : k === 1 ? "Gestern" : dm(d); };
+
 // cam view: yesterday, the season so far, the latest snowfalls at this cam
 export async function camVideos(id, el) {
   el.innerHTML = "";
   let m; try { m = await loadVideos(); } catch { return 0; }
   const parts = [];
-  if (m.daily?.[id]) parts.push(figure(m, m.daily[id], "Gestern", `${dm(m.daily[id].d)}, Tageslicht in ${Math.round(m.daily[id].frames / 10)} Sekunden`));
+  if (m.daily?.[id]) parts.push(figure(m, m.daily[id], relDay(m.daily[id].d), `${dm(m.daily[id].d)}, Tageslicht in ${Math.round(m.daily[id].frames / 10)} Sekunden`));
   if (m.night?.[id]) { const n = m.night[id]; parts.push(figure(m, n, "Letzte Nacht", `${dm(n.d)} auf ${fmtDM(Date.parse(n.d + "T12:00:00Z") + 864e5)}, Sonnenuntergang bis -aufgang`)); }
   if (m.season?.[id]) { const s = m.season[id]; parts.push(figure(m, s, "Der Winter bisher", `ein klares Mittagsbild pro Tag, ${dm(s.from)} bis ${dm(s.to)}, ${s.days} Tage`)); }
   const evs = Object.entries(m.events || {}).filter(([, e]) => e.cams.some(c => c.id === id)).sort((a, b) => b[1].start - a[1].start).slice(0, 2);
