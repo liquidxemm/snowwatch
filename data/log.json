@@ -1,60 +1,6 @@
 [
  {
   "t": 1792898994719,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -7.3 °C. 3.2 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -7.3
- },
- {
-  "t": 1792898994719,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -7.9 °C. 3.6 cm forecast for the next 24 h.",
-  "past24": 1.2,
-  "temp": -7.9
- },
- {
-  "t": 1792898994719,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -9.4 °C. 3.0 cm forecast for the next 24 h.",
-  "past24": 4.1,
-  "temp": -9.4
- },
- {
-  "t": 1792898994719,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -6.4 °C. 4.8 cm forecast for the next 24 h.",
-  "past24": 0.6,
-  "temp": -6.4
- },
- {
-  "t": 1792898994719,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -5.6 °C. 1.5 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -5.6
- },
- {
-  "t": 1792898994719,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -6.5 °C. 4.7 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -6.5
- },
- {
-  "t": 1792898994719,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
   "type": "start",
@@ -4498,5 +4444,59 @@
   "msg": "It's snowing at 2070 m, -2.7 °C. 8.2 cm forecast for the next 24 h.",
   "past24": 1.2,
   "temp": -2.7
+ },
+ {
+  "t": 1796878904684,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -9.7
+ },
+ {
+  "t": 1796878904684,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "stop",
+  "msg": "1.6 cm in the last 24 h.",
+  "past24": 1.6,
+  "temp": -9.5
+ },
+ {
+  "t": 1796878904684,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "stop",
+  "msg": "0.5 cm in the last 24 h.",
+  "past24": 0.5,
+  "temp": -4.7
+ },
+ {
+  "t": 1796878904684,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -4.3
+ },
+ {
+  "t": 1796878904684,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -4
+ },
+ {
+  "t": 1796878904684,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -3.1
  }
 ]
