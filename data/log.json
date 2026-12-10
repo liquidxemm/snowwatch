@@ -1,41 +1,5 @@
 [
  {
-  "t": 1792934512637,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "0.7 cm in the last 24 h.",
-  "past24": 0.7,
-  "temp": -4
- },
- {
-  "t": 1792934512637,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -3
- },
- {
-  "t": 1792934512637,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "0.8 cm in the last 24 h.",
-  "past24": 0.8,
-  "temp": -0.6
- },
- {
-  "t": 1792948116369,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -4.2 °C. 1.4 cm forecast for the next 24 h.",
-  "past24": 1,
-  "temp": -4.2
- },
- {
   "t": 1792948116369,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4462,41 @@
   "msg": "2090 m, -0.4 °C. 0.7 cm forecast for the next 24 h.",
   "past24": 0.5,
   "temp": -0.4
+ },
+ {
+  "t": 1796943622827,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -0.3 °C. 1.8 cm forecast for the next 24 h.",
+  "past24": 0.7,
+  "temp": -0.3
+ },
+ {
+  "t": 1796943622827,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "0.5 cm in the last 24 h.",
+  "past24": 0.5,
+  "temp": -2.7
+ },
+ {
+  "t": 1796943622827,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -2.7
+ },
+ {
+  "t": 1796943622827,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "0.3 cm in the last 24 h.",
+  "past24": 0.3,
+  "temp": -1
  }
 ]
