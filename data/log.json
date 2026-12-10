@@ -1,15 +1,6 @@
 [
  {
   "t": 1792948116369,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "soon",
-  "msg": "1.5 cm forecast within 3 h at 3123 m (-4.1 °C now).",
-  "past24": 0.3,
-  "temp": -4.1
- },
- {
-  "t": 1792948116369,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "soon",
@@ -4498,5 +4489,14 @@
   "msg": "0.3 cm in the last 24 h.",
   "past24": 0.3,
   "temp": -1
+ },
+ {
+  "t": 1796944523290,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -2.7 °C. 0.5 cm forecast for the next 24 h.",
+  "past24": 0.5,
+  "temp": -2.7
  }
 ]
