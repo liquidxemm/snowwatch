@@ -1,24 +1,6 @@
 [
  {
   "t": 1792965783628,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "3.5 cm in the last 24 h.",
-  "past24": 3.5,
-  "temp": -10.1
- },
- {
-  "t": 1792965783628,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "2.0 cm in the last 24 h.",
-  "past24": 2,
-  "temp": -8.8
- },
- {
-  "t": 1792965783628,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "2169 m, -4.1 °C. 0.1 cm forecast for the next 24 h.",
   "past24": 1.4,
   "temp": -4.1
+ },
+ {
+  "t": 1796997619044,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "0.6 cm in the last 24 h.",
+  "past24": 0.6,
+  "temp": -4.1
+ },
+ {
+  "t": 1796997619044,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "stop",
+  "msg": "1.8 cm in the last 24 h.",
+  "past24": 1.8,
+  "temp": -3.9
  }
 ]
