@@ -1,15 +1,6 @@
 [
  {
   "t": 1792948116369,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "soon",
-  "msg": "2.1 cm forecast within 3 h at 3454 m (-4.9 °C now).",
-  "past24": 0.4,
-  "temp": -4.9
- },
- {
-  "t": 1792948116369,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "soon",
@@ -4498,5 +4489,14 @@
   "msg": "2256 m, -2.7 °C. 0.5 cm forecast for the next 24 h.",
   "past24": 0.5,
   "temp": -2.7
+ },
+ {
+  "t": 1796947211185,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -1.4 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -1.4
  }
 ]
