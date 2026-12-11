@@ -1,15 +1,6 @@
 [
  {
   "t": 1792948116369,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "soon",
-  "msg": "1.8 cm forecast within 3 h at 3106 m (-3.6 °C now).",
-  "past24": 0.1,
-  "temp": -3.6
- },
- {
-  "t": 1792948116369,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "soon",
@@ -4498,5 +4489,14 @@
   "msg": "2103 m, -1.4 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -1.4
+ },
+ {
+  "t": 1796948112197,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -3.1 °C. 0.4 cm forecast for the next 24 h.",
+  "past24": 0.3,
+  "temp": -3.1
  }
 ]
