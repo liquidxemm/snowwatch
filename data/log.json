@@ -1,15 +1,6 @@
 [
  {
   "t": 1792956950261,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -5.5 °C. 2.0 cm forecast for the next 24 h.",
-  "past24": 0.9,
-  "temp": -5.5
- },
- {
-  "t": 1792956950261,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "9.4 cm in the last 24 h.",
   "past24": 9.4,
   "temp": -10.7
+ },
+ {
+  "t": 1796979617376,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "2.4 cm in the last 24 h.",
+  "past24": 2.4,
+  "temp": -0.6
  }
 ]
