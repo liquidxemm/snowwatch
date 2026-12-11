@@ -81,7 +81,7 @@
  },
  "cortina-pomedes": {
   "status": "snow",
-  "lastSnowAt": 1796994000000,
+  "lastSnowAt": 1796997600000,
   "soonAt": 0
  },
  "cortina-5torri": {
@@ -100,8 +100,8 @@
   "soonAt": 0
  },
  "cortina-ducadaosta": {
-  "status": "dry",
-  "lastSnowAt": 1796990400000,
+  "status": "snow",
+  "lastSnowAt": 1796997600000,
   "soonAt": 0
  },
  "mohnenfluh": {

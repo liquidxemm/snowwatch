@@ -1,15 +1,6 @@
 [
  {
   "t": 1792965783628,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "2.3 cm in the last 24 h.",
-  "past24": 2.3,
-  "temp": -11.4
- },
- {
-  "t": 1792965783628,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1.8 cm in the last 24 h.",
   "past24": 1.8,
   "temp": -3.9
+ },
+ {
+  "t": 1796998519572,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "start",
+  "msg": "2090 m, -4.2 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 1.8,
+  "temp": -4.2
  }
 ]
