@@ -1,41 +1,5 @@
 [
  {
-  "t": 1792956950261,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "1.2 cm in the last 24 h.",
-  "past24": 1.2,
-  "temp": -7.6
- },
- {
-  "t": 1792956950261,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -6.0 °C. 1.5 cm forecast for the next 24 h.",
-  "past24": 1.6,
-  "temp": -6
- },
- {
-  "t": 1792956950261,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "6.2 cm in the last 24 h.",
-  "past24": 6.2,
-  "temp": -9.5
- },
- {
-  "t": 1792965783628,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -1.7 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 2.1,
-  "temp": -1.7
- },
- {
   "t": 1792965783628,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4498,5 +4462,41 @@
   "msg": "2.4 cm in the last 24 h.",
   "past24": 2.4,
   "temp": -0.6
+ },
+ {
+  "t": 1796980518612,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "start",
+  "msg": "2300 m, -4.7 °C. 0.4 cm forecast for the next 24 h.",
+  "past24": 1.7,
+  "temp": -4.7
+ },
+ {
+  "t": 1796980518612,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -4.4 °C. 0.3 cm forecast for the next 24 h.",
+  "past24": 1.6,
+  "temp": -4.4
+ },
+ {
+  "t": 1796980518612,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -3.5 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0.4,
+  "temp": -3.5
+ },
+ {
+  "t": 1796980518612,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "start",
+  "msg": "2090 m, -3.0 °C. 0.3 cm forecast for the next 24 h.",
+  "past24": 1.4,
+  "temp": -3
  }
 ]
