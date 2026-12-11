@@ -1,15 +1,6 @@
 [
  {
   "t": 1792965783628,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "2.2 cm in the last 24 h.",
-  "past24": 2.2,
-  "temp": -9.6
- },
- {
-  "t": 1792965783628,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2090 m, -3.0 °C. 0.3 cm forecast for the next 24 h.",
   "past24": 1.4,
   "temp": -3
+ },
+ {
+  "t": 1796984117954,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -4.1 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 1.4,
+  "temp": -4.1
  }
 ]
