@@ -1,14 +1,5 @@
 [
  {
-  "t": 1792948116369,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "soon",
-  "msg": "2.1 cm forecast within 3 h at 3029 m (-1.9 °C now).",
-  "past24": 0.5,
-  "temp": -1.9
- },
- {
   "t": 1792956950261,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4489,14 @@
   "msg": "2169 m, -3.1 °C. 0.4 cm forecast for the next 24 h.",
   "past24": 0.3,
   "temp": -3.1
+ },
+ {
+  "t": 1796968822027,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "0.6 cm in the last 24 h.",
+  "past24": 0.6,
+  "temp": -3.3
  }
 ]
