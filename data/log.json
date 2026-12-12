@@ -1,32 +1,5 @@
 [
  {
-  "t": 1793080474322,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -3.6 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.6
- },
- {
-  "t": 1793100552501,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -2.5
- },
- {
-  "t": 1793100552501,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -1.2
- },
- {
   "t": 1793168269788,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
@@ -4498,5 +4471,32 @@
   "msg": "2060 m, -9.5 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 15.4,
   "temp": -9.5
+ },
+ {
+  "t": 1797069613575,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "11.2 cm in the last 24 h.",
+  "past24": 11.2,
+  "temp": -10.9
+ },
+ {
+  "t": 1797069613575,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "8.7 cm in the last 24 h.",
+  "past24": 8.7,
+  "temp": -16.4
+ },
+ {
+  "t": 1797069613575,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "8.5 cm in the last 24 h.",
+  "past24": 8.5,
+  "temp": -14.5
  }
 ]
