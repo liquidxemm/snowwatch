@@ -1,15 +1,6 @@
 [
  {
   "t": 1792974065894,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "3.1 cm in the last 24 h.",
-  "past24": 3.1,
-  "temp": -4.5
- },
- {
-  "t": 1792974065894,
   "id": "lech",
   "name": "Lech am Arlberg",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1.8 cm in the last 24 h.",
   "past24": 1.8,
   "temp": -5.5
+ },
+ {
+  "t": 1797033621127,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "16.2 cm in the last 24 h.",
+  "past24": 16.2,
+  "temp": -17.4
  }
 ]
