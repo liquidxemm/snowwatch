@@ -1,32 +1,5 @@
 [
  {
-  "t": 1792991199844,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "1.7 cm in the last 24 h.",
-  "past24": 1.7,
-  "temp": -12.8
- },
- {
-  "t": 1792991199844,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "2.0 cm in the last 24 h.",
-  "past24": 2,
-  "temp": -10
- },
- {
-  "t": 1792991199844,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "1.9 cm in the last 24 h.",
-  "past24": 1.9,
-  "temp": -10.1
- },
- {
   "t": 1793035312845,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
@@ -4498,5 +4471,32 @@
   "msg": "7.9 cm in the last 24 h.",
   "past24": 7.9,
   "temp": -9
+ },
+ {
+  "t": 1797055229180,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "stop",
+  "msg": "9.5 cm in the last 24 h.",
+  "past24": 9.5,
+  "temp": -17.5
+ },
+ {
+  "t": 1797055229180,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "10.0 cm in the last 24 h.",
+  "past24": 10,
+  "temp": -17.6
+ },
+ {
+  "t": 1797055229180,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "7.1 cm in the last 24 h.",
+  "past24": 7.1,
+  "temp": -17.1
  }
 ]
