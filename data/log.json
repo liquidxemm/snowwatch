@@ -1,24 +1,6 @@
 [
  {
   "t": 1793080474322,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -5.0 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -5
- },
- {
-  "t": 1793080474322,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -2.3
- },
- {
-  "t": 1793080474322,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "15.6 cm in the last 24 h.",
   "past24": 15.6,
   "temp": -9.6
+ },
+ {
+  "t": 1797063313925,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -11.4 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 15.2,
+  "temp": -11.4
+ },
+ {
+  "t": 1797063313925,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -9.5 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 15.4,
+  "temp": -9.5
  }
 ]
