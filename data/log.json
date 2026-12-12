@@ -1,14 +1,5 @@
 [
  {
-  "t": 1793168269788,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -2.2 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -2.2
- },
- {
   "t": 1793193595233,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4498,5 +4489,14 @@
   "msg": "8.5 cm in the last 24 h.",
   "past24": 8.5,
   "temp": -14.5
+ },
+ {
+  "t": 1797073226649,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "9.1 cm in the last 24 h.",
+  "past24": 9.1,
+  "temp": -8.1
  }
 ]
