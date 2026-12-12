@@ -1,33 +1,6 @@
 [
  {
   "t": 1793193595233,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -4.1 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -4.1
- },
- {
-  "t": 1793193595233,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -5.0 °C. 0.2 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -5
- },
- {
-  "t": 1793193595233,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -3.2 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.2
- },
- {
-  "t": 1793193595233,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "stop",
@@ -4498,5 +4471,32 @@
   "msg": "9.1 cm in the last 24 h.",
   "past24": 9.1,
   "temp": -8.1
+ },
+ {
+  "t": 1797076819407,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "stop",
+  "msg": "6.3 cm in the last 24 h.",
+  "past24": 6.3,
+  "temp": -16.2
+ },
+ {
+  "t": 1797076819407,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "stop",
+  "msg": "9.3 cm in the last 24 h.",
+  "past24": 9.3,
+  "temp": -18.8
+ },
+ {
+  "t": 1797076819407,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "8.4 cm in the last 24 h.",
+  "past24": 8.4,
+  "temp": -15.4
  }
 ]
