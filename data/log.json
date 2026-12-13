@@ -1,23 +1,5 @@
 [
  {
-  "t": 1793228375422,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -5.9
- },
- {
-  "t": 1793228375422,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -7
- },
- {
   "t": 1793240178707,
   "id": "sonnblick",
   "name": "Sonnblick",
@@ -4498,5 +4480,23 @@
   "msg": "3029 m, -9.2 °C. 10.9 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -9.2
+ },
+ {
+  "t": 1797159628578,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "start",
+  "msg": "3195 m, -9.3 °C. 6.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.3
+ },
+ {
+  "t": 1797159628578,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -9.4 °C. 6.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.4
  }
 ]
