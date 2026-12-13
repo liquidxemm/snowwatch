@@ -65,8 +65,8 @@
   "soonAt": 0
  },
  "pitztal-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1797044400000,
+  "status": "snow",
+  "lastSnowAt": 1797145200000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
@@ -105,8 +105,8 @@
   "soonAt": 0
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1797055200000,
+  "status": "snow",
+  "lastSnowAt": 1797145200000,
   "soonAt": 0
  },
  "lech-kriegerhorn": {
