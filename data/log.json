@@ -1,15 +1,6 @@
 [
  {
   "t": 1793213894000,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -4.6
- },
- {
-  "t": 1793213894000,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "1750 m, -3.2 °C. 16.4 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -3.2
+ },
+ {
+  "t": 1797149716811,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -8.4 °C. 8.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -8.4
  }
 ]
