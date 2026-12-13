@@ -1,23 +1,5 @@
 [
  {
-  "t": 1793213894000,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -5.4 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -5.4
- },
- {
-  "t": 1793228375422,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -1.2
- },
- {
   "t": 1793228375422,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4498,5 +4480,23 @@
   "msg": "3210 m, -10.6 °C. 6.0 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -10.6
+ },
+ {
+  "t": 1797156918131,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -5.8 °C. 6.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5.8
+ },
+ {
+  "t": 1797156918131,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -4.8 °C. 4.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -4.8
  }
 ]
