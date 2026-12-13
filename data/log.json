@@ -1,23 +1,5 @@
 [
  {
-  "t": 1793515875709,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -13.7 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -13.7
- },
- {
-  "t": 1793515875709,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -15.0 °C. 0.5 cm forecast for the next 24 h.",
-  "past24": 0.2,
-  "temp": -15
- },
- {
   "t": 1793541536792,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4480,23 @@
   "msg": "2090 m, -2.0 °C. 0.2 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -2
+ },
+ {
+  "t": 1797195622012,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "stop",
+  "msg": "0.6 cm in the last 24 h.",
+  "past24": 0.6,
+  "temp": -9.4
+ },
+ {
+  "t": 1797195622012,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -0.3
  }
 ]
