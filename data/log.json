@@ -1,15 +1,6 @@
 [
  {
   "t": 1793541536792,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -2.1
- },
- {
-  "t": 1793541536792,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3456 m, -9.4 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 0.8,
   "temp": -9.4
+ },
+ {
+  "t": 1797199237828,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -0.7 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0.4,
+  "temp": -0.7
  }
 ]
