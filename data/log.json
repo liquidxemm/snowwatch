@@ -1,14 +1,5 @@
 [
  {
-  "t": 1793240178707,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -6.9 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6.9
- },
- {
   "t": 1793263449046,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4489,14 @@
   "msg": "3210 m, -9.4 °C. 6.7 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -9.4
+ },
+ {
+  "t": 1797160526502,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -6.1 °C. 2.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -6.1
  }
 ]
