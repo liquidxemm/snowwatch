@@ -1,15 +1,6 @@
 [
  {
   "t": 1793193595233,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -3.4
- },
- {
-  "t": 1793193595233,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "8.4 cm in the last 24 h.",
   "past24": 8.4,
   "temp": -15.4
+ },
+ {
+  "t": 1797145231401,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -11.0 °C. 10.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -11
  }
 ]
