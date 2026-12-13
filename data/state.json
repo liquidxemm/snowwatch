@@ -26,7 +26,7 @@
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
@@ -50,8 +50,8 @@
   "soonAt": 0
  },
  "sonnblick": {
-  "status": "dry",
-  "lastSnowAt": 1797062400000,
+  "status": "snow",
+  "lastSnowAt": 1797163200000,
   "soonAt": 1797163224886
  },
  "zugspitze": {
@@ -71,7 +71,7 @@
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 1792948116369
  },
  "jungfraujoch": {

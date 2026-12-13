@@ -1,15 +1,6 @@
 [
  {
   "t": 1793483555387,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -11.1 °C. 2.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -11.1
- },
- {
-  "t": 1793483555387,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -2.3 °C. 5.0 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -2.3
+ },
+ {
+  "t": 1797164124483,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -7.8 °C. 8.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -7.8
  }
 ]
