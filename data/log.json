@@ -1,15 +1,6 @@
 [
  {
   "t": 1793541536792,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -5.3
- },
- {
-  "t": 1793541536792,
   "id": "lech",
   "name": "Lech am Arlberg",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.4 cm in the last 24 h.",
   "past24": 0.4,
   "temp": -0.3
+ },
+ {
+  "t": 1797196522413,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -9.4 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0.8,
+  "temp": -9.4
  }
 ]
