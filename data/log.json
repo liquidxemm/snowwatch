@@ -1,15 +1,6 @@
 [
  {
   "t": 1793493505035,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -3.0 °C. 0.2 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3
- },
- {
-  "t": 1793493505035,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3123 m, -8.3 °C. 8.1 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -8.3
+ },
+ {
+  "t": 1797167714764,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -8.5 °C. 0.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -8.5
  }
 ]
