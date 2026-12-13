@@ -1,15 +1,6 @@
 [
  {
   "t": 1793213894000,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -5.1 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -5.1
- },
- {
-  "t": 1793213894000,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2962 m, -8.4 °C. 8.7 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -8.4
+ },
+ {
+  "t": 1797156015499,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -10.6 °C. 6.0 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -10.6
  }
 ]
