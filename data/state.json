@@ -16,12 +16,12 @@
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
@@ -31,42 +31,42 @@
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "gletscher-schareck": {
   "status": "dry",
   "lastSnowAt": 1797069600000,
-  "soonAt": 1792948116369
+  "soonAt": 1797163224886
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "sonnblick": {
   "status": "dry",
   "lastSnowAt": 1797062400000,
-  "soonAt": 1792948116369
+  "soonAt": 1797163224886
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
@@ -76,7 +76,7 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
@@ -106,37 +106,37 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
   "status": "snow",
-  "lastSnowAt": 1797159600000,
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  },
  "soelden-hochsoelden": {
-  "status": "dry",
-  "lastSnowAt": 1797044400000,
+  "status": "snow",
+  "lastSnowAt": 1797163200000,
   "soonAt": 0
  }
 }
