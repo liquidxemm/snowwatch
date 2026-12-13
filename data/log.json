@@ -1,14 +1,5 @@
 [
  {
-  "t": 1793483555387,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -10.7 °C. 2.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -10.7
- },
- {
   "t": 1793493505035,
   "id": "lech",
   "name": "Lech am Arlberg",
@@ -4498,5 +4489,14 @@
   "msg": "3106 m, -7.8 °C. 8.6 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -7.8
+ },
+ {
+  "t": 1797166813358,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -8.3 °C. 8.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -8.3
  }
 ]
