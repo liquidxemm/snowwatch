@@ -1,50 +1,5 @@
 [
  {
-  "t": 1793784997309,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -8.8 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -8.8
- },
- {
-  "t": 1793784997309,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -7.5 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.2,
-  "temp": -7.5
- },
- {
-  "t": 1793784997309,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -7.6 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -7.6
- },
- {
-  "t": 1793813509473,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -7.7
- },
- {
-  "t": 1793813509473,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "0.2 cm in the last 24 h.",
-  "past24": 0.2,
-  "temp": -9.5
- },
- {
   "t": 1793813509473,
   "id": "becherhaus",
   "name": "Becherhaus",
@@ -4498,5 +4453,50 @@
   "msg": "2.7 cm in the last 24 h.",
   "past24": 2.7,
   "temp": -5
+ },
+ {
+  "t": 1797225313001,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "start",
+  "msg": "3195 m, -12.2 °C. 5.3 cm forecast for the next 24 h.",
+  "past24": 5,
+  "temp": -12.2
+ },
+ {
+  "t": 1797225313001,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -12.3 °C. 8.0 cm forecast for the next 24 h.",
+  "past24": 5.5,
+  "temp": -12.3
+ },
+ {
+  "t": 1797225313001,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -4.5 °C. 2.8 cm forecast for the next 24 h.",
+  "past24": 1.3,
+  "temp": -4.5
+ },
+ {
+  "t": 1797225313001,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -5.1 °C. 6.0 cm forecast for the next 24 h.",
+  "past24": 2.7,
+  "temp": -5.1
+ },
+ {
+  "t": 1797225313001,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -4.7 °C. 8.1 cm forecast for the next 24 h.",
+  "past24": 3.4,
+  "temp": -4.7
  }
 ]

@@ -45,8 +45,8 @@
   "soonAt": 1792948116369
  },
  "becherhaus": {
-  "status": "dry",
-  "lastSnowAt": 1797213600000,
+  "status": "snow",
+  "lastSnowAt": 1797224400000,
   "soonAt": 0
  },
  "sonnblick": {
@@ -60,8 +60,8 @@
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1797213600000,
+  "status": "snow",
+  "lastSnowAt": 1797224400000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
@@ -115,8 +115,8 @@
   "soonAt": 0
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1797202800000,
+  "status": "snow",
+  "lastSnowAt": 1797224400000,
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
@@ -130,13 +130,13 @@
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1797217200000,
+  "status": "snow",
+  "lastSnowAt": 1797224400000,
   "soonAt": 0
  },
  "soelden-hochsoelden": {
-  "status": "dry",
-  "lastSnowAt": 1797213600000,
+  "status": "snow",
+  "lastSnowAt": 1797224400000,
   "soonAt": 0
  }
 }
