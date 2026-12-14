@@ -1,33 +1,6 @@
 [
  {
   "t": 1793994095301,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -7.1 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.1
- },
- {
-  "t": 1793994095301,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -6.0 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6
- },
- {
-  "t": 1793994095301,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -6.1 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6.1
- },
- {
-  "t": 1793994095301,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
   "type": "start",
@@ -4498,5 +4471,32 @@
   "msg": "9.2 cm in the last 24 h.",
   "past24": 9.2,
   "temp": -2.7
+ },
+ {
+  "t": 1797282909387,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -4.3 °C. 0.4 cm forecast for the next 24 h.",
+  "past24": 6.3,
+  "temp": -4.3
+ },
+ {
+  "t": 1797282909387,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, -0.6 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 6.5,
+  "temp": -0.6
+ },
+ {
+  "t": 1797282909387,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -2.4 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 8.3,
+  "temp": -2.4
  }
 ]
