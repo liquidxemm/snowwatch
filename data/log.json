@@ -1,15 +1,6 @@
 [
  {
   "t": 1793813509473,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "0.2 cm in the last 24 h.",
-  "past24": 0.2,
-  "temp": -7.3
- },
- {
-  "t": 1793813509473,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -4.7 °C. 8.1 cm forecast for the next 24 h.",
   "past24": 3.4,
   "temp": -4.7
+ },
+ {
+  "t": 1797228021880,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "stop",
+  "msg": "6.1 cm in the last 24 h.",
+  "past24": 6.1,
+  "temp": -12.6
  }
 ]
