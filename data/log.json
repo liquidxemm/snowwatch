@@ -1,14 +1,5 @@
 [
  {
-  "t": 1793813509473,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -7.4
- },
- {
   "t": 1793903298037,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4489,14 @@
   "msg": "3250 m, -12.6 °C. 7.8 cm forecast for the next 24 h.",
   "past24": 6.1,
   "temp": -12.6
+ },
+ {
+  "t": 1797249619377,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -9.1 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 5.3,
+  "temp": -9.1
  }
 ]
