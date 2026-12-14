@@ -1,15 +1,6 @@
 [
  {
   "t": 1793813509473,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "0.2 cm in the last 24 h.",
-  "past24": 0.2,
-  "temp": -7.4
- },
- {
-  "t": 1793813509473,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "stop",
@@ -4496,6 +4487,15 @@
   "name": "Hintertux Glacier",
   "type": "stop",
   "msg": "6.1 cm in the last 24 h.",
+  "past24": 6.1,
+  "temp": -12.6
+ },
+ {
+  "t": 1797228921356,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "start",
+  "msg": "3250 m, -12.6 °C. 7.8 cm forecast for the next 24 h.",
   "past24": 6.1,
   "temp": -12.6
  }
