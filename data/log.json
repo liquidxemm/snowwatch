@@ -1,23 +1,5 @@
 [
  {
-  "t": 1793669658170,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -8.2
- },
- {
-  "t": 1793694842246,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -7.9
- },
- {
   "t": 1793743218569,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4480,23 @@
   "msg": "3.4 cm in the last 24 h.",
   "past24": 3.4,
   "temp": -4.3
+ },
+ {
+  "t": 1797221720330,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -12.6 °C. 6.5 cm forecast for the next 24 h.",
+  "past24": 4.5,
+  "temp": -12.6
+ },
+ {
+  "t": 1797221720330,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -10.6 °C. 7.7 cm forecast for the next 24 h.",
+  "past24": 3.9,
+  "temp": -10.6
  }
 ]
