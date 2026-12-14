@@ -15,13 +15,13 @@
   "soonAt": 1796935856164
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1797282000000,
+  "status": "snow",
+  "lastSnowAt": 1797289200000,
   "soonAt": 0
  },
  "lech": {
-  "status": "dry",
-  "lastSnowAt": 1797267600000,
+  "status": "snow",
+  "lastSnowAt": 1797289200000,
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
@@ -105,13 +105,13 @@
   "soonAt": 0
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1797282000000,
+  "status": "snow",
+  "lastSnowAt": 1797289200000,
   "soonAt": 0
  },
  "lech-kriegerhorn": {
-  "status": "dry",
-  "lastSnowAt": 1797282000000,
+  "status": "snow",
+  "lastSnowAt": 1797289200000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
