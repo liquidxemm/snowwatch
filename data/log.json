@@ -1,23 +1,5 @@
 [
  {
-  "t": 1793743218569,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -8.6 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.6
- },
- {
-  "t": 1793758727752,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -8.2 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.2
- },
- {
   "t": 1793784997309,
   "id": "adlersruhe",
   "name": "Adlersruhe",
@@ -4498,5 +4480,23 @@
   "msg": "2962 m, -10.6 °C. 7.7 cm forecast for the next 24 h.",
   "past24": 3.9,
   "temp": -10.6
+ },
+ {
+  "t": 1797224427962,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "5.7 cm in the last 24 h.",
+  "past24": 5.7,
+  "temp": -12.5
+ },
+ {
+  "t": 1797224427962,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "2.7 cm in the last 24 h.",
+  "past24": 2.7,
+  "temp": -5
  }
 ]
