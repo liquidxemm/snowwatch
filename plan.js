@@ -1,6 +1,7 @@
 // Planner: 7-day outlook for watched cams, and the per-model comparison in the cam view.
-import { fetchPlan, spread, powderDays, MODELS, modelTotals } from "./snow.js?v=mxi5i43d";
-import { $, esc, f0, f1, fmtWd, fmtDM, cached } from "./util.js?v=mxi5i43d";
+import { fetchPlan, spread, powderDays, MODELS, modelTotals } from "./snow.js?v=mxmyj1gu";
+import { $, esc, f0, f1, fmtWd, fmtDM, cached } from "./util.js?v=mxmyj1gu";
+import { loadOutlook } from "./outlookpage.js?v=mxmyj1gu";
 
 const PLAN_AGE = 30 * 60e3;
 const tint = cm => `color-mix(in srgb, var(--accent) ${Math.round(Math.min(1, cm / 30) * 55)}%, transparent)`;
@@ -120,6 +121,7 @@ let outlookDays = 3;
 export async function renderOutlook(ctx) {
   const el = $("outlook"), cams = ctx.watched();
   if (!cams.length) { el.innerHTML = ""; return; }
+  if (outlookDays > 7) return renderLong(ctx, cams, outlookDays);
   let plans;
   try { plans = await loadPlans(cams); }
   catch { $("outlookLead").textContent = "Die Prognose ist gerade nicht verfügbar. Sie lädt beim nächsten Aktualisieren neu."; el.innerHTML = ""; return; }
@@ -157,6 +159,41 @@ export async function renderOutlook(ctx) {
       <span class="n"><b>${r.sum >= .5 ? f0(r.sum) : "0"}</b> <small>${f0(r.lo)}–${f0(r.hi)}</small></span>
       <span class="days">${r.s.map((v, k) => `<i title="${dayName(days[k])}: ${f1(v)} cm" style="--h:${Math.min(1, v / 20)}">${v >= 1 ? f0(v) : ""}</i>`).join("")}</span></div>`).join("");
 }
+// 10 to 30 days: ensemble per cam (ECMWF + GFS up to 14 days, GFS beyond), built in outlook.json every 6 h.
+// Bar = median and 10-90 % of the total; cells = weekly sums of the daily median.
+async function renderLong(ctx, cams, n) {
+  const el = $("outlook");
+  let ol; try { ol = await loadOutlook(); } catch {}
+  if (outlookDays !== n) return;
+  const lr = ol?.cams || {};
+  const rows = cams.filter(c => lr[c.id]?.tot?.[n]).map(c => {
+    const e = lr[c.id], t = e.tot[n];
+    return { c, e, sum: t.med, lo: t.lo, hi: t.hi, members: t.members, weeks: t.weeks };
+  }).sort((a, b) => b.sum - a.sum);
+  const missing = cams.length - rows.length;
+  if (!rows.length) { $("outlookLead").textContent = "Die Langfrist-Prognose ist gerade nicht verfügbar."; el.innerHTML = ""; return; }
+  const from = Date.parse(rows[0].e.from + "T12:00:00Z");
+  const wkStart = k => from + k * 7 * 864e5;
+  const perWeek = rows[0].weeks.map((_, k) => rows.reduce((a, r) => a + r.weeks[k], 0) / Math.min(7, n - k * 7));
+  const best = perWeek.indexOf(Math.max(...perWeek));
+  const top = rows[0], over30 = rows.filter(r => r.sum >= 30).length;
+  const wkWord = k => k === 0 ? "diese Woche" : `in der Woche ab ${fmtWd(wkStart(k))} ${fmtDM(wkStart(k))}`;
+  $("outlookLead").innerHTML = `In den nächsten ${n} Tagen bekommt <button data-open="${esc(top.c.id)}">${esc(top.c.name)}</button> am meisten: <b>${f0(top.sum)} cm</b> im Median der Ensemble-Läufe, wahrscheinlich zwischen ${f0(top.lo)} und ${f0(top.hi)} cm. `
+    + `${over30 ? `${over30} von ${rows.length} Cams kommen im Median auf mehr als 30 cm. ` : ""}`
+    + `${perWeek[best] > 0.5 ? `Am meisten Schnee kommt ${wkWord(best)}.` : ""}`;
+  const max = Math.max(10, ...rows.map(r => r.hi));
+  const x = v => (Math.min(v, max) / max * 100).toFixed(1);
+  const wkHead = k => k * 7 + 7 > n ? `${fmtDM(wkStart(k))} +${n - k * 7}` : `ab ${fmtDM(wkStart(k))}`;
+  el.innerHTML = `<div class="ohead"><span>Cam</span><span>Neuschnee, Median und 80-%-Spanne des Ensembles</span><span class="n">cm</span><span class="days">${rows[0].weeks.map((_, k) => `<i>${wkHead(k)}</i>`).join("")}</span></div>`
+    + rows.map(r => `<div class="orow">
+      <button data-open="${esc(r.c.id)}"><span class="alt">${r.c.elev}</span> ${esc(r.c.name)} ${ctx.levelBadge(ctx.bulletinFor(r.c))}</button>
+      <span class="obar" title="Median ${f0(r.sum)} cm, 10–90 %: ${f0(r.lo)}–${f0(r.hi)} cm">
+        <span class="rng" style="left:${x(r.lo)}%;width:${(x(r.hi) - x(r.lo)).toFixed(1)}%"></span><span class="med" style="width:${x(r.sum)}%"></span></span>
+      <span class="n"><b>${f0(r.sum)}</b> <small>${f0(r.lo)}–${f0(r.hi)}</small></span>
+      <span class="days">${r.weeks.map((v, k) => `<i title="${wkHead(k)}: ${f1(v)} cm" style="--h:${Math.min(1, v / 40)}">${v >= 1 ? f0(v) : ""}</i>`).join("")}</span></div>`).join("")
+    + `<p class="note">Ab 10 Tagen rechnet kein einzelnes Modell mehr verlässlich. Deshalb hier Ensembles: ${n <= 14 ? "ECMWF (51 Läufe) und GFS (31 Läufe)" : "GFS (31 Läufe), ECMWF rechnet nur 15 Tage"}, auf die Höhe jeder Cam umgerechnet. Die Zahl ist der Median aller Läufe, darunter die Spanne, in der 80 % liegen. Die Wochenfelder sind ebenfalls Mediane, deshalb ergeben sie zusammen meist weniger als die Gesamtzahl. Je weiter weg, desto eher zählt die Tendenz statt der Zentimeter.${missing ? ` ${missing} Cam${missing > 1 ? "s" : ""} ohne Langfrist-Prognose (nur für die Standard-Watchlist berechnet).` : ""}</p>`;
+}
+
 export function initOutlook(ctx) {
   $("outlookDays").addEventListener("click", e => {
     const b = e.target.closest("[data-d]"); if (!b) return;

@@ -22,7 +22,7 @@ const quant = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); re
 const prev = await readJson(prevPath, {});
 const prevWinters = (await readJson(prevClimatePath, {})).regions || {};
 // Everything here changes slowly: rebuild at most every 6 hours (or when regions are still missing their climatology)
-const complete = prev.climatology && prev.regions && prev.regions.every(r => prev.climatology[r.id] && prevWinters[r.id]);
+const complete = prev.climatology && prev.cams && prev.regions && prev.regions.every(r => prev.climatology[r.id] && prevWinters[r.id]);
 if (prev.updated && Date.now() - prev.updated < 6 * 3600e3 && complete && !process.env.FORCE) {
   await writeFile(outPath, JSON.stringify(prev) + "\n");
   await writeFile(climatePath, JSON.stringify({ regions: prevWinters }) + "\n");
@@ -159,6 +159,37 @@ for (const r of regions) {
     }
     out.ensemble[r.id] = { model: "GFS-Ensemble", members: members.length, weeks };
   } catch (e) { console.warn("ensemble", r.id, e.message); if (prev.ensemble?.[r.id]) out.ensemble[r.id] = prev.ensemble[r.id]; }
+}
+
+// ---------- Per cam, 10 to 30 days: ensemble new snow at the cam's height ----------
+// ECMWF (51 members, ~15 days) and GFS (31 members, ~35 days) pooled while both run, then GFS alone.
+// For the overview's 10/14/21/30-day views: daily median and the 10-90 % range of each horizon's total.
+out.cams = {};
+for (const c of watch) {
+  try {
+    const q = new URLSearchParams({ latitude: c.lat, longitude: c.lon, elevation: c.elev, daily: "snowfall_sum", models: "ecmwf_ifs025,gfs05", forecast_days: "35", timezone: "Europe/Berlin" });
+    const d = (await get("https://ensemble-api.open-meteo.com/v1/ensemble?" + q)).daily;
+    const keys = Object.keys(d).filter(k => k.startsWith("snowfall_sum"));
+    const ec = keys.filter(k => k.includes("ecmwf")).map(k => d[k]), gf = keys.filter(k => !k.includes("ecmwf")).map(k => d[k]);
+    const lastOf = ms => Math.max(-1, ...ms.map(m => m.findLastIndex(v => v != null)));
+    const ecEnd = lastOf(ec) + 1, gfEnd = lastOf(gf) + 1;
+    const pool = i => [...(i < ecEnd ? ec : []), ...(i < gfEnd ? gf : [])].map(m => m[i]).filter(v => v != null);
+    const n = Math.max(ecEnd, gfEnd), med = [];
+    for (let i = 0; i < n; i++) med.push(round(quant(pool(i), .5)));
+    const tot = {};
+    for (const h of [10, 14, 21, 30]) {
+      if (h > n) continue;
+      const ms = [...(h <= ecEnd ? ec : []), ...(h <= gfEnd ? gf : [])];
+      if (!ms.length) continue;
+      const sums = ms.map(m => m.slice(0, h).reduce((s, v) => s + (v || 0), 0));
+      // weekly blocks as medians of each run's block total (summing daily medians would undercount showery weeks)
+      const weeks = [];
+      for (let a = 0; a < h; a += 7) weeks.push(round(quant(ms.map(m => m.slice(a, Math.min(h, a + 7)).reduce((s, v) => s + (v || 0), 0)), .5)));
+      tot[h] = { med: round(quant(sums, .5)), lo: round(quant(sums, .1)), hi: round(quant(sums, .9)), members: ms.length, weeks };
+    }
+    out.cams[c.id] = { from: d.time[0], med, tot, ecDays: ecEnd, gfDays: gfEnd };
+  } catch (e) { console.warn("cam ensemble", c.id, e.message); if (prev.cams?.[c.id]) out.cams[c.id] = prev.cams[c.id]; }
+  await new Promise(r => setTimeout(r, 1500));
 }
 
 // ---------- Seasonal (CFSv2 members, up to ~6 months): monthly new snow and temperature vs. climatology ----------
