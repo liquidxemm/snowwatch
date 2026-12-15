@@ -1,68 +1,5 @@
 [
  {
-  "t": 1794050055028,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -5.5 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0.6,
-  "temp": -5.5
- },
- {
-  "t": 1794050055028,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -6.5
- },
- {
-  "t": 1794050055028,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -5.6 °C. 1.0 cm forecast for the next 24 h.",
-  "past24": 0.6,
-  "temp": -5.6
- },
- {
-  "t": 1794070276727,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -6.8 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0.4,
-  "temp": -6.8
- },
- {
-  "t": 1794070276727,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "1.5 cm in the last 24 h.",
-  "past24": 1.5,
-  "temp": -10
- },
- {
-  "t": 1794070276727,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -8.1 °C. 0.3 cm forecast for the next 24 h.",
-  "past24": 1.1,
-  "temp": -8.1
- },
- {
-  "t": 1794070276727,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "0.8 cm in the last 24 h.",
-  "past24": 0.8,
-  "temp": -7.1
- },
- {
   "t": 1794083903473,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4497,6 +4434,69 @@
   "type": "stop",
   "msg": "5.5 cm in the last 24 h.",
   "past24": 5.5,
+  "temp": 0.3
+ },
+ {
+  "t": 1797325225375,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "stop",
+  "msg": "6.5 cm in the last 24 h.",
+  "past24": 6.5,
+  "temp": -5
+ },
+ {
+  "t": 1797325225375,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "stop",
+  "msg": "5.5 cm in the last 24 h.",
+  "past24": 5.5,
+  "temp": -4
+ },
+ {
+  "t": 1797325225375,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "6.5 cm in the last 24 h.",
+  "past24": 6.5,
+  "temp": -4.1
+ },
+ {
+  "t": 1797325225375,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "stop",
+  "msg": "6.9 cm in the last 24 h.",
+  "past24": 6.9,
+  "temp": -5.6
+ },
+ {
+  "t": 1797325225375,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "9.1 cm in the last 24 h.",
+  "past24": 9.1,
+  "temp": -5.9
+ },
+ {
+  "t": 1797325225375,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "6.9 cm in the last 24 h.",
+  "past24": 6.9,
+  "temp": -4.6
+ },
+ {
+  "t": 1797325225375,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "5.1 cm in the last 24 h.",
+  "past24": 5.1,
   "temp": 0.3
  }
 ]

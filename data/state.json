@@ -25,7 +25,7 @@
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797318000000,
   "soonAt": 1794798575707
  },
@@ -45,7 +45,7 @@
   "soonAt": 1792948116369
  },
  "becherhaus": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
@@ -60,17 +60,17 @@
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797318000000,
   "soonAt": 1792948116369
  },
@@ -120,17 +120,17 @@
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
   "status": "snow",
-  "lastSnowAt": 1797318000000,
+  "lastSnowAt": 1797325200000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
