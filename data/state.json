@@ -15,12 +15,12 @@
   "soonAt": 1796935856164
  },
  "ruefikopf": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797314400000,
   "soonAt": 0
  },
  "lech": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797314400000,
   "soonAt": 1792592666293
  },
@@ -31,17 +31,17 @@
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1797318000000,
+  "lastSnowAt": 1797321600000,
   "soonAt": 0
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1797318000000,
+  "lastSnowAt": 1797321600000,
   "soonAt": 1797163224886
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1797318000000,
+  "lastSnowAt": 1797321600000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
@@ -51,11 +51,11 @@
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1797318000000,
+  "lastSnowAt": 1797321600000,
   "soonAt": 1797163224886
  },
  "zugspitze": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797314400000,
   "soonAt": 0
  },
@@ -105,12 +105,12 @@
   "soonAt": 0
  },
  "mohnenfluh": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797314400000,
   "soonAt": 0
  },
  "lech-kriegerhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797314400000,
   "soonAt": 0
  },
@@ -135,7 +135,7 @@
   "soonAt": 0
  },
  "soelden-hochsoelden": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797314400000,
   "soonAt": 0
  }

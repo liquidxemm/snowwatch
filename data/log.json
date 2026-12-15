@@ -1,59 +1,5 @@
 [
  {
-  "t": 1794025072945,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -7.4 °C. 1.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.4
- },
- {
-  "t": 1794025072945,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -8.5 °C. 2.2 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -8.5
- },
- {
-  "t": 1794025072945,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -6.0 °C. 1.5 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6
- },
- {
-  "t": 1794025072945,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -5.8
- },
- {
-  "t": 1794025072945,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "1.8 cm in the last 24 h.",
-  "past24": 1.8,
-  "temp": -9.8
- },
- {
-  "t": 1794050055028,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -7.8
- },
- {
   "t": 1794050055028,
   "id": "becherhaus",
   "name": "Becherhaus",
@@ -4498,5 +4444,59 @@
   "msg": "0.3 cm in the last 24 h.",
   "past24": 0.3,
   "temp": -2.5
+ },
+ {
+  "t": 1797321613537,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "3.1 cm in the last 24 h.",
+  "past24": 3.1,
+  "temp": -2
+ },
+ {
+  "t": 1797321613537,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "3.0 cm in the last 24 h.",
+  "past24": 3,
+  "temp": -0.7
+ },
+ {
+  "t": 1797321613537,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "6.4 cm in the last 24 h.",
+  "past24": 6.4,
+  "temp": -3.3
+ },
+ {
+  "t": 1797321613537,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "2.9 cm in the last 24 h.",
+  "past24": 2.9,
+  "temp": 0.8
+ },
+ {
+  "t": 1797321613537,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "3.6 cm in the last 24 h.",
+  "past24": 3.6,
+  "temp": 0.6
+ },
+ {
+  "t": 1797321613537,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "5.5 cm in the last 24 h.",
+  "past24": 5.5,
+  "temp": 0.3
  }
 ]
