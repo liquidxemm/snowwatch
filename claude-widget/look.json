@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "where in the watched Alpine cams the most new snow comes in the chosen span (2, 3 or 7 days), how much (median, model range), which day brings it, how many cams get over 10 cm, cams where it snows now; each cam opens its Snowwatch page",
+  "asked": "Swiss minimal design like the Snowwatch site: white, black type, one blue accent",
+  "theme": false,
+  "build": "weather",
+  "things": ["snow stake with cm marks", "piste marker pole", "snow depth board at the valley station", "lift status board", "weather station mast", "trail map sign"],
+  "ideas": [
+    {"name": "Snow stake", "body": "a vertical stake with cm ticks on the left, the hero value filled up the stake in blue, white ground, black ink", "holds": "stake height = forecast cm at the top cam, ticks every 10 cm", "detail": "no mountain, no flakes", "own": false, "ground": "#FFFFFF #0A0A0A #1F3DFF #8A8A8A, dark #0E0F12", "type": "default", "rows": "cam name, then a thin blue bar with cm right-aligned", "fit": 4, "calm": false},
+    {"name": "Valley board", "body": "a departures-style board: rows of cam names with cm in tabular digits, a dark blue ground with white type", "holds": "each row one cam, cm right, the main day as a short weekday", "detail": "no flaps or texture", "own": false, "ground": "#10204F #FFFFFF #7FA2FF #1A2C66, dark #0B1638", "type": "default", "rows": "name left, weekday small, cm right bold", "fit": 4, "calm": false},
+    {"name": "Snow bars", "body": "7 day columns at the top cam as blue bars on one base line, hero number above, list of cams below", "holds": "bar height = cm per day, hero = total", "detail": "no axes, weekday letters only", "own": false, "ground": "#F4F6FA #0A0A0A #1F3DFF #6B7280, dark #121419", "type": "default", "rows": "name and elevation, cm right", "fit": 5, "calm": false},
+    {"name": "Swiss card", "body": "white card, big black number, one blue rule, gray small text, rows in a strict grid", "holds": "number = most new snow, rows = top cams with cm and range", "detail": "no icon but a small snowflake", "own": false, "ground": "#FFFFFF #0A0A0A #1F3DFF #6B6B6B, dark #0E0F12", "type": "default", "rows": "name left, cm right bold, range gray beneath", "fit": 5, "calm": true}
+  ]
+}
