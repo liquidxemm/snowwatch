@@ -26,32 +26,32 @@
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 1797163224886
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 1797163224886
  },
  "zugspitze": {
@@ -61,21 +61,21 @@
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 1792948116369
  },
  "jungfraujoch": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797310800000,
   "soonAt": 1792870733714
  },
@@ -121,17 +121,17 @@
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
   "status": "snow",
-  "lastSnowAt": 1797314400000,
+  "lastSnowAt": 1797318000000,
   "soonAt": 0
  },
  "soelden-hochsoelden": {

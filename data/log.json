@@ -1,15 +1,6 @@
 [
  {
   "t": 1794025072945,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": 1.6
- },
- {
-  "t": 1794025072945,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2.9 cm in the last 24 h.",
   "past24": 2.9,
   "temp": 0.9
+ },
+ {
+  "t": 1797318016653,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "0.3 cm in the last 24 h.",
+  "past24": 0.3,
+  "temp": -2.5
  }
 ]
