@@ -1,7 +1,7 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxmyj1gu";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxmyj1gu";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxokjboe";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxokjboe";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 const CLIMATE_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/climate.json";
@@ -120,15 +120,23 @@ export function weeksHtml(ens) {
     <p class="note">${ens.model}, ${ens.members} Läufe, auf ${ol.elev} m. Je weiter weg die Woche, desto mehr sagen die Chancen und desto weniger die Zentimeter.</p>`
     : `<p class="note">Noch keine Ensemble-Daten für diese Region.</p>`;
 }
+// Percentages only where the month normally brings real snow: on a small base (May at 2000 m: 8 cm)
+// a few cm of model difference turn into 400 %. Those months show the difference in cm instead.
+const SMALL_BASE = 20;
 export function seasonHtml(sea) {
-  const maxS = Math.max(150, ...(sea?.months || []).map(m => m.snowPct || 0));
+  const pct = m => m.snowPct != null && m.climSnow >= SMALL_BASE ? m.snowPct : null;
+  const maxS = Math.min(200, Math.max(150, ...(sea?.months || []).map(m => pct(m) || 0)));
+  let small = false;
   return sea ? `<div class="scrollx"><table class="ptab wk"><thead><tr><th class="l">Monat</th><th>Neuschnee</th><th>im Vergleich zum Mittel 1991–2020</th><th>Temperatur</th><th>Abweichung</th></tr></thead><tbody>
-    ${sea.months.map(m => { const t = Date.parse(m.month + "-15T12:00:00Z"), p = m.snowPct;
+    ${sea.months.map(m => { const t = Date.parse(m.month + "-15T12:00:00Z"), p = pct(m);
+      let cmp = "–";
+      if (p != null) cmp = `<span class="spct"><i style="width:${Math.min(100, p / maxS * 100)}%" class="${p >= 110 ? "up" : p <= 90 ? "down" : ""}"></i><em style="left:${100 / maxS * 100}%"></em></span>${p > 200 ? "> 200" : p} %`;
+      else if (m.climSnow != null) { small = true; cmp = `<span class="mute">üblich nur ${f0(m.climSnow)} cm, kein sinnvoller Prozentwert</span>`; }
       return `<tr><th class="l">${new Date(t).toLocaleDateString("de-DE", { month: "long", year: "numeric" })}</th>
       <td><b>${f0(m.snow)} cm</b><span class="rng">${f0(m.snowLo)}–${f0(m.snowHi)}</span></td>
-      <td>${p == null ? "–" : `<span class="spct"><i style="width:${Math.min(100, p / maxS * 100)}%" class="${p >= 110 ? "up" : p <= 90 ? "down" : ""}"></i><em style="left:${100 / maxS * 100}%"></em></span>${p} %`}</td>
+      <td>${cmp}</td>
       <td>${f1(m.temp)} °C</td><td class="${m.tempAnom > .5 ? "warm" : m.tempAnom < -.5 ? "cold" : ""}">${m.tempAnom == null ? "–" : `${sign(m.tempAnom)} °C`}</td></tr>`; }).join("")}</tbody></table></div>
-    <p class="note">${sea.model}, ${sea.members} Läufe. Saisonprognosen treffen in Mitteleuropa nur knapp besser als das langjährige Mittel. Nimm sie als Tendenz, nicht als Zusage.</p>`
+    <p class="note">${sea.model}, ${sea.members} Läufe, für die Region auf 2000 m gerechnet. Saisonprognosen treffen in Mitteleuropa nur knapp besser als das langjährige Mittel. Nimm sie als Tendenz, nicht als Zusage.${small ? " In Monaten, in denen auf 2000 m üblicherweise kaum Schnee fällt, sagt ein Prozentwert nichts: Schon wenige Zentimeter Unterschied ergäben mehrere hundert Prozent." : ""}</p>`
     : `<p class="note">Noch keine Saisonprognose für diese Region.</p>`;
 }
 function renderRegion() {
@@ -186,7 +194,7 @@ async function renderTrip(ctx) {
     }
     else if (wk) { snow += wk.med / 7; src.add("Ensemble"); pAny10 *= Math.pow(1 - wk.p10, 1 / 7); }
     else if (c) {
-      const m = sea?.months.find(x => d.startsWith(x.month)), f = m?.snowPct ? m.snowPct / 100 : 1;
+      const m = sea?.months.find(x => d.startsWith(x.month)), f = m?.snowPct ? Math.min(1.5, Math.max(.5, m.snowPct / 100)) : 1;
       snow += c[0] * f; pAny10 *= 1 - c[1]; thaw += c[4]; climDays++; src.add(m ? "Saisonprognose und Klimamittel" : "Klimamittel 1991–2020");
     }
   }
