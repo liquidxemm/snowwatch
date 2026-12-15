@@ -1,42 +1,6 @@
 [
  {
   "t": 1794083903473,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "1.5 cm in the last 24 h.",
-  "past24": 1.5,
-  "temp": -8.9
- },
- {
-  "t": 1794083903473,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "0.7 cm in the last 24 h.",
-  "past24": 0.7,
-  "temp": -8
- },
- {
-  "t": 1794083903473,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "0.7 cm in the last 24 h.",
-  "past24": 0.7,
-  "temp": -7.5
- },
- {
-  "t": 1794083903473,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -5.9 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -5.9
- },
- {
-  "t": 1794083903473,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "stop",
@@ -4498,5 +4462,41 @@
   "msg": "5.1 cm in the last 24 h.",
   "past24": 5.1,
   "temp": 0.3
+ },
+ {
+  "t": 1797328815892,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "stop",
+  "msg": "4.0 cm in the last 24 h.",
+  "past24": 4,
+  "temp": -3.8
+ },
+ {
+  "t": 1797328815892,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "stop",
+  "msg": "4.9 cm in the last 24 h.",
+  "past24": 4.9,
+  "temp": -6.9
+ },
+ {
+  "t": 1797328815892,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "stop",
+  "msg": "8.8 cm in the last 24 h.",
+  "past24": 8.8,
+  "temp": -7.1
+ },
+ {
+  "t": 1797328815892,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "6.6 cm in the last 24 h.",
+  "past24": 6.6,
+  "temp": -5.9
  }
 ]
