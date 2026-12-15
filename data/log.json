@@ -1,15 +1,6 @@
 [
  {
   "t": 1794008977792,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -7.8
- },
- {
-  "t": 1794008977792,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "5.0 cm in the last 24 h.",
   "past24": 5,
   "temp": -1.6
+ },
+ {
+  "t": 1797304525083,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -1.5 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 5,
+  "temp": -1.5
  }
 ]
