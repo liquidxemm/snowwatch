@@ -1,9 +1,9 @@
 // Areas: one page per ski area that gathers everything the tool knows about it, and the search that leads there.
-import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxokjboe";
-import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxokjboe";
-import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxokjboe";
-import { loadLog, groupEvents } from "./season.js?v=mxokjboe";
-import { LEVEL_DE, levelSplit } from "./measure.js?v=mxokjboe";
+import { fetchWeather, fetchPlan, fetchHistory, analyse, spread, powderDays, CODE_TEXT } from "./snow.js?v=mxoko4sa";
+import { $, esc, f0, f1, fmtWd, fmtDM, fmtWhen, cached, store, DAY } from "./util.js?v=mxoko4sa";
+import { loadOutlook, weeksHtml, seasonHtml, conditionStrip } from "./outlookpage.js?v=mxoko4sa";
+import { loadLog, groupEvents } from "./season.js?v=mxoko4sa";
+import { LEVEL_DE, levelSplit } from "./measure.js?v=mxoko4sa";
 
 // Ski areas: name, other names people search for, centre and radius (km). Cams are assigned by distance.
 // Bergfex blocks automated access, so its page addresses can't be checked: DuckDuckGo's "first result" jump finds the right page
@@ -227,7 +227,7 @@ export async function renderArea(ctx, id) {
     const reg = ol.regions.map(r => ({ r, d: km(r, a) })).sort((x, y) => x.d - y.d)[0];
     if (reg && reg.d < 45) {
       $("aWeeks").innerHTML = `<p class="note" style="margin-top:4px">Region ${esc(reg.r.name)}.</p>` + weeksHtml(ol.ensemble?.[reg.r.id]);
-      $("aSeason").innerHTML = seasonHtml(ol.seasonal?.[reg.r.id]);
+      $("aSeason").innerHTML = seasonHtml(ol.seasonal?.[reg.r.id], ol.seasonalHigh?.[reg.r.id]);
       $("aTrip").onclick = () => { store.set("olRegion", reg.r.id); location.hash = "ausblick"; };
     } else {
       $("aWeeks").innerHTML = `<p class="note">Für dieses Gebiet gibt es noch keine Langfristdaten. Sie kommen, sobald eine seiner Cams beobachtet wird.</p>`;

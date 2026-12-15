@@ -22,7 +22,7 @@ const quant = (a, q) => { a = a.filter(v => v != null).sort((x, y) => x - y); re
 const prev = await readJson(prevPath, {});
 const prevWinters = (await readJson(prevClimatePath, {})).regions || {};
 // Everything here changes slowly: rebuild at most every 6 hours (or when regions are still missing their climatology)
-const complete = prev.climatology && prev.cams && prev.regions && prev.regions.every(r => prev.climatology[r.id] && prevWinters[r.id]);
+const complete = prev.climatology && prev.cams && prev.seasonalHigh && prev.regions && prev.regions.every(r => prev.climatology[r.id] && prevWinters[r.id]);
 if (prev.updated && Date.now() - prev.updated < 6 * 3600e3 && complete && !process.env.FORCE) {
   await writeFile(outPath, JSON.stringify(prev) + "\n");
   await writeFile(climatePath, JSON.stringify({ regions: prevWinters }) + "\n");
@@ -159,6 +159,55 @@ for (const r of regions) {
     }
     out.ensemble[r.id] = { model: "GFS-Ensemble", members: members.length, weeks };
   } catch (e) { console.warn("ensemble", r.id, e.message); if (prev.ensemble?.[r.id]) out.ensemble[r.id] = prev.ensemble[r.id]; }
+}
+
+// ---------- Glacier height: seasonal forecast and 1991–2020 mean at the region's highest watched cam ----------
+// The APIs only correct temperature for elevation, snowfall stays the grid value (identical at 2000 and
+// 3500 m). So snow is derived here from precipitation and the height-corrected daily mean temperature,
+// the same way for the forecast and for the climatology, so the two compare like for like.
+const snowShare = t => t == null ? 0 : t <= 0.5 ? 1 : t >= 2.5 ? 0 : (2.5 - t) / 2;
+const SNOW_PER_MM = 0.7;   // cm of snow per mm of water, as Open-Meteo uses
+const highOf = r => { const e = Math.max(0, ...watch.filter(c => camRegion[c.id] === r.id).map(c => c.elev)); return e >= 2800 ? Math.floor(e / 100) * 100 : null; };
+const prevHigh = prev.climatologyHigh || {};
+out.climatologyHigh = {};
+let highFetches = 0;
+for (const r of regions) {
+  const elev = highOf(r); if (!elev) continue;
+  if (prevHigh[r.id]?.elev === elev) { out.climatologyHigh[r.id] = prevHigh[r.id]; continue; }
+  if (highFetches >= 4) continue;   // heavy 30-year request: four regions per run
+  highFetches++;
+  try {
+    const q = new URLSearchParams({ latitude: r.lat, longitude: r.lon, elevation: elev, start_date: "1991-01-01", end_date: "2020-12-31",
+      daily: "precipitation_sum,temperature_2m_mean", timezone: "Europe/Vienna" });
+    const d = (await get("https://archive-api.open-meteo.com/v1/archive?" + q)).daily;
+    const snow = Array(12).fill(0), temp = Array(12).fill(0), n = Array(12).fill(0);
+    d.time.forEach((t, i) => { const m = +t.slice(5, 7) - 1, tm = d.temperature_2m_mean[i]; if (tm == null) return;
+      snow[m] += (d.precipitation_sum[i] || 0) * snowShare(tm) * SNOW_PER_MM; temp[m] += tm; n[m]++; });
+    // per month: mean snowfall over a 30.4-day month (cm) and mean temperature
+    out.climatologyHigh[r.id] = { elev, months: snow.map((s, m) => [round(s / n[m] * 30.4), round(temp[m] / n[m])]) };
+    await new Promise(res => setTimeout(res, 3000));
+  } catch (e) { console.warn("climatology high", r.id, e.message); if (prevHigh[r.id]) out.climatologyHigh[r.id] = prevHigh[r.id]; }
+}
+out.seasonalHigh = {};
+for (const r of regions) {
+  const elev = highOf(r); if (!elev) continue;
+  try {
+    const q = new URLSearchParams({ latitude: r.lat, longitude: r.lon, elevation: elev, daily: "precipitation_sum,temperature_2m_mean", forecast_days: "183", timezone: "Europe/Vienna" });
+    const d = (await get("https://seasonal-api.open-meteo.com/v1/seasonal?" + q)).daily;
+    const pk = Object.keys(d).filter(k => /^precipitation_sum_member/.test(k)), members = pk.map(k => [d[k], d[k.replace("precipitation_sum", "temperature_2m_mean")]]).filter(([, t]) => t);
+    const months = {};
+    d.time.forEach((t, i) => { (months[t.slice(0, 7)] ||= []).push(i); });
+    const clim = out.climatologyHigh[r.id], res = [];
+    for (const [m, idx] of Object.entries(months)) {
+      if (idx.length < 20) continue;
+      const snow = members.map(([p, t]) => idx.reduce((a, i) => a + (p[i] || 0) * snowShare(t[i]) * SNOW_PER_MM, 0) * 30.4 / idx.length);
+      const temp = members.map(([, t]) => mean(idx.map(i => t[i])));
+      const c = clim?.months[+m.slice(5, 7) - 1], sMed = quant(snow, .5), tMean = mean(temp);
+      res.push({ month: m, snow: round(sMed), snowLo: round(quant(snow, .2)), snowHi: round(quant(snow, .8)), temp: round(tMean),
+        climSnow: c ? c[0] : null, climTemp: c ? c[1] : null, snowPct: c && c[0] ? Math.round(sMed / c[0] * 100) : null, tempAnom: c ? round(tMean - c[1]) : null });
+    }
+    out.seasonalHigh[r.id] = { model: "CFSv2", members: members.length, elev, months: res };
+  } catch (e) { console.warn("seasonal high", r.id, e.message); if (prev.seasonalHigh?.[r.id]) out.seasonalHigh[r.id] = prev.seasonalHigh[r.id]; }
 }
 
 // ---------- Per cam, 10 to 30 days: ensemble new snow at the cam's height ----------

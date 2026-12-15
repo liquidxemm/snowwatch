@@ -1,7 +1,7 @@
 // Outlook page: trip check (how will my holiday be?), large-scale drivers (El Niño, polar vortex, AO, NAO)
 // with what they usually mean for the Alps, the 5-week ensemble and the seasonal forecast per region.
-import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxokjboe";
-import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxokjboe";
+import { fetchPlan, fetchHistory, dailyWeather, snowConditions, snowScenarios, packFromDepth, packStep, packDepth } from "./snow.js?v=mxoko4sa";
+import { $, esc, f0, f1, fmtDM, fmtWd, dayKey, cached, store, DAY } from "./util.js?v=mxoko4sa";
 
 const OUTLOOK_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/outlook.json";
 const CLIMATE_URL = "https://raw.githubusercontent.com/liquidxemm/snowwatch/data/climate.json";
@@ -123,7 +123,7 @@ export function weeksHtml(ens) {
 // Percentages only where the month normally brings real snow: on a small base (May at 2000 m: 8 cm)
 // a few cm of model difference turn into 400 %. Those months show the difference in cm instead.
 const SMALL_BASE = 20;
-export function seasonHtml(sea) {
+function seasonTable(sea, elevNote) {
   const pct = m => m.snowPct != null && m.climSnow >= SMALL_BASE ? m.snowPct : null;
   const maxS = Math.min(200, Math.max(150, ...(sea?.months || []).map(m => pct(m) || 0)));
   let small = false;
@@ -136,12 +136,18 @@ export function seasonHtml(sea) {
       <td><b>${f0(m.snow)} cm</b><span class="rng">${f0(m.snowLo)}–${f0(m.snowHi)}</span></td>
       <td>${cmp}</td>
       <td>${f1(m.temp)} °C</td><td class="${m.tempAnom > .5 ? "warm" : m.tempAnom < -.5 ? "cold" : ""}">${m.tempAnom == null ? "–" : `${sign(m.tempAnom)} °C`}</td></tr>`; }).join("")}</tbody></table></div>
-    <p class="note">${sea.model}, ${sea.members} Läufe, für die Region auf 2000 m gerechnet. Saisonprognosen treffen in Mitteleuropa nur knapp besser als das langjährige Mittel. Nimm sie als Tendenz, nicht als Zusage.${small ? " In Monaten, in denen auf 2000 m üblicherweise kaum Schnee fällt, sagt ein Prozentwert nichts: Schon wenige Zentimeter Unterschied ergäben mehrere hundert Prozent." : ""}</p>`
+    <p class="note">${sea.model}, ${sea.members} Läufe, ${elevNote} Saisonprognosen treffen in Mitteleuropa nur knapp besser als das langjährige Mittel. Nimm sie als Tendenz, nicht als Zusage.${small ? " In Monaten, in denen auf 2000 m üblicherweise kaum Schnee fällt, sagt ein Prozentwert nichts: Schon wenige Zentimeter Unterschied ergäben mehrere hundert Prozent." : ""}</p>`
     : `<p class="note">Noch keine Saisonprognose für diese Region.</p>`;
+}
+// 2000 m (mid-mountain) and, where the region has a glacier cam, the glacier height
+export function seasonHtml(sea, high) {
+  if (!high?.months?.length) return seasonTable(sea, "für die Region auf 2000 m gerechnet.");
+  return `<h3 class="sub">Auf 2000 m <span class="mute">Mittelstation</span></h3>${seasonTable(sea, "für die Region auf 2000 m gerechnet.")}
+    <h3 class="sub">Auf ${high.elev} m <span class="mute">Gletscher</span></h3>${seasonTable(high, `auf ${high.elev} m. Die Modelle rechnen Schnee nur für ihre grobe Geländehöhe; hier ist er aus Niederschlag und Temperatur in Gletscherhöhe abgeleitet, das Mittel 1991–2020 genauso.`)}`;
 }
 function renderRegion() {
   $("olWeeks").innerHTML = weeksHtml(ol.ensemble?.[region]);
-  $("olSeason").innerHTML = seasonHtml(ol.seasonal?.[region]);
+  $("olSeason").innerHTML = seasonHtml(ol.seasonal?.[region], ol.seasonalHigh?.[region]);
 }
 
 /* ---------- trip check ---------- */
