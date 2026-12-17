@@ -95,13 +95,13 @@
   "soonAt": 0
  },
  "cortina-faloria": {
-  "status": "dry",
-  "lastSnowAt": 1797199200000,
+  "status": "snow",
+  "lastSnowAt": 1797548400000,
   "soonAt": 0
  },
  "cortina-ducadaosta": {
-  "status": "dry",
-  "lastSnowAt": 1797199200000,
+  "status": "snow",
+  "lastSnowAt": 1797548400000,
   "soonAt": 0
  },
  "mohnenfluh": {

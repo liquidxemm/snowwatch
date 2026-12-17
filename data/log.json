@@ -1,23 +1,5 @@
 [
  {
-  "t": 1794210975877,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -7.2 °C. 1.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.2
- },
- {
-  "t": 1794210975877,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -5.7 °C. 2.2 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -5.7
- },
- {
   "t": 1794248415668,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4480,23 @@
   "msg": "2256 m, -3.3 °C. 11.0 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -3.3
+ },
+ {
+  "t": 1797549332570,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -2.1 °C. 9.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.1
+ },
+ {
+  "t": 1797549332570,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "start",
+  "msg": "2090 m, -2.1 °C. 11.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.1
  }
 ]
