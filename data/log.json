@@ -1,24 +1,6 @@
 [
  {
   "t": 1794210975877,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -7.1 °C. 2.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.1
- },
- {
-  "t": 1794210975877,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -6.1 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6.1
- },
- {
-  "t": 1794210975877,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "2169 m, -3.4 °C. 12.0 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -3.4
+ },
+ {
+  "t": 1797548424401,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "start",
+  "msg": "2300 m, -3.3 °C. 10.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.3
+ },
+ {
+  "t": 1797548424401,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -3.3 °C. 11.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.3
  }
 ]

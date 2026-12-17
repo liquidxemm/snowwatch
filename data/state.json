@@ -1,17 +1,17 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1797544800000,
+  "lastSnowAt": 1797548400000,
   "soonAt": 0
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1797544800000,
+  "lastSnowAt": 1797548400000,
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1797544800000,
+  "lastSnowAt": 1797548400000,
   "soonAt": 1796935856164
  },
  "ruefikopf": {
@@ -76,22 +76,22 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797544800000,
+  "lastSnowAt": 1797548400000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
-  "status": "dry",
-  "lastSnowAt": 1797199200000,
+  "status": "snow",
+  "lastSnowAt": 1797548400000,
   "soonAt": 0
  },
  "cortina-5torri": {
-  "status": "dry",
-  "lastSnowAt": 1797199200000,
+  "status": "snow",
+  "lastSnowAt": 1797548400000,
   "soonAt": 0
  },
  "cortina-colgallina": {
   "status": "snow",
-  "lastSnowAt": 1797544800000,
+  "lastSnowAt": 1797548400000,
   "soonAt": 0
  },
  "cortina-faloria": {
