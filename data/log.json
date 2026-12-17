@@ -1,14 +1,5 @@
 [
  {
-  "t": 1794095853833,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.9 cm in the last 24 h.",
-  "past24": 0.9,
-  "temp": -9.5
- },
- {
   "t": 1794113846340,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
@@ -4498,5 +4489,14 @@
   "msg": "6.4 cm in the last 24 h.",
   "past24": 6.4,
   "temp": -0.4
+ },
+ {
+  "t": 1797530431318,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "soon",
+  "msg": "0.7 cm forecast within 3 h at 3200 m (-6.1 °C now).",
+  "past24": 0,
+  "temp": -6.1
  }
 ]
