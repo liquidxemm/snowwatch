@@ -1,15 +1,6 @@
 [
  {
   "t": 1794210975877,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, 0.8 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": 0.8
- },
- {
-  "t": 1794210975877,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "1800 m, 2.0 °C. 2.1 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": 2
+ },
+ {
+  "t": 1797545718553,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -3.4 °C. 12.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.4
  }
 ]
