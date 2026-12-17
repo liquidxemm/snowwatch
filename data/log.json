@@ -1,24 +1,6 @@
 [
  {
   "t": 1794210975877,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -4.0 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -4
- },
- {
-  "t": 1794210975877,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -1.4 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -1.4
- },
- {
-  "t": 1794210975877,
   "id": "lech",
   "name": "Lech am Arlberg",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "3466 m, -10.8 °C. 3.4 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -10.8
+ },
+ {
+  "t": 1797534926615,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "start",
+  "msg": "3200 m, -6.8 °C. 12.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -6.8
+ },
+ {
+  "t": 1797534926615,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, 2.0 °C. 2.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 2
  }
 ]
