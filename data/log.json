@@ -1,23 +1,5 @@
 [
  {
-  "t": 1794113846340,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -6.4
- },
- {
-  "t": 1794210975877,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -4.7 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -4.7
- },
- {
   "t": 1794210975877,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4480,23 @@
   "msg": "0.7 cm forecast within 3 h at 3200 m (-6.1 °C now).",
   "past24": 0,
   "temp": -6.1
+ },
+ {
+  "t": 1797531309043,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -6.7 °C. 11.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -6.7
+ },
+ {
+  "t": 1797531309043,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -10.8 °C. 3.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.8
  }
 ]
