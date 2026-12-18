@@ -1,24 +1,6 @@
 [
  {
   "t": 1794486449114,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -3.7 °C. 9.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.7
- },
- {
-  "t": 1794486449114,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -5.0 °C. 10.2 cm forecast for the next 24 h.",
-  "past24": 0.3,
-  "temp": -5
- },
- {
-  "t": 1794486449114,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "2169 m, -2.9 °C. 6.0 cm forecast for the next 24 h.",
   "past24": 8.1,
   "temp": -2.9
+ },
+ {
+  "t": 1797634821494,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "stop",
+  "msg": "5.0 cm in the last 24 h.",
+  "past24": 5,
+  "temp": -10.6
+ },
+ {
+  "t": 1797634821494,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "stop",
+  "msg": "0.6 cm in the last 24 h.",
+  "past24": 0.6,
+  "temp": -5.4
  }
 ]
