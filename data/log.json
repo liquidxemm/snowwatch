@@ -1,15 +1,6 @@
 [
  {
   "t": 1794248415668,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -6.0 °C. 2.1 cm forecast for the next 24 h.",
-  "past24": 1.8,
-  "temp": -6
- },
- {
-  "t": 1794248415668,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3106 m, -7.6 °C. 2.7 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -7.6
+ },
+ {
+  "t": 1797562844889,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -6.6 °C. 0.8 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -6.6
  }
 ]
