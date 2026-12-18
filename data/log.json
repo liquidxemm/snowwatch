@@ -1,15 +1,6 @@
 [
  {
   "t": 1794415839270,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -3.2 °C. 1.8 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -3.2
- },
- {
-  "t": 1794415839270,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3029 m, -5.1 °C. 1.5 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -5.1
+ },
+ {
+  "t": 1797585319160,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -1.9 °C. 0.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.9
  }
 ]

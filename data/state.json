@@ -11,7 +11,7 @@
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1797580800000,
+  "lastSnowAt": 1797584400000,
   "soonAt": 1797567337691
  },
  "ruefikopf": {
@@ -135,8 +135,8 @@
   "soonAt": 0
  },
  "soelden-hochsoelden": {
-  "status": "dry",
-  "lastSnowAt": 1797314400000,
+  "status": "snow",
+  "lastSnowAt": 1797584400000,
   "soonAt": 0
  }
 }
