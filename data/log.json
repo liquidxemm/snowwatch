@@ -1,14 +1,5 @@
 [
  {
-  "t": 1794347905815,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "0.5 cm in the last 24 h.",
-  "past24": 0.5,
-  "temp": -2.7
- },
- {
   "t": 1794415839270,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4489,14 @@
   "msg": "3210 m, -7.6 °C. 2.1 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -7.6
+ },
+ {
+  "t": 1797580825805,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3029 m (-5.5 °C now).",
+  "past24": 0,
+  "temp": -5.5
  }
 ]
