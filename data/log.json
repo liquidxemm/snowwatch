@@ -1,15 +1,6 @@
 [
  {
   "t": 1794248415668,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -7.7 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0.4,
-  "temp": -7.7
- },
- {
-  "t": 1794248415668,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3123 m, -7.9 °C. 4.8 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -7.9
+ },
+ {
+  "t": 1797559219137,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "start",
+  "msg": "3454 m, -8.7 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -8.7
  }
 ]
