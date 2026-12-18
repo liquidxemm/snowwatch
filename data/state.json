@@ -1,7 +1,7 @@
 {
  "saasfee-mittelallalin": {
-  "status": "dry",
-  "lastSnowAt": 1797606000000,
+  "status": "snow",
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "saasgrund-hohsaas": {
@@ -26,32 +26,32 @@
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 1797163224886
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 1797163224886
  },
  "zugspitze": {
@@ -61,47 +61,47 @@
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797620400000,
   "soonAt": 1797580825805
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797624000000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797620400000,
   "soonAt": 0
  },
  "cortina-5torri": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797620400000,
   "soonAt": 0
  },
  "cortina-colgallina": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797620400000,
   "soonAt": 0
  },
  "cortina-faloria": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797620400000,
   "soonAt": 0
  },
  "cortina-ducadaosta": {
   "status": "snow",
-  "lastSnowAt": 1797620400000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "mohnenfluh": {
@@ -115,18 +115,18 @@
   "soonAt": 0
  },
  "gurgl-obergurgl": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797620400000,
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1797620400000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
   "status": "snow",
-  "lastSnowAt": 1797620400000,
+  "lastSnowAt": 1797627600000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {

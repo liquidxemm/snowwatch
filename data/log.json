@@ -1,68 +1,5 @@
 [
  {
-  "t": 1794438989173,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "0.7 cm in the last 24 h.",
-  "past24": 0.7,
-  "temp": -3.8
- },
- {
-  "t": 1794438989173,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -5.1
- },
- {
-  "t": 1794438989173,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "0.5 cm in the last 24 h.",
-  "past24": 0.5,
-  "temp": -3.2
- },
- {
-  "t": 1794438989173,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -1.9
- },
- {
-  "t": 1794438989173,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "0.8 cm in the last 24 h.",
-  "past24": 0.8,
-  "temp": -3.3
- },
- {
-  "t": 1794438989173,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.9 cm in the last 24 h.",
-  "past24": 0.9,
-  "temp": -4.8
- },
- {
-  "t": 1794438989173,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "1.6 cm in the last 24 h.",
-  "past24": 1.6,
-  "temp": -4.3
- },
- {
   "t": 1794455965837,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4435,68 @@
   "msg": "0.2 cm in the last 24 h.",
   "past24": 0.2,
   "temp": -2.7
+ },
+ {
+  "t": 1797627644061,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -11.0 °C. 3.3 cm forecast for the next 24 h.",
+  "past24": 5.5,
+  "temp": -11
+ },
+ {
+  "t": 1797627644061,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "1.8 cm in the last 24 h.",
+  "past24": 1.8,
+  "temp": -6.9
+ },
+ {
+  "t": 1797627644061,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "stop",
+  "msg": "7.9 cm in the last 24 h.",
+  "past24": 7.9,
+  "temp": -3.6
+ },
+ {
+  "t": 1797627644061,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "8.1 cm in the last 24 h.",
+  "past24": 8.1,
+  "temp": -3.4
+ },
+ {
+  "t": 1797627644061,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "8.0 cm in the last 24 h.",
+  "past24": 8,
+  "temp": -2.8
+ },
+ {
+  "t": 1797627644061,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "8.4 cm in the last 24 h.",
+  "past24": 8.4,
+  "temp": -1.5
+ },
+ {
+  "t": 1797627644061,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "stop",
+  "msg": "0.3 cm in the last 24 h.",
+  "past24": 0.3,
+  "temp": -1.1
  }
 ]
