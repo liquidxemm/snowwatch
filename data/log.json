@@ -1,23 +1,5 @@
 [
  {
-  "t": 1794300614197,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -3.6
- },
- {
-  "t": 1794300614197,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -2.6
- },
- {
   "t": 1794329072895,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4480,23 @@
   "msg": "1800 m, -0.1 °C. 2.4 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -0.1
+ },
+ {
+  "t": 1797570023799,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -8.4
+ },
+ {
+  "t": 1797570023799,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -8
  }
 ]
