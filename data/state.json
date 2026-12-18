@@ -65,8 +65,8 @@
   "soonAt": 0
  },
  "pitztal-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1797566400000,
+  "status": "snow",
+  "lastSnowAt": 1797577200000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
@@ -115,13 +115,13 @@
   "soonAt": 0
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1797566400000,
+  "status": "snow",
+  "lastSnowAt": 1797577200000,
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1797566400000,
+  "status": "snow",
+  "lastSnowAt": 1797577200000,
   "soonAt": 0
  },
  "soelden-rettenbach": {

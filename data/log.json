@@ -1,32 +1,5 @@
 [
  {
-  "t": 1794329072895,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "3.1 cm in the last 24 h.",
-  "past24": 3.1,
-  "temp": -4.6
- },
- {
-  "t": 1794329072895,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -2.9 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -2.9
- },
- {
-  "t": 1794329072895,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "6.4 cm in the last 24 h.",
-  "past24": 6.4,
-  "temp": -3.5
- },
- {
   "t": 1794347905815,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
@@ -4498,5 +4471,32 @@
   "msg": "3106 m, -8.9 °C. 3.5 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -8.9
+ },
+ {
+  "t": 1797578121806,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -10.0 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -10
+ },
+ {
+  "t": 1797578121806,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -0.7 °C. 1.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.7
+ },
+ {
+  "t": 1797578121806,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -7.6 °C. 2.1 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -7.6
  }
 ]
