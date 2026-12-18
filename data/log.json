@@ -1,14 +1,5 @@
 [
  {
-  "t": 1794274920097,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "0.2 cm in the last 24 h.",
-  "past24": 0.2,
-  "temp": -5.3
- },
- {
   "t": 1794300614197,
   "id": "adlersruhe",
   "name": "Adlersruhe",
@@ -4498,5 +4489,14 @@
   "msg": "2685 m, -4.6 °C. 0.6 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -4.6
+ },
+ {
+  "t": 1797567337691,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "soon",
+  "msg": "0.9 cm forecast within 3 h at 1800 m (0.3 °C now).",
+  "past24": 0,
+  "temp": 0.3
  }
 ]
