@@ -1,14 +1,5 @@
 [
  {
-  "t": 1794455965837,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -3.0 °C. 7.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3
- },
- {
   "t": 1794486449114,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4489,14 @@
   "msg": "0.3 cm in the last 24 h.",
   "past24": 0.3,
   "temp": -1.1
+ },
+ {
+  "t": 1797628527224,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -1.5 °C. 7.3 cm forecast for the next 24 h.",
+  "past24": 8.4,
+  "temp": -1.5
  }
 ]
