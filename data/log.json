@@ -1,33 +1,6 @@
 [
  {
   "t": 1794415839270,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -4.2 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -4.2
- },
- {
-  "t": 1794415839270,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -2.7 °C. 1.5 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -2.7
- },
- {
-  "t": 1794415839270,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -1.5 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -1.5
- },
- {
-  "t": 1794415839270,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "start",
@@ -4498,5 +4471,32 @@
   "msg": "2070 m, -1.9 °C. 0.2 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -1.9
+ },
+ {
+  "t": 1797595241339,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -4
+ },
+ {
+  "t": 1797595241339,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "0.1 cm in the last 24 h.",
+  "past24": 0.1,
+  "temp": -1.2
+ },
+ {
+  "t": 1797595241339,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "0.1 cm in the last 24 h.",
+  "past24": 0.1,
+  "temp": -0.2
  }
 ]
