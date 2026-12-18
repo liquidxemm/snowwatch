@@ -1,14 +1,5 @@
 [
  {
-  "t": 1794248415668,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -4.4 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -4.4
- },
- {
   "t": 1794274920097,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4489,14 @@
   "msg": "3210 m, -6.6 °C. 0.8 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -6.6
+ },
+ {
+  "t": 1797563723815,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -1.0 °C. 0.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1
  }
 ]
