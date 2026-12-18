@@ -1,15 +1,6 @@
 [
  {
   "t": 1794438989173,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -3.6
- },
- {
-  "t": 1794438989173,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": 0.2
+ },
+ {
+  "t": 1797616817609,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "0.2 cm in the last 24 h.",
+  "past24": 0.2,
+  "temp": -2.7
  }
 ]
