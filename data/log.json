@@ -1,15 +1,6 @@
 [
  {
   "t": 1794415839270,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -4.0 °C. 1.8 cm forecast for the next 24 h.",
-  "past24": 0.2,
-  "temp": -4
- },
- {
-  "t": 1794415839270,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2685 m, -4.7 °C. 0.8 cm forecast for the next 24 h.",
   "past24": 0.4,
   "temp": -4.7
+ },
+ {
+  "t": 1797609624196,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -2.4 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -2.4
  }
 ]
