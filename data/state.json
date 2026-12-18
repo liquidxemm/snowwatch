@@ -25,8 +25,8 @@
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
-  "status": "dry",
-  "lastSnowAt": 1797318000000,
+  "status": "snow",
+  "lastSnowAt": 1797552000000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
@@ -45,8 +45,8 @@
   "soonAt": 1792948116369
  },
  "becherhaus": {
-  "status": "dry",
-  "lastSnowAt": 1797318000000,
+  "status": "snow",
+  "lastSnowAt": 1797552000000,
   "soonAt": 0
  },
  "sonnblick": {
@@ -60,8 +60,8 @@
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1797318000000,
+  "status": "snow",
+  "lastSnowAt": 1797552000000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
