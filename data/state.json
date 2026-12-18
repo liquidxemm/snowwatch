@@ -125,13 +125,13 @@
   "soonAt": 0
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1797566400000,
+  "status": "snow",
+  "lastSnowAt": 1797580800000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1797318000000,
+  "status": "snow",
+  "lastSnowAt": 1797580800000,
   "soonAt": 0
  },
  "soelden-hochsoelden": {

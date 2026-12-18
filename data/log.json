@@ -1,24 +1,6 @@
 [
  {
   "t": 1794415839270,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -3.7 °C. 3.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.7
- },
- {
-  "t": 1794415839270,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -2.7 °C. 5.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -2.7
- },
- {
-  "t": 1794415839270,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "0.6 cm forecast within 3 h at 3029 m (-5.5 °C now).",
   "past24": 0,
   "temp": -5.5
+ },
+ {
+  "t": 1797583910419,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -4.8 °C. 1.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -4.8
+ },
+ {
+  "t": 1797583910419,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -2.9 °C. 0.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.9
  }
 ]
