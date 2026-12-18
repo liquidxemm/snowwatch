@@ -1,15 +1,6 @@
 [
  {
   "t": 1794415839270,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -2.8 °C. 0.9 cm forecast for the next 24 h.",
-  "past24": 0.4,
-  "temp": -2.8
- },
- {
-  "t": 1794415839270,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "0.1 cm in the last 24 h.",
   "past24": 0.1,
   "temp": -0.2
+ },
+ {
+  "t": 1797606913667,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -4.7 °C. 0.8 cm forecast for the next 24 h.",
+  "past24": 0.4,
+  "temp": -4.7
  }
 ]
