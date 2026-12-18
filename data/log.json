@@ -1,15 +1,6 @@
 [
  {
   "t": 1794300614197,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "1.1 cm in the last 24 h.",
-  "past24": 1.1,
-  "temp": -5
- },
- {
-  "t": 1794300614197,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.9 cm forecast within 3 h at 1800 m (0.3 °C now).",
   "past24": 0,
   "temp": 0.3
+ },
+ {
+  "t": 1797569141135,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -0.1 °C. 2.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.1
  }
 ]
