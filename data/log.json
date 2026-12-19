@@ -1,15 +1,6 @@
 [
  {
   "t": 1794827477338,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -7.8
- },
- {
-  "t": 1794827477338,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": 1.4
+ },
+ {
+  "t": 1797696032995,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "stop",
+  "msg": "2.4 cm in the last 24 h.",
+  "past24": 2.4,
+  "temp": -9.5
  }
 ]

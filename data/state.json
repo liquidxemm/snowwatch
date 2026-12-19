@@ -25,7 +25,7 @@
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797688800000,
   "soonAt": 1794798575707
  },
@@ -76,7 +76,7 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797692400000,
+  "lastSnowAt": 1797696000000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
