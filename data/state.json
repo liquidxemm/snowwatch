@@ -1,7 +1,7 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1797699600000,
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
@@ -25,8 +25,8 @@
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
-  "status": "dry",
-  "lastSnowAt": 1797688800000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
@@ -45,8 +45,8 @@
   "soonAt": 1792948116369
  },
  "becherhaus": {
-  "status": "dry",
-  "lastSnowAt": 1797674400000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797703233718
  },
  "sonnblick": {
@@ -60,8 +60,8 @@
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1797674400000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
@@ -80,8 +80,8 @@
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
-  "status": "dry",
-  "lastSnowAt": 1797670800000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797703233718
  },
  "cortina-5torri": {
@@ -95,13 +95,13 @@
   "soonAt": 0
  },
  "cortina-faloria": {
-  "status": "dry",
-  "lastSnowAt": 1797674400000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797703233718
  },
  "cortina-ducadaosta": {
-  "status": "dry",
-  "lastSnowAt": 1797674400000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
