@@ -1,15 +1,6 @@
 [
  {
   "t": 1795079964566,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "first",
-  "msg": "It's snowing at 2300 m, -2.9 °C. 3.8 cm forecast for the next 24 h.",
-  "past24": 1.9,
-  "temp": -2.9
- },
- {
-  "t": 1795079964566,
   "id": "cortina-5torri",
   "name": "Cortina 5 Torri",
   "type": "first",
@@ -4498,5 +4489,14 @@
   "msg": "3106 m, -8.9 °C. 37.0 cm forecast for the next 24 h.",
   "past24": 1.2,
   "temp": -8.9
+ },
+ {
+  "t": 1797714019168,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -9.0 °C. 43.6 cm forecast for the next 24 h.",
+  "past24": 2.1,
+  "temp": -9
  }
 ]
