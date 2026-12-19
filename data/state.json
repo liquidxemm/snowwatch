@@ -1,12 +1,12 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
@@ -26,22 +26,22 @@
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 0
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 1797163224886
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
@@ -51,7 +51,7 @@
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 1797163224886
  },
  "zugspitze": {
@@ -76,21 +76,21 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797674400000,
+  "lastSnowAt": 1797678000000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797670800000,
   "soonAt": 0
  },
  "cortina-5torri": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797670800000,
   "soonAt": 0
  },
  "cortina-colgallina": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797670800000,
   "soonAt": 0
  },

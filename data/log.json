@@ -1,32 +1,5 @@
 [
  {
-  "t": 1794587954078,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "10.0 cm in the last 24 h.",
-  "past24": 10,
-  "temp": -13.2
- },
- {
-  "t": 1794723889911,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -7.9 °C. 1.5 cm forecast for the next 24 h.",
-  "past24": 0.2,
-  "temp": -7.9
- },
- {
-  "t": 1794751882180,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -6.4
- },
- {
   "t": 1794771990589,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
@@ -4498,5 +4471,32 @@
   "msg": "2060 m, -0.2 °C. 2.5 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -0.2
+ },
+ {
+  "t": 1797678028704,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "stop",
+  "msg": "5.8 cm in the last 24 h.",
+  "past24": 5.8,
+  "temp": -3.4
+ },
+ {
+  "t": 1797678028704,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "6.4 cm in the last 24 h.",
+  "past24": 6.4,
+  "temp": -3
+ },
+ {
+  "t": 1797678028704,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "6.3 cm in the last 24 h.",
+  "past24": 6.3,
+  "temp": -2.5
  }
 ]
