@@ -1,68 +1,5 @@
 [
  {
-  "t": 1794887387656,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -5.3 °C. 2.8 cm forecast for the next 24 h.",
-  "past24": 0.6,
-  "temp": -5.3
- },
- {
-  "t": 1794887387656,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -3.6 °C. 14.6 cm forecast for the next 24 h.",
-  "past24": 2.5,
-  "temp": -3.6
- },
- {
-  "t": 1794970816036,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -7.1 °C. 1.7 cm forecast for the next 24 h.",
-  "past24": 2.5,
-  "temp": -7.1
- },
- {
-  "t": 1794970816036,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -6.3 °C. 2.0 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -6.3
- },
- {
-  "t": 1795001182989,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -0.6 °C. 5.8 cm forecast for the next 24 h.",
-  "past24": 3.9,
-  "temp": -0.6
- },
- {
-  "t": 1795001182989,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -7.7 °C. 2.4 cm forecast for the next 24 h.",
-  "past24": 0.7,
-  "temp": -7.7
- },
- {
-  "t": 1795001182989,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -8.5 °C. 2.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -8.5
- },
- {
   "t": 1795001182989,
   "id": "sonnblick",
   "name": "Sonnblick",
@@ -4498,5 +4435,68 @@
   "msg": "3454 m, -10.0 °C. 16.6 cm forecast for the next 24 h.",
   "past24": 1.1,
   "temp": -10
+ },
+ {
+  "t": 1797703233718,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3245 m (-9.2 °C now).",
+  "past24": 1.9,
+  "temp": -9.2
+ },
+ {
+  "t": 1797703233718,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "soon",
+  "msg": "0.5 cm forecast within 3 h at 3195 m (-9.4 °C now).",
+  "past24": 2.7,
+  "temp": -9.4
+ },
+ {
+  "t": 1797703233718,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "soon",
+  "msg": "0.8 cm forecast within 3 h at 2300 m (-4.1 °C now).",
+  "past24": 2.8,
+  "temp": -4.1
+ },
+ {
+  "t": 1797703233718,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -3.8 °C. 28.1 cm forecast for the next 24 h.",
+  "past24": 3.4,
+  "temp": -3.8
+ },
+ {
+  "t": 1797703233718,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -3.2 °C. 24.3 cm forecast for the next 24 h.",
+  "past24": 3.5,
+  "temp": -3.2
+ },
+ {
+  "t": 1797703233718,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "soon",
+  "msg": "0.7 cm forecast within 3 h at 2103 m (-1.7 °C now).",
+  "past24": 2.6,
+  "temp": -1.7
+ },
+ {
+  "t": 1797703233718,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "soon",
+  "msg": "0.8 cm forecast within 3 h at 2090 m (-2.3 °C now).",
+  "past24": 3.2,
+  "temp": -2.3
  }
 ]

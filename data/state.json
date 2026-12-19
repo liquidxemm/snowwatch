@@ -6,12 +6,12 @@
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1797699600000,
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1797699600000,
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797567337691
  },
  "ruefikopf": {
@@ -32,7 +32,7 @@
  "hintereisferner1": {
   "status": "dry",
   "lastSnowAt": 1797678000000,
-  "soonAt": 0
+  "soonAt": 1797703233718
  },
  "gletscher-schareck": {
   "status": "dry",
@@ -47,7 +47,7 @@
  "becherhaus": {
   "status": "dry",
   "lastSnowAt": 1797674400000,
-  "soonAt": 0
+  "soonAt": 1797703233718
  },
  "sonnblick": {
   "status": "dry",
@@ -76,33 +76,33 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797699600000,
+  "lastSnowAt": 1797703200000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
   "status": "dry",
   "lastSnowAt": 1797670800000,
-  "soonAt": 0
+  "soonAt": 1797703233718
  },
  "cortina-5torri": {
-  "status": "dry",
-  "lastSnowAt": 1797670800000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 1797699620785
  },
  "cortina-colgallina": {
-  "status": "dry",
-  "lastSnowAt": 1797670800000,
+  "status": "snow",
+  "lastSnowAt": 1797703200000,
   "soonAt": 0
  },
  "cortina-faloria": {
   "status": "dry",
   "lastSnowAt": 1797674400000,
-  "soonAt": 0
+  "soonAt": 1797703233718
  },
  "cortina-ducadaosta": {
   "status": "dry",
   "lastSnowAt": 1797674400000,
-  "soonAt": 0
+  "soonAt": 1797703233718
  },
  "mohnenfluh": {
   "status": "dry",
