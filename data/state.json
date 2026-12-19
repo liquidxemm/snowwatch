@@ -16,12 +16,12 @@
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1797681600000,
+  "lastSnowAt": 1797685200000,
   "soonAt": 0
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1797681600000,
+  "lastSnowAt": 1797685200000,
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
@@ -30,7 +30,7 @@
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797678000000,
   "soonAt": 0
  },
@@ -76,7 +76,7 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797681600000,
+  "lastSnowAt": 1797685200000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
@@ -111,7 +111,7 @@
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1797681600000,
+  "lastSnowAt": 1797685200000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
