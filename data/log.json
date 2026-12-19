@@ -1,15 +1,6 @@
 [
  {
   "t": 1795079964566,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "first",
-  "msg": "It's snowing at 2256 m, -2.7 °C. 3.8 cm forecast for the next 24 h.",
-  "past24": 1.9,
-  "temp": -2.7
- },
- {
-  "t": 1795079964566,
   "id": "cortina-colgallina",
   "name": "Cortina Col Gallina",
   "type": "first",
@@ -4498,5 +4489,14 @@
   "msg": "3123 m, -9.0 °C. 43.6 cm forecast for the next 24 h.",
   "past24": 2.1,
   "temp": -9
+ },
+ {
+  "t": 1797714917158,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -2.7 °C. 6.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.7
  }
 ]
