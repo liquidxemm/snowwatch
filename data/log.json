@@ -1,32 +1,5 @@
 [
  {
-  "t": 1794558346551,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "1.7 cm in the last 24 h.",
-  "past24": 1.7,
-  "temp": -11.9
- },
- {
-  "t": 1794558346551,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "9.2 cm in the last 24 h.",
-  "past24": 9.2,
-  "temp": -9.7
- },
- {
-  "t": 1794587954078,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "8.2 cm in the last 24 h.",
-  "past24": 8.2,
-  "temp": -12.4
- },
- {
   "t": 1794587954078,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4471,32 @@
   "msg": "0.4 cm in the last 24 h.",
   "past24": 0.4,
   "temp": -0.9
+ },
+ {
+  "t": 1797670831509,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 0
+ },
+ {
+  "t": 1797670831509,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "1.8 cm in the last 24 h.",
+  "past24": 1.8,
+  "temp": -8.5
+ },
+ {
+  "t": 1797670831509,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "stop",
+  "msg": "1.1 cm in the last 24 h.",
+  "past24": 1.1,
+  "temp": -5
  }
 ]
