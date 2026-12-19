@@ -1,59 +1,5 @@
 [
  {
-  "t": 1794771990589,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -8.4 °C. 2.1 cm forecast for the next 24 h.",
-  "past24": 0.6,
-  "temp": -8.4
- },
- {
-  "t": 1794786138859,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -8.3 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -8.3
- },
- {
-  "t": 1794786138859,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -6.3 °C. 1.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6.3
- },
- {
-  "t": 1794786138859,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -7.3 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.3
- },
- {
-  "t": 1794798575707,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -9.2
- },
- {
-  "t": 1794798575707,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -8.1
- },
- {
   "t": 1794798575707,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4444,59 @@
   "msg": "6.3 cm in the last 24 h.",
   "past24": 6.3,
   "temp": -2.5
+ },
+ {
+  "t": 1797681640048,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 2.6
+ },
+ {
+  "t": 1797681640048,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "stop",
+  "msg": "3.7 cm in the last 24 h.",
+  "past24": 3.7,
+  "temp": -8.5
+ },
+ {
+  "t": 1797681640048,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "2.7 cm in the last 24 h.",
+  "past24": 2.7,
+  "temp": -8.6
+ },
+ {
+  "t": 1797681640048,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "5.5 cm in the last 24 h.",
+  "past24": 5.5,
+  "temp": -0.7
+ },
+ {
+  "t": 1797681640048,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "stop",
+  "msg": "6.4 cm in the last 24 h.",
+  "past24": 6.4,
+  "temp": -1.4
+ },
+ {
+  "t": 1797681640048,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, 3.2 °C. 1.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 3.2
  }
 ]
