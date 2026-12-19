@@ -26,12 +26,12 @@
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "gletscher-schareck": {
@@ -41,12 +41,12 @@
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "sonnblick": {
@@ -61,12 +61,12 @@
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
@@ -76,32 +76,32 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "cortina-5torri": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "cortina-colgallina": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "cortina-faloria": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "cortina-ducadaosta": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "mohnenfluh": {
@@ -116,12 +116,12 @@
  },
  "gurgl-obergurgl": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1797642000000,
+  "lastSnowAt": 1797645600000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
