@@ -1,15 +1,6 @@
 [
  {
   "t": 1794486449114,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -3.8 °C. 8.4 cm forecast for the next 24 h.",
-  "past24": 1.7,
-  "temp": -3.8
- },
- {
-  "t": 1794486449114,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3440 m, -11.4 °C. 3.3 cm forecast for the next 24 h.",
   "past24": 1.6,
   "temp": -11.4
+ },
+ {
+  "t": 1797642930598,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -0.9 °C. 0.6 cm forecast for the next 24 h.",
+  "past24": 0.3,
+  "temp": -0.9
  }
 ]

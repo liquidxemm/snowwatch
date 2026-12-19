@@ -41,7 +41,7 @@
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1797638400000,
+  "lastSnowAt": 1797642000000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
@@ -115,8 +115,8 @@
   "soonAt": 0
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1797620400000,
+  "status": "snow",
+  "lastSnowAt": 1797642000000,
   "soonAt": 0
  },
  "soelden-tiefenbachkogl": {
