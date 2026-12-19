@@ -1,23 +1,5 @@
 [
  {
-  "t": 1794827477338,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -7.9
- },
- {
-  "t": 1794827477338,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "1.6 cm in the last 24 h.",
-  "past24": 1.6,
-  "temp": -11.8
- },
- {
   "t": 1794887387656,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4480,23 @@
   "msg": "2.4 cm in the last 24 h.",
   "past24": 2.4,
   "temp": -9.5
+ },
+ {
+  "t": 1797696936395,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "start",
+  "msg": "3200 m, -7.8 °C. 5.8 cm forecast for the next 24 h.",
+  "past24": 0.5,
+  "temp": -7.8
+ },
+ {
+  "t": 1797696936395,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, 1.7 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 1.7
  }
 ]
