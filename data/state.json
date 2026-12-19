@@ -1,12 +1,12 @@
 {
  "saasfee-mittelallalin": {
-  "status": "dry",
-  "lastSnowAt": 1797627600000,
+  "status": "snow",
+  "lastSnowAt": 1797656400000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
-  "status": "dry",
-  "lastSnowAt": 1797606000000,
+  "status": "snow",
+  "lastSnowAt": 1797656400000,
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
