@@ -1,15 +1,6 @@
 [
  {
   "t": 1794887387656,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "1.7 cm in the last 24 h.",
-  "past24": 1.7,
-  "temp": 1.7
- },
- {
-  "t": 1794887387656,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "0.5 cm forecast within 3 h at 2256 m (-3.5 °C now).",
   "past24": 3.8,
   "temp": -3.5
+ },
+ {
+  "t": 1797700536455,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "start",
+  "msg": "3454 m, -10.0 °C. 16.6 cm forecast for the next 24 h.",
+  "past24": 1.1,
+  "temp": -10
  }
 ]
