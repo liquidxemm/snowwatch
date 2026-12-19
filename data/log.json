@@ -1,15 +1,6 @@
 [
  {
   "t": 1795079964566,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -9.8 °C. 13.2 cm forecast for the next 24 h.",
-  "past24": 9.8,
-  "temp": -9.8
- },
- {
-  "t": 1795079964566,
   "id": "cortina-pomedes",
   "name": "Cortina Pomedes",
   "type": "first",
@@ -4498,5 +4489,14 @@
   "msg": "1930 m, -0.5 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -0.5
+ },
+ {
+  "t": 1797711329020,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -8.9 °C. 37.0 cm forecast for the next 24 h.",
+  "past24": 1.2,
+  "temp": -8.9
  }
 ]
