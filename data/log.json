@@ -1,42 +1,6 @@
 [
  {
   "t": 1794587954078,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "9.7 cm in the last 24 h.",
-  "past24": 9.7,
-  "temp": -13.2
- },
- {
-  "t": 1794587954078,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "10.2 cm in the last 24 h.",
-  "past24": 10.2,
-  "temp": -14.6
- },
- {
-  "t": 1794587954078,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "6.5 cm in the last 24 h.",
-  "past24": 6.5,
-  "temp": -10.4
- },
- {
-  "t": 1794587954078,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "6.7 cm in the last 24 h.",
-  "past24": 6.7,
-  "temp": -12.2
- },
- {
-  "t": 1794587954078,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "stop",
@@ -4498,5 +4462,41 @@
   "msg": "1.6 cm in the last 24 h.",
   "past24": 1.6,
   "temp": -10.7
+ },
+ {
+  "t": 1797675330044,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -0.3 °C. 0.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.3
+ },
+ {
+  "t": 1797675330044,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -2.3 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.3
+ },
+ {
+  "t": 1797675330044,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, 0.4 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 0.4
+ },
+ {
+  "t": 1797675330044,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -0.2 °C. 2.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.2
  }
 ]

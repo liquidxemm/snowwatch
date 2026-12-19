@@ -10,18 +10,18 @@
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
-  "status": "dry",
-  "lastSnowAt": 1797663600000,
+  "status": "snow",
+  "lastSnowAt": 1797674400000,
   "soonAt": 1797567337691
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1797314400000,
+  "status": "snow",
+  "lastSnowAt": 1797674400000,
   "soonAt": 0
  },
  "lech": {
-  "status": "dry",
-  "lastSnowAt": 1797314400000,
+  "status": "snow",
+  "lastSnowAt": 1797674400000,
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
@@ -110,8 +110,8 @@
   "soonAt": 0
  },
  "lech-kriegerhorn": {
-  "status": "dry",
-  "lastSnowAt": 1797314400000,
+  "status": "snow",
+  "lastSnowAt": 1797674400000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
