@@ -1,15 +1,6 @@
 [
  {
   "t": 1794558346551,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "8.3 cm in the last 24 h.",
-  "past24": 8.3,
-  "temp": -9.8
- },
- {
-  "t": 1794558346551,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3200 m, -9.5 °C. 5.4 cm forecast for the next 24 h.",
   "past24": 3.9,
   "temp": -9.5
+ },
+ {
+  "t": 1797660912643,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -2.5 °C. 0.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.5
  }
 ]
