@@ -1,15 +1,6 @@
 [
  {
   "t": 1795079964566,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -7.9 °C. 5.8 cm forecast for the next 24 h.",
-  "past24": 1.3,
-  "temp": -7.9
- },
- {
-  "t": 1795079964566,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2685 m, -4.7 °C. 9.9 cm forecast for the next 24 h.",
   "past24": 0.5,
   "temp": -4.7
+ },
+ {
+  "t": 1797707737334,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -0.5 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -0.5
  }
 ]
