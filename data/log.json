@@ -1,15 +1,6 @@
 [
  {
   "t": 1794558346551,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "7.7 cm in the last 24 h.",
-  "past24": 7.7,
-  "temp": -9.9
- },
- {
-  "t": 1794558346551,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1800 m, -2.5 °C. 0.9 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -2.5
+ },
+ {
+  "t": 1797663621341,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -0.9
  }
 ]
