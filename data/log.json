@@ -1,15 +1,6 @@
 [
  {
   "t": 1794486449114,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -3.2 °C. 8.2 cm forecast for the next 24 h.",
-  "past24": 1.4,
-  "temp": -3.2
- },
- {
-  "t": 1794486449114,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
   "type": "start",
@@ -4496,6 +4487,15 @@
   "name": "Pitztal Glacier",
   "type": "stop",
   "msg": "1.6 cm in the last 24 h.",
+  "past24": 1.6,
+  "temp": -11.4
+ },
+ {
+  "t": 1797642013904,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -11.4 °C. 3.3 cm forecast for the next 24 h.",
   "past24": 1.6,
   "temp": -11.4
  }
