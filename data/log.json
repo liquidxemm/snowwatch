@@ -1,15 +1,6 @@
 [
  {
   "t": 1794887387656,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -2.6 °C. 18.2 cm forecast for the next 24 h.",
-  "past24": 1.7,
-  "temp": -2.6
- },
- {
-  "t": 1794887387656,
   "id": "lech",
   "name": "Lech am Arlberg",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1800 m, 1.7 °C. 0.1 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": 1.7
+ },
+ {
+  "t": 1797699620785,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "soon",
+  "msg": "0.5 cm forecast within 3 h at 2256 m (-3.5 °C now).",
+  "past24": 3.8,
+  "temp": -3.5
  }
 ]
