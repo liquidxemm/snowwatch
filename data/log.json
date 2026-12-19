@@ -1,15 +1,6 @@
 [
  {
   "t": 1794587954078,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "10.4 cm in the last 24 h.",
-  "past24": 10.4,
-  "temp": -13.5
- },
- {
-  "t": 1794587954078,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1.1 cm in the last 24 h.",
   "past24": 1.1,
   "temp": -5
+ },
+ {
+  "t": 1797674426600,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "stop",
+  "msg": "1.6 cm in the last 24 h.",
+  "past24": 1.6,
+  "temp": -10.7
  }
 ]
