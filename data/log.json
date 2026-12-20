@@ -1,41 +1,5 @@
 [
  {
-  "t": 1795079964566,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "first",
-  "msg": "It's snowing at 2103 m, -1.2 °C. 3.6 cm forecast for the next 24 h.",
-  "past24": 1.4,
-  "temp": -1.2
- },
- {
-  "t": 1795079964566,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "first",
-  "msg": "It's snowing at 2090 m, -1.5 °C. 3.8 cm forecast for the next 24 h.",
-  "past24": 1.9,
-  "temp": -1.5
- },
- {
-  "t": 1795112811874,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "5.3 cm in the last 24 h.",
-  "past24": 5.3,
-  "temp": -10.6
- },
- {
-  "t": 1795112811874,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "7.1 cm in the last 24 h.",
-  "past24": 7.1,
-  "temp": -11
- },
- {
   "t": 1795112811874,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4462,41 @@
   "msg": "3029 m, -6.6 °C. 21.4 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -6.6
+ },
+ {
+  "t": 1797725732036,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -1.5 °C. 5.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.5
+ },
+ {
+  "t": 1797725732036,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, 0.8 °C. 5.5 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": 0.8
+ },
+ {
+  "t": 1797725732036,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, 2.3 °C. 4.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 2.3
+ },
+ {
+  "t": 1797725732036,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, 0.2 °C. 5.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 0.2
  }
 ]
