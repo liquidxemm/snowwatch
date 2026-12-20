@@ -1,42 +1,6 @@
 [
  {
   "t": 1795112811874,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "5.1 cm in the last 24 h.",
-  "past24": 5.1,
-  "temp": -9.2
- },
- {
-  "t": 1795112811874,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "stop",
-  "msg": "7.2 cm in the last 24 h.",
-  "past24": 7.2,
-  "temp": -2.6
- },
- {
-  "t": 1795112811874,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "7.9 cm in the last 24 h.",
-  "past24": 7.9,
-  "temp": -2.5
- },
- {
-  "t": 1795112811874,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "7.1 cm in the last 24 h.",
-  "past24": 7.1,
-  "temp": -2.9
- },
- {
-  "t": 1795112811874,
   "id": "cortina-faloria",
   "name": "Cortina Faloria",
   "type": "stop",
@@ -4498,5 +4462,41 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": 1.1
+ },
+ {
+  "t": 1797736542100,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, 1.7 °C. 0.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 1.7
+ },
+ {
+  "t": 1797736542100,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -1.8 °C. 6.2 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -1.8
+ },
+ {
+  "t": 1797736542100,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, 0.5 °C. 6.3 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": 0.5
+ },
+ {
+  "t": 1797736542100,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, 1.0 °C. 5.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 1
  }
 ]
