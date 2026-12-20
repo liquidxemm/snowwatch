@@ -1,15 +1,6 @@
 [
  {
   "t": 1795079964566,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "first",
-  "msg": "It's snowing at 2169 m, -2.3 °C. 3.4 cm forecast for the next 24 h.",
-  "past24": 1.8,
-  "temp": -2.3
- },
- {
-  "t": 1795079964566,
   "id": "cortina-faloria",
   "name": "Cortina Faloria",
   "type": "first",
@@ -4498,5 +4489,14 @@
   "msg": "2170 m, -2.7 °C. 6.1 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -2.7
+ },
+ {
+  "t": 1797724825677,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -6.6 °C. 21.4 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -6.6
  }
 ]
