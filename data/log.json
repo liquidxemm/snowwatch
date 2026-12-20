@@ -1,42 +1,6 @@
 [
  {
   "t": 1795348408655,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -7.1 °C. 6.1 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -7.1
- },
- {
-  "t": 1795348408655,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -8.0 °C. 5.3 cm forecast for the next 24 h.",
-  "past24": 1.1,
-  "temp": -8
- },
- {
-  "t": 1795348408655,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "start",
-  "msg": "2300 m, -3.8 °C. 0.9 cm forecast for the next 24 h.",
-  "past24": 1.4,
-  "temp": -3.8
- },
- {
-  "t": 1795348408655,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "start",
-  "msg": "2256 m, -3.7 °C. 1.0 cm forecast for the next 24 h.",
-  "past24": 1.4,
-  "temp": -3.7
- },
- {
-  "t": 1795348408655,
   "id": "cortina-colgallina",
   "name": "Cortina Col Gallina",
   "type": "start",
@@ -4498,5 +4462,41 @@
   "msg": "4.2 cm in the last 24 h.",
   "past24": 4.2,
   "temp": -3.5
+ },
+ {
+  "t": 1797804918391,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -10.7 °C. 3.5 cm forecast for the next 24 h.",
+  "past24": 14.8,
+  "temp": -10.7
+ },
+ {
+  "t": 1797804918391,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -11.8 °C. 3.1 cm forecast for the next 24 h.",
+  "past24": 12.5,
+  "temp": -11.8
+ },
+ {
+  "t": 1797804918391,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -6.4 °C. 3.1 cm forecast for the next 24 h.",
+  "past24": 8.9,
+  "temp": -6.4
+ },
+ {
+  "t": 1797804918391,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -3.7 °C. 1.7 cm forecast for the next 24 h.",
+  "past24": 4.8,
+  "temp": -3.7
  }
 ]
