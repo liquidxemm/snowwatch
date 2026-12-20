@@ -1,42 +1,6 @@
 [
  {
   "t": 1795112811874,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "4.8 cm in the last 24 h.",
-  "past24": 4.8,
-  "temp": -10.2
- },
- {
-  "t": 1795112811874,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "6.3 cm in the last 24 h.",
-  "past24": 6.3,
-  "temp": -10
- },
- {
-  "t": 1795112811874,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "5.9 cm in the last 24 h.",
-  "past24": 5.9,
-  "temp": -8.4
- },
- {
-  "t": 1795112811874,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "5.1 cm in the last 24 h.",
-  "past24": 5.1,
-  "temp": -10.3
- },
- {
-  "t": 1795112811874,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "stop",
@@ -4498,5 +4462,41 @@
   "msg": "2070 m, -1.8 °C. 3.5 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -1.8
+ },
+ {
+  "t": 1797735629283,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 1.5
+ },
+ {
+  "t": 1797735629283,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "0.1 cm in the last 24 h.",
+  "past24": 0.1,
+  "temp": -1.5
+ },
+ {
+  "t": 1797735629283,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "0.1 cm in the last 24 h.",
+  "past24": 0.1,
+  "temp": 0.6
+ },
+ {
+  "t": 1797735629283,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 1.1
  }
 ]
