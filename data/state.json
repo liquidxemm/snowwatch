@@ -120,8 +120,8 @@
   "soonAt": 1797778840323
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1797786000000,
+  "status": "snow",
+  "lastSnowAt": 1797807600000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
@@ -135,8 +135,8 @@
   "soonAt": 0
  },
  "soelden-hochsoelden": {
-  "status": "dry",
-  "lastSnowAt": 1797796800000,
+  "status": "snow",
+  "lastSnowAt": 1797807600000,
   "soonAt": 0
  }
 }
