@@ -1,105 +1,6 @@
 [
  {
   "t": 1795286222248,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "10.4 cm in the last 24 h.",
-  "past24": 10.4,
-  "temp": -3.5
- },
- {
-  "t": 1795286222248,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "3.4 cm in the last 24 h.",
-  "past24": 3.4,
-  "temp": -11.2
- },
- {
-  "t": 1795286222248,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "3.4 cm in the last 24 h.",
-  "past24": 3.4,
-  "temp": -11.9
- },
- {
-  "t": 1795286222248,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "1.5 cm in the last 24 h.",
-  "past24": 1.5,
-  "temp": -10.9
- },
- {
-  "t": 1795286222248,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "3.1 cm in the last 24 h.",
-  "past24": 3.1,
-  "temp": -13
- },
- {
-  "t": 1795286222248,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "3.5 cm in the last 24 h.",
-  "past24": 3.5,
-  "temp": -11.2
- },
- {
-  "t": 1795286222248,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "1.3 cm in the last 24 h.",
-  "past24": 1.3,
-  "temp": -10.8
- },
- {
-  "t": 1795286222248,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "4.8 cm in the last 24 h.",
-  "past24": 4.8,
-  "temp": -8.7
- },
- {
-  "t": 1795286222248,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "4.0 cm in the last 24 h.",
-  "past24": 4,
-  "temp": -11.3
- },
- {
-  "t": 1795286222248,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "3.9 cm in the last 24 h.",
-  "past24": 3.9,
-  "temp": -12.9
- },
- {
-  "t": 1795286222248,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "2.0 cm in the last 24 h.",
-  "past24": 2,
-  "temp": -10.2
- },
- {
-  "t": 1795286222248,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
   "type": "stop",
@@ -4498,5 +4399,104 @@
   "msg": "4.8 cm in the last 24 h.",
   "past24": 4.8,
   "temp": -2.3
+ },
+ {
+  "t": 1797796818003,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "8.1 cm in the last 24 h.",
+  "past24": 8.1,
+  "temp": -5.4
+ },
+ {
+  "t": 1797796818003,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "7.9 cm in the last 24 h.",
+  "past24": 7.9,
+  "temp": -3.4
+ },
+ {
+  "t": 1797796818003,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "stop",
+  "msg": "19.1 cm in the last 24 h.",
+  "past24": 19.1,
+  "temp": -9.7
+ },
+ {
+  "t": 1797796818003,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "18.0 cm in the last 24 h.",
+  "past24": 18,
+  "temp": -9.8
+ },
+ {
+  "t": 1797796818003,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "stop",
+  "msg": "25.8 cm in the last 24 h.",
+  "past24": 25.8,
+  "temp": -3.4
+ },
+ {
+  "t": 1797796818003,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "26.0 cm in the last 24 h.",
+  "past24": 26,
+  "temp": -3
+ },
+ {
+  "t": 1797796818003,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "25.3 cm in the last 24 h.",
+  "past24": 25.3,
+  "temp": -2.4
+ },
+ {
+  "t": 1797796818003,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "29.4 cm in the last 24 h.",
+  "past24": 29.4,
+  "temp": -1.3
+ },
+ {
+  "t": 1797796818003,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "stop",
+  "msg": "26.7 cm in the last 24 h.",
+  "past24": 26.7,
+  "temp": -1.9
+ },
+ {
+  "t": 1797796818003,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "7.8 cm in the last 24 h.",
+  "past24": 7.8,
+  "temp": -3.4
+ },
+ {
+  "t": 1797796818003,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "9.4 cm in the last 24 h.",
+  "past24": 9.4,
+  "temp": -4.4
  }
 ]

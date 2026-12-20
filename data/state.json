@@ -1,32 +1,32 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1797793200000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1797793200000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1797793200000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 1797567337691
  },
  "ruefikopf": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 0
  },
  "lech": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 1792592666293
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1797793200000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
@@ -36,7 +36,7 @@
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1797793200000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 1797163224886
  },
  "adlersruhe": {
@@ -45,7 +45,7 @@
   "soonAt": 1792948116369
  },
  "becherhaus": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 1797703233718
  },
@@ -56,11 +56,11 @@
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1797793200000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 0
  },
@@ -76,41 +76,41 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797793200000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 1797703233718
  },
  "cortina-5torri": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 1797699620785
  },
  "cortina-colgallina": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 0
  },
  "cortina-faloria": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 1797703233718
  },
  "cortina-ducadaosta": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 0
  },
  "lech-kriegerhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797789600000,
   "soonAt": 0
  },
@@ -136,7 +136,7 @@
  },
  "soelden-hochsoelden": {
   "status": "snow",
-  "lastSnowAt": 1797789600000,
+  "lastSnowAt": 1797796800000,
   "soonAt": 0
  }
 }
