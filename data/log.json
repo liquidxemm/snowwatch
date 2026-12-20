@@ -1,14 +1,5 @@
 [
  {
-  "t": 1795112811874,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "7.5 cm in the last 24 h.",
-  "past24": 7.5,
-  "temp": -1.7
- },
- {
   "t": 1795135630711,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
@@ -4498,5 +4489,14 @@
   "msg": "0.2 cm in the last 24 h.",
   "past24": 0.2,
   "temp": -4.7
+ },
+ {
+  "t": 1797740115201,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "soon",
+  "msg": "0.7 cm forecast within 3 h at 3029 m (-5.2 °C now).",
+  "past24": 0.2,
+  "temp": -5.2
  }
 ]
