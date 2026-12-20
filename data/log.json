@@ -1,15 +1,6 @@
 [
  {
   "t": 1795135630711,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "5.7 cm in the last 24 h.",
-  "past24": 5.7,
-  "temp": -10.9
- },
- {
-  "t": 1795135630711,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3029 m, -5.4 °C. 21.8 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -5.4
+ },
+ {
+  "t": 1797746430319,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 1
  }
 ]
