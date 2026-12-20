@@ -6,12 +6,12 @@
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1797796800000,
+  "lastSnowAt": 1797800400000,
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1797796800000,
+  "lastSnowAt": 1797800400000,
   "soonAt": 1797567337691
  },
  "ruefikopf": {
@@ -30,7 +30,7 @@
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797793200000,
   "soonAt": 1797703233718
  },
@@ -40,7 +40,7 @@
   "soonAt": 1797163224886
  },
  "adlersruhe": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797793200000,
   "soonAt": 1792948116369
  },
@@ -50,7 +50,7 @@
   "soonAt": 1797703233718
  },
  "sonnblick": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797793200000,
   "soonAt": 1797163224886
  },
@@ -65,18 +65,18 @@
   "soonAt": 0
  },
  "pitztal-gletscher": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797793200000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797793200000,
   "soonAt": 1797740115201
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1797796800000,
+  "lastSnowAt": 1797800400000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
@@ -111,7 +111,7 @@
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1797796800000,
+  "lastSnowAt": 1797800400000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
@@ -125,7 +125,7 @@
   "soonAt": 0
  },
  "soelden-rettenbach": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797793200000,
   "soonAt": 0
  },
