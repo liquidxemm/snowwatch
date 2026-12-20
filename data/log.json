@@ -1,15 +1,6 @@
 [
  {
   "t": 1795135630711,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -9.7 °C. 1.5 cm forecast for the next 24 h.",
-  "past24": 4.5,
-  "temp": -9.7
- },
- {
-  "t": 1795135630711,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": 1
+ },
+ {
+  "t": 1797749116240,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -0.3 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.3
  }
 ]
