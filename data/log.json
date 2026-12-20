@@ -1,23 +1,5 @@
 [
  {
-  "t": 1795232642738,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -10.0 °C. 3.2 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -10
- },
- {
-  "t": 1795232642738,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -9.4 °C. 3.9 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -9.4
- },
- {
   "t": 1795261777167,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4480,23 @@
   "msg": "1930 m, 0.0 °C. 2.0 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": 0
+ },
+ {
+  "t": 1797790532676,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -12.1 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 5.3,
+  "temp": -12.1
+ },
+ {
+  "t": 1797790532676,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -2.0 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2
  }
 ]

@@ -1,7 +1,7 @@
 {
  "saasfee-mittelallalin": {
-  "status": "dry",
-  "lastSnowAt": 1797760800000,
+  "status": "snow",
+  "lastSnowAt": 1797789600000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
@@ -10,8 +10,8 @@
   "soonAt": 1797530431318
  },
  "saasfee-dorf": {
-  "status": "dry",
-  "lastSnowAt": 1797760800000,
+  "status": "snow",
+  "lastSnowAt": 1797789600000,
   "soonAt": 1797567337691
  },
  "ruefikopf": {
