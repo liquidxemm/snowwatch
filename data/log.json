@@ -1,15 +1,6 @@
 [
  {
   "t": 1795135630711,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -10.2 °C. 1.8 cm forecast for the next 24 h.",
-  "past24": 7.2,
-  "temp": -10.2
- },
- {
-  "t": 1795135630711,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.7 cm forecast within 3 h at 3029 m (-5.2 °C now).",
   "past24": 0.2,
   "temp": -5.2
+ },
+ {
+  "t": 1797742821765,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -5.4 °C. 21.8 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -5.4
  }
 ]
