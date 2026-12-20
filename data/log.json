@@ -1,14 +1,5 @@
 [
  {
-  "t": 1795193575666,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "3.1 cm in the last 24 h.",
-  "past24": 3.1,
-  "temp": -8.3
- },
- {
   "t": 1795215350073,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4498,5 +4489,14 @@
   "msg": "0.1 cm in the last 24 h.",
   "past24": 0.1,
   "temp": 0.4
+ },
+ {
+  "t": 1797758125464,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, 0.5 °C. 0.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 0.5
  }
 ]
