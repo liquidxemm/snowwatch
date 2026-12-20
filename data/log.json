@@ -1,14 +1,5 @@
 [
  {
-  "t": 1795286222248,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "13.7 cm in the last 24 h.",
-  "past24": 13.7,
-  "temp": -9.2
- },
- {
   "t": 1795318206583,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4489,14 @@
   "msg": "9.4 cm in the last 24 h.",
   "past24": 9.4,
   "temp": -4.4
+ },
+ {
+  "t": 1797797720966,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -4.3 °C. 5.3 cm forecast for the next 24 h.",
+  "past24": 9.4,
+  "temp": -4.3
  }
 ]
