@@ -15,13 +15,13 @@
   "soonAt": 1797567337691
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1797789600000,
+  "status": "snow",
+  "lastSnowAt": 1797807600000,
   "soonAt": 1797807620778
  },
  "lech": {
-  "status": "dry",
-  "lastSnowAt": 1797789600000,
+  "status": "snow",
+  "lastSnowAt": 1797807600000,
   "soonAt": 1797807620778
  },
  "hintertux-gefrorenewand": {
@@ -55,8 +55,8 @@
   "soonAt": 1797163224886
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1797796800000,
+  "status": "snow",
+  "lastSnowAt": 1797807600000,
   "soonAt": 0
  },
  "stubai-gletscher": {
@@ -105,8 +105,8 @@
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1797789600000,
+  "status": "snow",
+  "lastSnowAt": 1797807600000,
   "soonAt": 1797807620778
  },
  "lech-kriegerhorn": {

@@ -1,41 +1,5 @@
 [
  {
-  "t": 1795373834347,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "2.6 cm in the last 24 h.",
-  "past24": 2.6,
-  "temp": -1.7
- },
- {
-  "t": 1795373834347,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "2.7 cm in the last 24 h.",
-  "past24": 2.7,
-  "temp": -3.4
- },
- {
-  "t": 1795373834347,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "1.9 cm in the last 24 h.",
-  "past24": 1.9,
-  "temp": -1.4
- },
- {
-  "t": 1795373834347,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "2.8 cm in the last 24 h.",
-  "past24": 2.8,
-  "temp": -1.4
- },
- {
   "t": 1795462143634,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4496,6 +4460,42 @@
   "name": "Hotel Mohnenfluh",
   "type": "soon",
   "msg": "0.8 cm forecast within 3 h at 1750 m (-2.7 °C now).",
+  "past24": 7.8,
+  "temp": -2.7
+ },
+ {
+  "t": 1797808523593,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -5.1 °C. 5.5 cm forecast for the next 24 h.",
+  "past24": 8.1,
+  "temp": -5.1
+ },
+ {
+  "t": 1797808523593,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, -3.7 °C. 4.5 cm forecast for the next 24 h.",
+  "past24": 7.9,
+  "temp": -3.7
+ },
+ {
+  "t": 1797808523593,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -8.5 °C. 5.8 cm forecast for the next 24 h.",
+  "past24": 5.3,
+  "temp": -8.5
+ },
+ {
+  "t": 1797808523593,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, -2.7 °C. 4.6 cm forecast for the next 24 h.",
   "past24": 7.8,
   "temp": -2.7
  }
