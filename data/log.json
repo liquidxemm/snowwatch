@@ -1,15 +1,6 @@
 [
  {
   "t": 1795112811874,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "6.7 cm in the last 24 h.",
-  "past24": 6.7,
-  "temp": -10.1
- },
- {
-  "t": 1795112811874,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2060 m, 0.2 °C. 5.7 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": 0.2
+ },
+ {
+  "t": 1797728433049,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -1.8 °C. 3.5 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -1.8
  }
 ]
