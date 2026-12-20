@@ -1,15 +1,6 @@
 [
  {
   "t": 1795112811874,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "7.1 cm in the last 24 h.",
-  "past24": 7.1,
-  "temp": -1.8
- },
- {
-  "t": 1795112811874,
   "id": "cortina-ducadaosta",
   "name": "Cortina Duca d'Aosta",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1750 m, 1.0 °C. 5.9 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": 1
+ },
+ {
+  "t": 1797739230460,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "0.2 cm in the last 24 h.",
+  "past24": 0.2,
+  "temp": -4.7
  }
 ]
