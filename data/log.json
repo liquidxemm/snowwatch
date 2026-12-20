@@ -1,15 +1,6 @@
 [
  {
   "t": 1795232642738,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -12.4 °C. 3.5 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -12.4
- },
- {
-  "t": 1795232642738,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "0.9 cm forecast within 3 h at 1930 m (0.1 °C now).",
   "past24": 0.1,
   "temp": 0.1
+ },
+ {
+  "t": 1797779732655,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, 0.0 °C. 2.0 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": 0
  }
 ]
