@@ -1,15 +1,6 @@
 [
  {
   "t": 1795232642738,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -10.5 °C. 2.9 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -10.5
- },
- {
-  "t": 1795232642738,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": 1.7
+ },
+ {
+  "t": 1797778840323,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "soon",
+  "msg": "0.9 cm forecast within 3 h at 1930 m (0.1 °C now).",
+  "past24": 0.1,
+  "temp": 0.1
  }
 ]
