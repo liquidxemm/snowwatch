@@ -1,15 +1,6 @@
 [
  {
   "t": 1795588810786,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "start",
-  "msg": "2169 m, -5.3 °C. 11.1 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -5.3
- },
- {
-  "t": 1795588810786,
   "id": "cortina-faloria",
   "name": "Cortina Faloria",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3466 m, -14.4 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 1.4,
   "temp": -14.4
+ },
+ {
+  "t": 1797865234904,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "3.2 cm in the last 24 h.",
+  "past24": 3.2,
+  "temp": -4
  }
 ]
