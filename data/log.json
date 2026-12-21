@@ -1,42 +1,6 @@
 [
  {
   "t": 1795462143634,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "1.1 cm in the last 24 h.",
-  "past24": 1.1,
-  "temp": -15.6
- },
- {
-  "t": 1795462143634,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "2.0 cm in the last 24 h.",
-  "past24": 2,
-  "temp": -13.4
- },
- {
-  "t": 1795462143634,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "2.2 cm in the last 24 h.",
-  "past24": 2.2,
-  "temp": -14.7
- },
- {
-  "t": 1795462143634,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "2.8 cm in the last 24 h.",
-  "past24": 2.8,
-  "temp": -16.2
- },
- {
-  "t": 1795462143634,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "stop",
@@ -4498,5 +4462,41 @@
   "msg": "4.1 cm in the last 24 h.",
   "past24": 4.1,
   "temp": -4.1
+ },
+ {
+  "t": 1797822044927,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "stop",
+  "msg": "23.8 cm in the last 24 h.",
+  "past24": 23.8,
+  "temp": -5.2
+ },
+ {
+  "t": 1797822044927,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "24.0 cm in the last 24 h.",
+  "past24": 24,
+  "temp": -5
+ },
+ {
+  "t": 1797822044927,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "23.1 cm in the last 24 h.",
+  "past24": 23.1,
+  "temp": -4.2
+ },
+ {
+  "t": 1797822044927,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "4.6 cm in the last 24 h.",
+  "past24": 4.6,
+  "temp": -4.4
  }
 ]
