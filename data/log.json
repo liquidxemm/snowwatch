@@ -1,23 +1,5 @@
 [
  {
-  "t": 1795462143634,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "1.8 cm in the last 24 h.",
-  "past24": 1.8,
-  "temp": -15.5
- },
- {
-  "t": 1795494198008,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -7.6 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 1.8,
-  "temp": -7.6
- },
- {
   "t": 1795494198008,
   "id": "lech",
   "name": "Lech am Arlberg",
@@ -4498,5 +4480,23 @@
   "msg": "4.6 cm in the last 24 h.",
   "past24": 4.6,
   "temp": -4.4
+ },
+ {
+  "t": 1797825624785,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "9.0 cm in the last 24 h.",
+  "past24": 9,
+  "temp": -14.6
+ },
+ {
+  "t": 1797825624785,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "stop",
+  "msg": "24.2 cm in the last 24 h.",
+  "past24": 24.2,
+  "temp": -3.4
  }
 ]
