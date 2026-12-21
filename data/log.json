@@ -1,15 +1,6 @@
 [
  {
   "t": 1795628259000,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -6.5
- },
- {
-  "t": 1795628259000,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -4.6 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 1.8,
   "temp": -4.6
+ },
+ {
+  "t": 1797876930523,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -5.3 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 1.1,
+  "temp": -5.3
  }
 ]
