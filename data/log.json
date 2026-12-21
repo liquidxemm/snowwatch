@@ -1,15 +1,6 @@
 [
  {
   "t": 1795685374590,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -8.9 °C. 4.6 cm forecast for the next 24 h.",
-  "past24": 9.1,
-  "temp": -8.9
- },
- {
-  "t": 1795685374590,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2103 m, -4.0 °C. 0.1 cm forecast for the next 24 h.",
   "past24": 4,
   "temp": -4
+ },
+ {
+  "t": 1797886816953,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "stop",
+  "msg": "2.8 cm in the last 24 h.",
+  "past24": 2.8,
+  "temp": -12.9
  }
 ]
