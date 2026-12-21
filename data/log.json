@@ -1,24 +1,6 @@
 [
  {
   "t": 1795588810786,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -9.4 °C. 3.8 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -9.4
- },
- {
-  "t": 1795588810786,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -10.6 °C. 2.9 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -10.6
- },
- {
-  "t": 1795588810786,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "0.6 cm forecast within 3 h at 3106 m (-9.6 °C now).",
   "past24": 19.9,
   "temp": -9.6
+ },
+ {
+  "t": 1797851728046,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -10.0 °C. 1.1 cm forecast for the next 24 h.",
+  "past24": 23.1,
+  "temp": -10
+ },
+ {
+  "t": 1797851728046,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -9.5 °C. 1.6 cm forecast for the next 24 h.",
+  "past24": 19.9,
+  "temp": -9.5
  }
 ]
