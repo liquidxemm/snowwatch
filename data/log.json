@@ -1,14 +1,5 @@
 [
  {
-  "t": 1795588810786,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -4.5 °C. 10.9 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -4.5
- },
- {
   "t": 1795628259000,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4489,14 @@
   "msg": "1.3 cm in the last 24 h.",
   "past24": 1.3,
   "temp": -14.8
+ },
+ {
+  "t": 1797872427388,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "3.8 cm in the last 24 h.",
+  "past24": 3.8,
+  "temp": -3
  }
 ]
