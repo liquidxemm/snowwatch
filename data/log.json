@@ -1,32 +1,5 @@
 [
  {
-  "t": 1795628259000,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -7.4
- },
- {
-  "t": 1795628259000,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -8.6
- },
- {
-  "t": 1795685374590,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, -1.5 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0.4,
-  "temp": -1.5
- },
- {
   "t": 1795685374590,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4471,32 @@
   "msg": "2170 m, -5.3 °C. 0.1 cm forecast for the next 24 h.",
   "past24": 1.1,
   "temp": -5.3
+ },
+ {
+  "t": 1797883229802,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -13.5
+ },
+ {
+  "t": 1797883229802,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "4.3 cm in the last 24 h.",
+  "past24": 4.3,
+  "temp": -5.4
+ },
+ {
+  "t": 1797883229802,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "4.0 cm in the last 24 h.",
+  "past24": 4,
+  "temp": -4
  }
 ]
