@@ -30,8 +30,8 @@
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
-  "status": "dry",
-  "lastSnowAt": 1797879600000,
+  "status": "snow",
+  "lastSnowAt": 1797886800000,
   "soonAt": 1797703233718
  },
  "gletscher-schareck": {
@@ -126,7 +126,7 @@
  },
  "soelden-rettenbach": {
   "status": "snow",
-  "lastSnowAt": 1797883200000,
+  "lastSnowAt": 1797886800000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
@@ -136,7 +136,7 @@
  },
  "soelden-hochsoelden": {
   "status": "snow",
-  "lastSnowAt": 1797883200000,
+  "lastSnowAt": 1797886800000,
   "soonAt": 0
  }
 }

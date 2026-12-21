@@ -1,15 +1,6 @@
 [
  {
   "t": 1795685374590,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -8.9 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 7.8,
-  "temp": -8.9
- },
- {
-  "t": 1795685374590,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2.8 cm in the last 24 h.",
   "past24": 2.8,
   "temp": -12.9
+ },
+ {
+  "t": 1797887719430,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -13.1 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 3,
+  "temp": -13.1
  }
 ]
