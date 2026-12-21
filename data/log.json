@@ -1,15 +1,6 @@
 [
  {
   "t": 1795462143634,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -0.9
- },
- {
-  "t": 1795462143634,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -3.6 °C. 2.7 cm forecast for the next 24 h.",
   "past24": 4.2,
   "temp": -3.6
+ },
+ {
+  "t": 1797814578929,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -14.0 °C. 0.5 cm forecast for the next 24 h.",
+  "past24": 11.3,
+  "temp": -14
  }
 ]
