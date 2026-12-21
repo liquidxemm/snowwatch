@@ -1,23 +1,5 @@
 [
  {
-  "t": 1795494198008,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -5.9 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 1.8,
-  "temp": -5.9
- },
- {
-  "t": 1795494198008,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "9.9 cm in the last 24 h.",
-  "past24": 9.9,
-  "temp": -11.5
- },
- {
   "t": 1795532694528,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4480,23 @@
   "msg": "24.2 cm in the last 24 h.",
   "past24": 24.2,
   "temp": -3.4
+ },
+ {
+  "t": 1797829230508,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -14.5 °C. 0.1 cm forecast for the next 24 h.",
+  "past24": 8.4,
+  "temp": -14.5
+ },
+ {
+  "t": 1797829230508,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -4.2 °C. 0.3 cm forecast for the next 24 h.",
+  "past24": 4.1,
+  "temp": -4.2
  }
 ]
