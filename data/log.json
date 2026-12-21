@@ -1,24 +1,6 @@
 [
  {
   "t": 1795462143634,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "0.9 cm in the last 24 h.",
-  "past24": 0.9,
-  "temp": -17.9
- },
- {
-  "t": 1795462143634,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "1.7 cm in the last 24 h.",
-  "past24": 1.7,
-  "temp": -14.6
- },
- {
-  "t": 1795462143634,
   "id": "sonnblick",
   "name": "Sonnblick",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "2090 m, -3.2 °C. 0.2 cm forecast for the next 24 h.",
   "past24": 25.5,
   "temp": -3.2
+ },
+ {
+  "t": 1797818420246,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -2.4 °C. 0.3 cm forecast for the next 24 h.",
+  "past24": 0.9,
+  "temp": -2.4
+ },
+ {
+  "t": 1797818420246,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "4.1 cm in the last 24 h.",
+  "past24": 4.1,
+  "temp": -4.1
  }
 ]
