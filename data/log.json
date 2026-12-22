@@ -1,14 +1,5 @@
 [
  {
-  "t": 1795745654973,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "12.0 cm in the last 24 h.",
-  "past24": 12,
-  "temp": -13.7
- },
- {
   "t": 1795769907336,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
@@ -4498,5 +4489,14 @@
   "msg": "3466 m, -14.5 °C. 0.4 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -14.5
+ },
+ {
+  "t": 1797934531227,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -12.0 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 2.6,
+  "temp": -12
  }
 ]
