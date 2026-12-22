@@ -1,41 +1,5 @@
 [
  {
-  "t": 1795720473760,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "9.2 cm in the last 24 h.",
-  "past24": 9.2,
-  "temp": -5.3
- },
- {
-  "t": 1795720473760,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "8.8 cm in the last 24 h.",
-  "past24": 8.8,
-  "temp": -5.9
- },
- {
-  "t": 1795720473760,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "9.6 cm in the last 24 h.",
-  "past24": 9.6,
-  "temp": -3.6
- },
- {
-  "t": 1795720473760,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "9.3 cm in the last 24 h.",
-  "past24": 9.3,
-  "temp": -3.7
- },
- {
   "t": 1795745654973,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4462,41 @@
   "msg": "2103 m, -4.3 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 4.2,
   "temp": -4.3
+ },
+ {
+  "t": 1797901251535,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "stop",
+  "msg": "2.4 cm in the last 24 h.",
+  "past24": 2.4,
+  "temp": -11.7
+ },
+ {
+  "t": 1797901251535,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "stop",
+  "msg": "3.5 cm in the last 24 h.",
+  "past24": 3.5,
+  "temp": -12.3
+ },
+ {
+  "t": 1797901251535,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "4.0 cm in the last 24 h.",
+  "past24": 4,
+  "temp": -12.4
+ },
+ {
+  "t": 1797901251535,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "1.4 cm in the last 24 h.",
+  "past24": 1.4,
+  "temp": -11.2
  }
 ]

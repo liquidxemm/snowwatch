@@ -35,7 +35,7 @@
   "soonAt": 1797703233718
  },
  "gletscher-schareck": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797894000000,
   "soonAt": 1797163224886
  },
@@ -45,7 +45,7 @@
   "soonAt": 1792948116369
  },
  "becherhaus": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797894000000,
   "soonAt": 1797703233718
  },
@@ -60,7 +60,7 @@
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797894000000,
   "soonAt": 0
  },
@@ -70,7 +70,7 @@
   "soonAt": 0
  },
  "kitzsteinhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797894000000,
   "soonAt": 1797740115201
  },
@@ -96,7 +96,7 @@
  },
  "cortina-faloria": {
   "status": "snow",
-  "lastSnowAt": 1797897600000,
+  "lastSnowAt": 1797901200000,
   "soonAt": 1797703233718
  },
  "cortina-ducadaosta": {
