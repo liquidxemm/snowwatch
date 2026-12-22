@@ -1,41 +1,5 @@
 [
  {
-  "t": 1795769907336,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "2.6 cm in the last 24 h.",
-  "past24": 2.6,
-  "temp": -12.9
- },
- {
-  "t": 1795989163438,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -7.3 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.3
- },
- {
-  "t": 1795989163438,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -7.1 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.1
- },
- {
-  "t": 1795989163438,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -8.6 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.6
- },
- {
   "t": 1796007945387,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4462,41 @@
   "msg": "2.4 cm in the last 24 h.",
   "past24": 2.4,
   "temp": -11.5
+ },
+ {
+  "t": 1797966036654,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -7.0 °C. 0.7 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -7
+ },
+ {
+  "t": 1797966036654,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, -4.8 °C. 0.7 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -4.8
+ },
+ {
+  "t": 1797966036654,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, -3.1 °C. 0.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.1
+ },
+ {
+  "t": 1797966036654,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -4.9 °C. 1.5 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -4.9
  }
 ]
