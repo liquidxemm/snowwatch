@@ -1,15 +1,6 @@
 [
  {
   "t": 1795769907336,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "2.3 cm in the last 24 h.",
-  "past24": 2.3,
-  "temp": -13.4
- },
- {
-  "t": 1795769907336,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.3 cm in the last 24 h.",
   "past24": 0.3,
   "temp": -12.9
+ },
+ {
+  "t": 1797944419998,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "2.4 cm in the last 24 h.",
+  "past24": 2.4,
+  "temp": -11.5
  }
 ]
