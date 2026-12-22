@@ -26,7 +26,7 @@
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1797894000000,
+  "lastSnowAt": 1797897600000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
@@ -50,12 +50,12 @@
   "soonAt": 1797703233718
  },
  "sonnblick": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797890400000,
   "soonAt": 1797850844382
  },
  "zugspitze": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797890400000,
   "soonAt": 0
  },
@@ -80,28 +80,28 @@
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797890400000,
   "soonAt": 1797703233718
  },
  "cortina-5torri": {
   "status": "snow",
-  "lastSnowAt": 1797890400000,
+  "lastSnowAt": 1797897600000,
   "soonAt": 1797840024894
  },
  "cortina-colgallina": {
   "status": "snow",
-  "lastSnowAt": 1797894000000,
+  "lastSnowAt": 1797897600000,
   "soonAt": 1797840024894
  },
  "cortina-faloria": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1797890400000,
   "soonAt": 1797703233718
  },
  "cortina-ducadaosta": {
   "status": "snow",
-  "lastSnowAt": 1797894000000,
+  "lastSnowAt": 1797897600000,
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
