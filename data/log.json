@@ -1,15 +1,6 @@
 [
  {
   "t": 1796007945387,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -8.7
- },
- {
-  "t": 1796007945387,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2060 m, -4.9 °C. 1.5 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -4.9
+ },
+ {
+  "t": 1797974132069,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -10.9 °C. 0.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.9
  }
 ]
