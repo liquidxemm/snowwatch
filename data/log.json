@@ -1,15 +1,6 @@
 [
  {
   "t": 1795745654973,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "12.5 cm in the last 24 h.",
-  "past24": 12.5,
-  "temp": -13.7
- },
- {
-  "t": 1795745654973,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "stop",
@@ -4497,6 +4488,15 @@
   "type": "stop",
   "msg": "5.0 cm in the last 24 h.",
   "past24": 5,
+  "temp": -4.7
+ },
+ {
+  "t": 1797915622452,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "4.1 cm in the last 24 h.",
+  "past24": 4.1,
   "temp": -4.7
  }
 ]
