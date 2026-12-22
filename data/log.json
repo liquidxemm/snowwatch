@@ -1,15 +1,6 @@
 [
  {
   "t": 1795745654973,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "14.1 cm in the last 24 h.",
-  "past24": 14.1,
-  "temp": -11.8
- },
- {
-  "t": 1795745654973,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "4.1 cm in the last 24 h.",
   "past24": 4.1,
   "temp": -4.7
+ },
+ {
+  "t": 1797920127584,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -14.5 °C. 0.4 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -14.5
  }
 ]
