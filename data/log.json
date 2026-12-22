@@ -1,15 +1,6 @@
 [
  {
   "t": 1795769907336,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "6.9 cm in the last 24 h.",
-  "past24": 6.9,
-  "temp": -12.3
- },
- {
-  "t": 1795769907336,
   "id": "adlersruhe",
   "name": "Adlersruhe",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3106 m, -12.0 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 2.6,
   "temp": -12
+ },
+ {
+  "t": 1797940827199,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "0.3 cm in the last 24 h.",
+  "past24": 0.3,
+  "temp": -12.9
  }
 ]
