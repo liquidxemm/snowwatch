@@ -1,15 +1,6 @@
 [
  {
   "t": 1796098413755,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "1.1 cm in the last 24 h.",
-  "past24": 1.1,
-  "temp": -8.4
- },
- {
-  "t": 1796098413755,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2170 m, -4.8 °C. 8.9 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -4.8
+ },
+ {
+  "t": 1798045225741,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -11.9 °C. 17.1 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -11.9
  }
 ]

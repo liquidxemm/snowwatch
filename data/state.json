@@ -16,7 +16,7 @@
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798041600000,
+  "lastSnowAt": 1798045200000,
   "soonAt": 1797807620778
  },
  "lech": {
@@ -41,7 +41,7 @@
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1798041600000,
+  "lastSnowAt": 1798045200000,
   "soonAt": 1792948116369
  },
  "becherhaus": {
@@ -51,17 +51,17 @@
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1798041600000,
+  "lastSnowAt": 1798045200000,
   "soonAt": 1797850844382
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1798041600000,
+  "lastSnowAt": 1798045200000,
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1797894000000,
+  "status": "snow",
+  "lastSnowAt": 1798045200000,
   "soonAt": 0
  },
  "pitztal-gletscher": {
@@ -71,7 +71,7 @@
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1798041600000,
+  "lastSnowAt": 1798045200000,
   "soonAt": 1797740115201
  },
  "jungfraujoch": {
@@ -106,12 +106,12 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798041600000,
+  "lastSnowAt": 1798045200000,
   "soonAt": 1797807620778
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798041600000,
+  "lastSnowAt": 1798045200000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
