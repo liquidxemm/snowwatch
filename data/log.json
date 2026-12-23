@@ -1,24 +1,6 @@
 [
  {
   "t": 1796045556828,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -3.3
- },
- {
-  "t": 1796045556828,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "0.5 cm in the last 24 h.",
-  "past24": 0.5,
-  "temp": -1.5
- },
- {
-  "t": 1796045556828,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": -8
+ },
+ {
+  "t": 1798027218303,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "start",
+  "msg": "3250 m, -11.8 °C. 10.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -11.8
+ },
+ {
+  "t": 1798027218303,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -11.7
  }
 ]
