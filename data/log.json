@@ -1,15 +1,6 @@
 [
  {
   "t": 1796007945387,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -8.0 °C. 0.2 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8
- },
- {
-  "t": 1796007945387,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3210 m, -13.3 °C. 7.0 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -13.3
+ },
+ {
+  "t": 1798016425149,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "start",
+  "msg": "3250 m, -12.5 °C. 10.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -12.5
  }
 ]
