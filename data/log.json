@@ -1,42 +1,6 @@
 [
  {
   "t": 1796746210783,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -10.1 °C. 3.9 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -10.1
- },
- {
-  "t": 1796746210783,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -10.9 °C. 3.8 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -10.9
- },
- {
-  "t": 1796746210783,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -10.5 °C. 3.2 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -10.5
- },
- {
-  "t": 1796746210783,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "start",
-  "msg": "2060 m, -3.1 °C. 2.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.1
- },
- {
-  "t": 1796746210783,
   "id": "soelden-tiefenbachkogl",
   "name": "Sölden Tiefenbachkogl",
   "type": "first",
@@ -4498,5 +4462,41 @@
   "msg": "1.4 cm in the last 24 h.",
   "past24": 1.4,
   "temp": -5.7
+ },
+ {
+  "t": 1798056021104,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "stop",
+  "msg": "0.1 cm in the last 24 h.",
+  "past24": 0.1,
+  "temp": -12.8
+ },
+ {
+  "t": 1798056021104,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -12.1
+ },
+ {
+  "t": 1798056021104,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "0.8 cm in the last 24 h.",
+  "past24": 0.8,
+  "temp": -11
+ },
+ {
+  "t": 1798056021104,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -12.2
  }
 ]
