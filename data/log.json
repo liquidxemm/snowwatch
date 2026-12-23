@@ -1,15 +1,6 @@
 [
  {
   "t": 1796045556828,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "0.2 cm in the last 24 h.",
-  "past24": 0.2,
-  "temp": -8
- },
- {
-  "t": 1796045556828,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3454 m, -13.3 °C. 13.7 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -13.3
+ },
+ {
+  "t": 1798034429100,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -11.6 °C. 10.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -11.6
  }
 ]
