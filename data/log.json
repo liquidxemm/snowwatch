@@ -1,15 +1,6 @@
 [
  {
   "t": 1796045556828,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -8.3 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -8.3
- },
- {
-  "t": 1796045556828,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": -11.7
+ },
+ {
+  "t": 1798028117139,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "start",
+  "msg": "3454 m, -13.3 °C. 13.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -13.3
  }
 ]
