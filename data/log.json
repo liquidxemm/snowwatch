@@ -1,15 +1,6 @@
 [
  {
   "t": 1796045556828,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "stop",
-  "msg": "0.5 cm in the last 24 h.",
-  "past24": 0.5,
-  "temp": -0.2
- },
- {
-  "t": 1796045556828,
   "id": "lech-kriegerhorn",
   "name": "Lech Kriegerhorn",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3123 m, -11.8 °C. 10.2 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -11.8
+ },
+ {
+  "t": 1798038023485,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -4.1 °C. 8.8 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -4.1
  }
 ]
