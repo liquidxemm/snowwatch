@@ -115,8 +115,8 @@
   "soonAt": 0
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1797886800000,
+  "status": "snow",
+  "lastSnowAt": 1798038000000,
   "soonAt": 1797778840323
  },
  "soelden-tiefenbachkogl": {
@@ -130,8 +130,8 @@
   "soonAt": 0
  },
  "soelden-gaislachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1797886800000,
+  "status": "snow",
+  "lastSnowAt": 1798038000000,
   "soonAt": 0
  },
  "soelden-hochsoelden": {

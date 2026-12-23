@@ -1,23 +1,5 @@
 [
  {
-  "t": 1796045556828,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "0.7 cm in the last 24 h.",
-  "past24": 0.7,
-  "temp": -1.8
- },
- {
-  "t": 1796098413755,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "1.3 cm in the last 24 h.",
-  "past24": 1.3,
-  "temp": -8
- },
- {
   "t": 1796098413755,
   "id": "becherhaus",
   "name": "Becherhaus",
@@ -4498,5 +4480,23 @@
   "msg": "2070 m, -4.1 °C. 8.8 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -4.1
+ },
+ {
+  "t": 1798038920292,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -4.3 °C. 4.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -4.3
+ },
+ {
+  "t": 1798038920292,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -4.8 °C. 8.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -4.8
  }
 ]
