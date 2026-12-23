@@ -1,15 +1,6 @@
 [
  {
   "t": 1796045556828,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "0.7 cm in the last 24 h.",
-  "past24": 0.7,
-  "temp": -8.2
- },
- {
-  "t": 1796045556828,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3106 m, -11.6 °C. 10.6 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -11.6
+ },
+ {
+  "t": 1798035332482,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -11.8 °C. 10.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -11.8
  }
 ]
