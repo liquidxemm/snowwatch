@@ -1,23 +1,5 @@
 [
  {
-  "t": 1796746210783,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "first",
-  "msg": "It's snowing at 3210 m, -9.8 °C. 3.9 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -9.8
- },
- {
-  "t": 1796746210783,
-  "id": "soelden-rettenbach",
-  "name": "Sölden Rettenbachferner",
-  "type": "first",
-  "msg": "It's snowing at 2685 m, -5.7 °C. 3.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -5.7
- },
- {
   "t": 1796781026439,
   "id": "lech",
   "name": "Lech am Arlberg",
@@ -4498,5 +4480,23 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": -12.2
+ },
+ {
+  "t": 1798063221508,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "stop",
+  "msg": "0.2 cm in the last 24 h.",
+  "past24": 0.2,
+  "temp": -15.4
+ },
+ {
+  "t": 1798063221508,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "0.2 cm in the last 24 h.",
+  "past24": 0.2,
+  "temp": -13.1
  }
 ]
