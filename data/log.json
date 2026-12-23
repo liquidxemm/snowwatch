@@ -1,33 +1,6 @@
 [
  {
   "t": 1796746210783,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -10.4 °C. 2.5 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -10.4
- },
- {
-  "t": 1796746210783,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -9.8 °C. 2.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -9.8
- },
- {
-  "t": 1796746210783,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -12.5 °C. 1.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -12.5
- },
- {
-  "t": 1796746210783,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "start",
@@ -4498,5 +4471,32 @@
   "msg": "0.1 cm in the last 24 h.",
   "past24": 0.1,
   "temp": -4.9
+ },
+ {
+  "t": 1798052425381,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "1.0 cm in the last 24 h.",
+  "past24": 1,
+  "temp": -7.3
+ },
+ {
+  "t": 1798052425381,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "1.0 cm in the last 24 h.",
+  "past24": 1,
+  "temp": -3.8
+ },
+ {
+  "t": 1798052425381,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "1.4 cm in the last 24 h.",
+  "past24": 1.4,
+  "temp": -5.7
  }
 ]
