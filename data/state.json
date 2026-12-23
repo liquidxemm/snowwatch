@@ -21,7 +21,7 @@
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1798016400000,
+  "lastSnowAt": 1798020000000,
   "soonAt": 1797807620778
  },
  "hintertux-gefrorenewand": {
@@ -50,8 +50,8 @@
   "soonAt": 1797703233718
  },
  "sonnblick": {
-  "status": "dry",
-  "lastSnowAt": 1797937200000,
+  "status": "snow",
+  "lastSnowAt": 1798020000000,
   "soonAt": 1797850844382
  },
  "zugspitze": {
@@ -71,7 +71,7 @@
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1798016400000,
+  "lastSnowAt": 1798020000000,
   "soonAt": 1797740115201
  },
  "jungfraujoch": {
@@ -106,12 +106,12 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798016400000,
+  "lastSnowAt": 1798020000000,
   "soonAt": 1797807620778
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798016400000,
+  "lastSnowAt": 1798020000000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
@@ -120,7 +120,7 @@
   "soonAt": 1797778840323
  },
  "soelden-tiefenbachkogl": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798012800000,
   "soonAt": 0
  },

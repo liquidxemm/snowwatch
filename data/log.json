@@ -1,24 +1,6 @@
 [
  {
   "t": 1796007945387,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -8.1 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.1
- },
- {
-  "t": 1796007945387,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -9.8 °C. 0.5 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -9.8
- },
- {
-  "t": 1796007945387,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "first",
@@ -4496,6 +4478,24 @@
   "name": "Gletscher - Schareck",
   "type": "start",
   "msg": "3123 m, -12.7 °C. 6.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -12.7
+ },
+ {
+  "t": 1798020014899,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -12.5 °C. 8.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -12.5
+ },
+ {
+  "t": 1798020014899,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": -12.7
  }
