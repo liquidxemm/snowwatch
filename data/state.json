@@ -16,12 +16,12 @@
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798005600000,
+  "lastSnowAt": 1798009200000,
   "soonAt": 1797807620778
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1798005600000,
+  "lastSnowAt": 1798009200000,
   "soonAt": 1797807620778
  },
  "hintertux-gefrorenewand": {
@@ -56,7 +56,7 @@
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1798005600000,
+  "lastSnowAt": 1798009200000,
   "soonAt": 0
  },
  "stubai-gletscher": {
@@ -70,8 +70,8 @@
   "soonAt": 0
  },
  "kitzsteinhorn": {
-  "status": "dry",
-  "lastSnowAt": 1797894000000,
+  "status": "snow",
+  "lastSnowAt": 1798009200000,
   "soonAt": 1797740115201
  },
  "jungfraujoch": {
@@ -106,12 +106,12 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798005600000,
+  "lastSnowAt": 1798009200000,
   "soonAt": 1797807620778
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798005600000,
+  "lastSnowAt": 1798009200000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
@@ -125,8 +125,8 @@
   "soonAt": 0
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1797886800000,
+  "status": "snow",
+  "lastSnowAt": 1798009200000,
   "soonAt": 0
  },
  "soelden-gaislachkogl": {

@@ -1,24 +1,6 @@
 [
  {
   "t": 1796007945387,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -4.5 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -4.5
- },
- {
-  "t": 1796007945387,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -2.6 °C. 0.5 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -2.6
- },
- {
-  "t": 1796007945387,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "2962 m, -10.9 °C. 0.9 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -10.9
+ },
+ {
+  "t": 1798009216462,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -13.5 °C. 5.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -13.5
+ },
+ {
+  "t": 1798009216462,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -9.6 °C. 6.2 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -9.6
  }
 ]
