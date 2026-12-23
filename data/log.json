@@ -1,15 +1,6 @@
 [
  {
   "t": 1796007945387,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -7.6 °C. 1.8 cm forecast for the next 24 h.",
-  "past24": 0.3,
-  "temp": -7.6
- },
- {
-  "t": 1796007945387,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3250 m, -12.5 °C. 10.9 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -12.5
+ },
+ {
+  "t": 1798017336513,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -12.7 °C. 6.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -12.7
  }
 ]
