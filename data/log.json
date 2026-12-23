@@ -1,15 +1,6 @@
 [
  {
   "t": 1796781026439,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "0.2 cm in the last 24 h.",
-  "past24": 0.2,
-  "temp": -2.8
- },
- {
-  "t": 1796781026439,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "0.2 cm in the last 24 h.",
   "past24": 0.2,
   "temp": -13.1
+ },
+ {
+  "t": 1798066829785,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "0.8 cm in the last 24 h.",
+  "past24": 0.8,
+  "temp": -12.2
  }
 ]
