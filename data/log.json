@@ -1,15 +1,6 @@
 [
  {
   "t": 1796007945387,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -8.5 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.5
- },
- {
-  "t": 1796007945387,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2685 m, -9.6 °C. 6.2 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -9.6
+ },
+ {
+  "t": 1798013719715,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -13.3 °C. 7.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -13.3
  }
 ]
