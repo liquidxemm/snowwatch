@@ -1,14 +1,5 @@
 [
  {
-  "t": 1796984117954,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "start",
-  "msg": "2169 m, -4.1 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 1.4,
-  "temp": -4.1
- },
- {
   "t": 1796997619044,
   "id": "cortina-faloria",
   "name": "Cortina Faloria",
@@ -4498,5 +4489,14 @@
   "msg": "3466 m, -10.0 °C. 10.0 cm forecast for the next 24 h.",
   "past24": 0.4,
   "temp": -10
+ },
+ {
+  "t": 1798131631511,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -10.2
  }
 ]
