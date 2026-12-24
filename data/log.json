@@ -1,15 +1,6 @@
 [
  {
   "t": 1796997619044,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -4.1
- },
- {
-  "t": 1796997619044,
   "id": "cortina-ducadaosta",
   "name": "Cortina Duca d'Aosta",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.4 cm in the last 24 h.",
   "past24": 0.4,
   "temp": -10.2
+ },
+ {
+  "t": 1798139723623,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -10.1 °C. 11.2 cm forecast for the next 24 h.",
+  "past24": 0.4,
+  "temp": -10.1
  }
 ]
