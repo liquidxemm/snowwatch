@@ -1,23 +1,5 @@
 [
  {
-  "t": 1796781026439,
-  "id": "soelden-gaislachkogl",
-  "name": "Sölden Gaislachkogl Mitte",
-  "type": "first",
-  "msg": "It's snowing at 2170 m, -3.6 °C. 9.5 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.6
- },
- {
-  "t": 1796825295664,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -8.7 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.7
- },
- {
   "t": 1796825295664,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4480,23 @@
   "msg": "3210 m, -11.7 °C. 26.0 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -11.7
+ },
+ {
+  "t": 1798074020671,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "soon",
+  "msg": "0.5 cm forecast within 3 h at 3210 m (-10.9 °C now).",
+  "past24": 0,
+  "temp": -10.9
+ },
+ {
+  "t": 1798074020671,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2685 m (-8.3 °C now).",
+  "past24": 0,
+  "temp": -8.3
  }
 ]
