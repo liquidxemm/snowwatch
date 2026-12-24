@@ -1,32 +1,5 @@
 [
  {
-  "t": 1796968822027,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "0.6 cm in the last 24 h.",
-  "past24": 0.6,
-  "temp": -3.3
- },
- {
-  "t": 1796972416293,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "stop",
-  "msg": "1.4 cm in the last 24 h.",
-  "past24": 1.4,
-  "temp": -4.6
- },
- {
-  "t": 1796972416293,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "1.3 cm in the last 24 h.",
-  "past24": 1.3,
-  "temp": -4.5
- },
- {
   "t": 1796972416293,
   "id": "cortina-colgallina",
   "name": "Cortina Col Gallina",
@@ -4498,5 +4471,32 @@
   "msg": "2090 m, -0.2 °C. 21.4 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -0.2
+ },
+ {
+  "t": 1798110024258,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "soon",
+  "msg": "0.9 cm forecast within 3 h at 2256 m (-0.9 °C now).",
+  "past24": 0,
+  "temp": -0.9
+ },
+ {
+  "t": 1798110024258,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "soon",
+  "msg": "0.9 cm forecast within 3 h at 2169 m (-1.7 °C now).",
+  "past24": 0,
+  "temp": -1.7
+ },
+ {
+  "t": 1798110024258,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2103 m (-0.6 °C now).",
+  "past24": 0,
+  "temp": -0.6
  }
 ]
