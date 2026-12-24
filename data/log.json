@@ -1,41 +1,5 @@
 [
  {
-  "t": 1796943622827,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "0.5 cm in the last 24 h.",
-  "past24": 0.5,
-  "temp": -2.7
- },
- {
-  "t": 1796943622827,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -2.7
- },
- {
-  "t": 1796943622827,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -1
- },
- {
-  "t": 1796944523290,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "start",
-  "msg": "2256 m, -2.7 °C. 0.5 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -2.7
- },
- {
   "t": 1796947211185,
   "id": "cortina-faloria",
   "name": "Cortina Faloria",
@@ -4496,6 +4460,42 @@
   "name": "Lech Kriegerhorn",
   "type": "stop",
   "msg": "1.2 cm in the last 24 h.",
+  "past24": 1.2,
+  "temp": -1.6
+ },
+ {
+  "t": 1798103728897,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -3.8 °C. 33.0 cm forecast for the next 24 h.",
+  "past24": 1,
+  "temp": -3.8
+ },
+ {
+  "t": 1798103728897,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, -1.7 °C. 30.2 cm forecast for the next 24 h.",
+  "past24": 0.9,
+  "temp": -1.7
+ },
+ {
+  "t": 1798103728897,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, 0.4 °C. 29.5 cm forecast for the next 24 h.",
+  "past24": 0.9,
+  "temp": 0.4
+ },
+ {
+  "t": 1798103728897,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -1.6 °C. 30.9 cm forecast for the next 24 h.",
   "past24": 1.2,
   "temp": -1.6
  }
