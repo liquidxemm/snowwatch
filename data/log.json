@@ -1,41 +1,5 @@
 [
  {
-  "t": 1796935856164,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "start",
-  "msg": "2169 m, -2.6 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0.4,
-  "temp": -2.6
- },
- {
-  "t": 1796935856164,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "start",
-  "msg": "2103 m, -0.7 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0.3,
-  "temp": -0.7
- },
- {
-  "t": 1796935856164,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -0.4 °C. 0.7 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -0.4
- },
- {
-  "t": 1796943622827,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, -0.3 °C. 1.8 cm forecast for the next 24 h.",
-  "past24": 0.7,
-  "temp": -0.3
- },
- {
   "t": 1796943622827,
   "id": "cortina-5torri",
   "name": "Cortina 5 Torri",
@@ -4498,5 +4462,41 @@
   "msg": "0.4 cm in the last 24 h.",
   "past24": 0.4,
   "temp": -9.8
+ },
+ {
+  "t": 1798102826218,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "1.0 cm in the last 24 h.",
+  "past24": 1,
+  "temp": -3.9
+ },
+ {
+  "t": 1798102826218,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "0.9 cm in the last 24 h.",
+  "past24": 0.9,
+  "temp": -1.7
+ },
+ {
+  "t": 1798102826218,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "0.9 cm in the last 24 h.",
+  "past24": 0.9,
+  "temp": 0.3
+ },
+ {
+  "t": 1798102826218,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "1.2 cm in the last 24 h.",
+  "past24": 1.2,
+  "temp": -1.6
  }
 ]
