@@ -31,7 +31,7 @@
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1797703233718
  },
  "gletscher-schareck": {
@@ -42,11 +42,11 @@
  "adlersruhe": {
   "status": "dry",
   "lastSnowAt": 1798056000000,
-  "soonAt": 1792948116369
+  "soonAt": 1798077629608
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1797703233718
  },
  "sonnblick": {
@@ -56,17 +56,17 @@
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 0
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1798074020671
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
@@ -76,7 +76,7 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
@@ -110,28 +110,28 @@
   "soonAt": 1797807620778
  },
  "lech-kriegerhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798070400000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
   "status": "dry",
   "lastSnowAt": 1798041600000,
-  "soonAt": 1797778840323
+  "soonAt": 1798077629608
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1798074020671
  },
  "soelden-gaislachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 0
  },
  "soelden-hochsoelden": {

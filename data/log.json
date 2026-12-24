@@ -1,33 +1,6 @@
 [
  {
   "t": 1796825295664,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "start",
-  "msg": "2060 m, -4.3 °C. 31.2 cm forecast for the next 24 h.",
-  "past24": 1.6,
-  "temp": -4.3
- },
- {
-  "t": 1796825295664,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "first",
-  "msg": "It's snowing at 1930 m, -2.4 °C. 4.4 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -2.4
- },
- {
-  "t": 1796825295664,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "start",
-  "msg": "3210 m, -10.4 °C. 8.9 cm forecast for the next 24 h.",
-  "past24": 2.5,
-  "temp": -10.4
- },
- {
-  "t": 1796825295664,
   "id": "soelden-hochsoelden",
   "name": "Hochsölden",
   "type": "first",
@@ -4498,5 +4471,32 @@
   "msg": "2070 m, -6.2 °C. 22.8 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -6.2
+ },
+ {
+  "t": 1798077629608,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3454 m (-13.4 °C now).",
+  "past24": 0.2,
+  "temp": -13.4
+ },
+ {
+  "t": 1798077629608,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "1.4 cm in the last 24 h.",
+  "past24": 1.4,
+  "temp": -3.7
+ },
+ {
+  "t": 1798077629608,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "soon",
+  "msg": "0.5 cm forecast within 3 h at 1930 m (-7.8 °C now).",
+  "past24": 0,
+  "temp": -7.8
  }
 ]
