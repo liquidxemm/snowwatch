@@ -1,41 +1,5 @@
 [
  {
-  "t": 1796878904684,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -4
- },
- {
-  "t": 1796878904684,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -3.1
- },
- {
-  "t": 1796935856164,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -9.5 °C. 6.1 cm forecast for the next 24 h.",
-  "past24": 3.4,
-  "temp": -9.5
- },
- {
-  "t": 1796935856164,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -8.4 °C. 7.2 cm forecast for the next 24 h.",
-  "past24": 3.8,
-  "temp": -8.4
- },
- {
   "t": 1796935856164,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4462,41 @@
   "msg": "1.0 cm forecast within 3 h at 3029 m (-10.8 °C now).",
   "past24": 0.8,
   "temp": -10.8
+ },
+ {
+  "t": 1798082119434,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -11.4 °C. 36.2 cm forecast for the next 24 h.",
+  "past24": 0.4,
+  "temp": -11.4
+ },
+ {
+  "t": 1798082119434,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "start",
+  "msg": "3454 m, -12.6 °C. 53.3 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -12.6
+ },
+ {
+  "t": 1798082119434,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -10.6 °C. 41.3 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -10.6
+ },
+ {
+  "t": 1798082119434,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -10.7 °C. 46.0 cm forecast for the next 24 h.",
+  "past24": 0.8,
+  "temp": -10.7
  }
 ]

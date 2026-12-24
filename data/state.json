@@ -35,13 +35,13 @@
   "soonAt": 1797703233718
  },
  "gletscher-schareck": {
-  "status": "dry",
-  "lastSnowAt": 1798063200000,
+  "status": "snow",
+  "lastSnowAt": 1798081200000,
   "soonAt": 1798081220510
  },
  "adlersruhe": {
-  "status": "dry",
-  "lastSnowAt": 1798056000000,
+  "status": "snow",
+  "lastSnowAt": 1798081200000,
   "soonAt": 1798077629608
  },
  "becherhaus": {
@@ -50,8 +50,8 @@
   "soonAt": 1797703233718
  },
  "sonnblick": {
-  "status": "dry",
-  "lastSnowAt": 1798056000000,
+  "status": "snow",
+  "lastSnowAt": 1798081200000,
   "soonAt": 1798081220510
  },
  "zugspitze": {
@@ -70,8 +70,8 @@
   "soonAt": 0
  },
  "kitzsteinhorn": {
-  "status": "dry",
-  "lastSnowAt": 1798059600000,
+  "status": "snow",
+  "lastSnowAt": 1798081200000,
   "soonAt": 1798081220510
  },
  "jungfraujoch": {
