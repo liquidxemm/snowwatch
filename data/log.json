@@ -1,78 +1,6 @@
 [
  {
   "t": 1796825295664,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -9.2 °C. 1.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -9.2
- },
- {
-  "t": 1796825295664,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -3.5 °C. 26.6 cm forecast for the next 24 h.",
-  "past24": 1.7,
-  "temp": -3.5
- },
- {
-  "t": 1796825295664,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -12.4 °C. 8.9 cm forecast for the next 24 h.",
-  "past24": 2.4,
-  "temp": -12.4
- },
- {
-  "t": 1796825295664,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -11.3 °C. 18.5 cm forecast for the next 24 h.",
-  "past24": 2,
-  "temp": -11.3
- },
- {
-  "t": 1796825295664,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "start",
-  "msg": "2256 m, -2.3 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -2.3
- },
- {
-  "t": 1796825295664,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "start",
-  "msg": "2169 m, -2.2 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -2.2
- },
- {
-  "t": 1796825295664,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -0.5 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -0.5
- },
- {
-  "t": 1796825295664,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "start",
-  "msg": "1750 m, -2.1 °C. 26.1 cm forecast for the next 24 h.",
-  "past24": 1.5,
-  "temp": -2.1
- },
- {
-  "t": 1796825295664,
   "id": "lech-kriegerhorn",
   "name": "Lech Kriegerhorn",
   "type": "start",
@@ -4498,5 +4426,77 @@
   "msg": "0.6 cm forecast within 3 h at 2685 m (-8.3 °C now).",
   "past24": 0,
   "temp": -8.3
+ },
+ {
+  "t": 1798074923243,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "start",
+  "msg": "3250 m, -11.5 °C. 31.7 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -11.5
+ },
+ {
+  "t": 1798074923243,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "start",
+  "msg": "3195 m, -10.7 °C. 26.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.7
+ },
+ {
+  "t": 1798074923243,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -9.2 °C. 14.8 cm forecast for the next 24 h.",
+  "past24": 0.8,
+  "temp": -9.2
+ },
+ {
+  "t": 1798074923243,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -10.8 °C. 29.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.8
+ },
+ {
+  "t": 1798074923243,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -10.8 °C. 1.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.8
+ },
+ {
+  "t": 1798074923243,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -8.2 °C. 26.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -8.2
+ },
+ {
+  "t": 1798074923243,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -5.1 °C. 23.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5.1
+ },
+ {
+  "t": 1798074923243,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -6.2 °C. 22.8 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -6.2
  }
 ]

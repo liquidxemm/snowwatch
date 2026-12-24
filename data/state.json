@@ -25,8 +25,8 @@
   "soonAt": 1797807620778
  },
  "hintertux-gefrorenewand": {
-  "status": "dry",
-  "lastSnowAt": 1798048800000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
@@ -45,8 +45,8 @@
   "soonAt": 1792948116369
  },
  "becherhaus": {
-  "status": "dry",
-  "lastSnowAt": 1798048800000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 1797703233718
  },
  "sonnblick": {
@@ -55,18 +55,18 @@
   "soonAt": 1797850844382
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1798048800000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 0
  },
  "stubai-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1798048800000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 1798074020671
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798070400000,
+  "lastSnowAt": 1798074000000,
   "soonAt": 0
  },
  "kitzsteinhorn": {
@@ -75,8 +75,8 @@
   "soonAt": 1797740115201
  },
  "jungfraujoch": {
-  "status": "dry",
-  "lastSnowAt": 1797933600000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 1792870733714
  },
  "cortina-pomedes": {
@@ -121,22 +121,22 @@
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798070400000,
+  "lastSnowAt": 1798074000000,
   "soonAt": 0
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1798016400000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 1798074020671
  },
  "soelden-gaislachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798041600000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 0
  },
  "soelden-hochsoelden": {
-  "status": "dry",
-  "lastSnowAt": 1798041600000,
+  "status": "snow",
+  "lastSnowAt": 1798074000000,
   "soonAt": 0
  }
 }
