@@ -1,14 +1,5 @@
 [
  {
-  "t": 1796980518612,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -3.0 °C. 0.3 cm forecast for the next 24 h.",
-  "past24": 1.4,
-  "temp": -3
- },
- {
   "t": 1796984117954,
   "id": "cortina-colgallina",
   "name": "Cortina Col Gallina",
@@ -4498,5 +4489,14 @@
   "msg": "2090 m, 0.4 °C. 19.6 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": 0.4
+ },
+ {
+  "t": 1798124429246,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -10.0 °C. 10.0 cm forecast for the next 24 h.",
+  "past24": 0.4,
+  "temp": -10
  }
 ]
