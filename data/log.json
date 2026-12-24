@@ -1,15 +1,6 @@
 [
  {
   "t": 1797001227847,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "stop",
-  "msg": "8.8 cm in the last 24 h.",
-  "past24": 8.8,
-  "temp": -11.1
- },
- {
-  "t": 1797001227847,
   "id": "cortina-5torri",
   "name": "Cortina 5 Torri",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2.8 cm forecast within 3 h at 1930 m (0.0 °C now).",
   "past24": 12.3,
   "temp": 0
+ },
+ {
+  "t": 1798151431763,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -0.3 °C. 8.5 cm forecast for the next 24 h.",
+  "past24": 12.3,
+  "temp": -0.3
  }
 ]
