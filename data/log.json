@@ -1,15 +1,6 @@
 [
  {
   "t": 1796972416293,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "1.1 cm in the last 24 h.",
-  "past24": 1.1,
-  "temp": -4.7
- },
- {
-  "t": 1796972416293,
   "id": "cortina-ducadaosta",
   "name": "Cortina Duca d'Aosta",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.6 cm forecast within 3 h at 2103 m (-0.6 °C now).",
   "past24": 0,
   "temp": -0.6
+ },
+ {
+  "t": 1798110926730,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -0.5 °C. 15.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.5
  }
 ]
