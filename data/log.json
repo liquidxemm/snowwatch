@@ -1,14 +1,5 @@
 [
  {
-  "t": 1796998519572,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -4.2 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 1.8,
-  "temp": -4.2
- },
- {
   "t": 1797001227847,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4489,14 @@
   "msg": "12.3 cm in the last 24 h.",
   "past24": 12.3,
   "temp": 0.2
+ },
+ {
+  "t": 1798150531103,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "soon",
+  "msg": "2.8 cm forecast within 3 h at 1930 m (0.0 °C now).",
+  "past24": 12.3,
+  "temp": 0
  }
 ]
