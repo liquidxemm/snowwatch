@@ -1,33 +1,6 @@
 [
  {
   "t": 1796878904684,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "stop",
-  "msg": "1.6 cm in the last 24 h.",
-  "past24": 1.6,
-  "temp": -9.5
- },
- {
-  "t": 1796878904684,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "stop",
-  "msg": "0.5 cm in the last 24 h.",
-  "past24": 0.5,
-  "temp": -4.7
- },
- {
-  "t": 1796878904684,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -4.3
- },
- {
-  "t": 1796878904684,
   "id": "cortina-colgallina",
   "name": "Cortina Col Gallina",
   "type": "stop",
@@ -4498,5 +4471,32 @@
   "msg": "1930 m, -7.7 °C. 11.1 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -7.7
+ },
+ {
+  "t": 1798081220510,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3123 m (-11.4 °C now).",
+  "past24": 0.4,
+  "temp": -11.4
+ },
+ {
+  "t": 1798081220510,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3106 m (-10.7 °C now).",
+  "past24": 0.2,
+  "temp": -10.7
+ },
+ {
+  "t": 1798081220510,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "soon",
+  "msg": "1.0 cm forecast within 3 h at 3029 m (-10.8 °C now).",
+  "past24": 0.8,
+  "temp": -10.8
  }
 ]
