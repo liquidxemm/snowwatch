@@ -1,69 +1,6 @@
 [
  {
   "t": 1796781026439,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -8.7 °C. 9.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -8.7
- },
- {
-  "t": 1796781026439,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -9.6 °C. 8.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -9.6
- },
- {
-  "t": 1796781026439,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -8.8 °C. 11.6 cm forecast for the next 24 h.",
-  "past24": 0.3,
-  "temp": -8.8
- },
- {
-  "t": 1796781026439,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -10
- },
- {
-  "t": 1796781026439,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "start",
-  "msg": "2300 m, -3.1 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.1
- },
- {
-  "t": 1796781026439,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -3.2
- },
- {
-  "t": 1796781026439,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -8.9
- },
- {
-  "t": 1796781026439,
   "id": "soelden-gaislachkogl",
   "name": "Sölden Gaislachkogl Mitte",
   "type": "first",
@@ -4498,5 +4435,68 @@
   "msg": "0.4 cm in the last 24 h.",
   "past24": 0.4,
   "temp": -12.5
+ },
+ {
+  "t": 1798071321542,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -7.3 °C. 14.3 cm forecast for the next 24 h.",
+  "past24": 1,
+  "temp": -7.3
+ },
+ {
+  "t": 1798071321542,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, -5.3 °C. 11.9 cm forecast for the next 24 h.",
+  "past24": 0.9,
+  "temp": -5.3
+ },
+ {
+  "t": 1798071321542,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -11.6 °C. 23.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -11.6
+ },
+ {
+  "t": 1798071321542,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -12.9 °C. 26.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -12.9
+ },
+ {
+  "t": 1798071321542,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, -3.6 °C. 10.7 cm forecast for the next 24 h.",
+  "past24": 1,
+  "temp": -3.6
+ },
+ {
+  "t": 1798071321542,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -4.6 °C. 12.2 cm forecast for the next 24 h.",
+  "past24": 1.4,
+  "temp": -4.6
+ },
+ {
+  "t": 1798071321542,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -11.7 °C. 26.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -11.7
  }
 ]
