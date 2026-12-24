@@ -1,14 +1,5 @@
 [
  {
-  "t": 1796997619044,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "1.8 cm in the last 24 h.",
-  "past24": 1.8,
-  "temp": -3.9
- },
- {
   "t": 1796998519572,
   "id": "cortina-ducadaosta",
   "name": "Cortina Duca d'Aosta",
@@ -4498,5 +4489,14 @@
   "msg": "3466 m, -10.1 °C. 11.2 cm forecast for the next 24 h.",
   "past24": 0.4,
   "temp": -10.1
+ },
+ {
+  "t": 1798149628872,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "stop",
+  "msg": "12.3 cm in the last 24 h.",
+  "past24": 12.3,
+  "temp": 0.2
  }
 ]
