@@ -16,17 +16,17 @@
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1797807620778
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1797807620778
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
@@ -106,17 +106,17 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 1797807620778
  },
  "lech-kriegerhorn": {
-  "status": "dry",
-  "lastSnowAt": 1798070400000,
+  "status": "snow",
+  "lastSnowAt": 1798077600000,
   "soonAt": 0
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1798041600000,
+  "status": "snow",
+  "lastSnowAt": 1798077600000,
   "soonAt": 1798077629608
  },
  "soelden-tiefenbachkogl": {
@@ -136,7 +136,7 @@
  },
  "soelden-hochsoelden": {
   "status": "snow",
-  "lastSnowAt": 1798074000000,
+  "lastSnowAt": 1798077600000,
   "soonAt": 0
  }
 }

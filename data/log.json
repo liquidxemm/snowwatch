@@ -1,23 +1,5 @@
 [
  {
-  "t": 1796825295664,
-  "id": "soelden-hochsoelden",
-  "name": "Hochsölden",
-  "type": "first",
-  "msg": "It's snowing at 2070 m, -2.7 °C. 8.2 cm forecast for the next 24 h.",
-  "past24": 1.2,
-  "temp": -2.7
- },
- {
-  "t": 1796878904684,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -9.7
- },
- {
   "t": 1796878904684,
   "id": "saasgrund-hohsaas",
   "name": "Hohsaas 3200",
@@ -4498,5 +4480,23 @@
   "msg": "0.5 cm forecast within 3 h at 1930 m (-7.8 °C now).",
   "past24": 0,
   "temp": -7.8
+ },
+ {
+  "t": 1798078530636,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -3.7 °C. 17.1 cm forecast for the next 24 h.",
+  "past24": 1.4,
+  "temp": -3.7
+ },
+ {
+  "t": 1798078530636,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -7.7 °C. 11.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -7.7
  }
 ]
