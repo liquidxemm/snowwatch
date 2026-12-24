@@ -1,24 +1,6 @@
 [
  {
   "t": 1796935856164,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "start",
-  "msg": "2300 m, -2.3 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -2.3
- },
- {
-  "t": 1796935856164,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "start",
-  "msg": "2256 m, -2.5 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -2.5
- },
- {
-  "t": 1796935856164,
   "id": "cortina-colgallina",
   "name": "Cortina Col Gallina",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "3456 m, -7.5 °C. 1.2 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -7.5
+ },
+ {
+  "t": 1798099214564,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -7
+ },
+ {
+  "t": 1798099214564,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -9.8
  }
 ]
