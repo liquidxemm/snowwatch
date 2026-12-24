@@ -1,15 +1,6 @@
 [
  {
   "t": 1796935856164,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "soon",
-  "msg": "2.0 cm forecast within 3 h at 1800 m (0.5 °C now).",
-  "past24": 0.1,
-  "temp": 0.5
- },
- {
-  "t": 1796935856164,
   "id": "cortina-pomedes",
   "name": "Cortina Pomedes",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3029 m, -10.7 °C. 46.0 cm forecast for the next 24 h.",
   "past24": 0.8,
   "temp": -10.7
+ },
+ {
+  "t": 1798090224916,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -7.5 °C. 1.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -7.5
  }
 ]
