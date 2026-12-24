@@ -1,23 +1,5 @@
 [
  {
-  "t": 1796972416293,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "1.3 cm in the last 24 h.",
-  "past24": 1.3,
-  "temp": -3.1
- },
- {
-  "t": 1796976024317,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "stop",
-  "msg": "9.4 cm in the last 24 h.",
-  "past24": 9.4,
-  "temp": -10.7
- },
- {
   "t": 1796979617376,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4480,23 @@
   "msg": "2103 m, -0.5 °C. 15.8 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -0.5
+ },
+ {
+  "t": 1798113621306,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -1.1
+ },
+ {
+  "t": 1798113621306,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 0.5
  }
 ]
