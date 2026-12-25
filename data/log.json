@@ -1,24 +1,6 @@
 [
  {
   "t": 1797062411616,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "14.9 cm in the last 24 h.",
-  "past24": 14.9,
-  "temp": -9.2
- },
- {
-  "t": 1797062411616,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "11.3 cm in the last 24 h.",
-  "past24": 11.3,
-  "temp": -17.4
- },
- {
-  "t": 1797062411616,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "12.0 cm in the last 24 h.",
   "past24": 12,
   "temp": 2.1
+ },
+ {
+  "t": 1798225229668,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "14.8 cm in the last 24 h.",
+  "past24": 14.8,
+  "temp": 0.6
+ },
+ {
+  "t": 1798225229668,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "23.1 cm in the last 24 h.",
+  "past24": 23.1,
+  "temp": 1.9
  }
 ]
