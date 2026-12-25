@@ -105,8 +105,8 @@
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1798196400000,
+  "status": "snow",
+  "lastSnowAt": 1798214400000,
   "soonAt": 1797807620778
  },
  "lech-kriegerhorn": {
@@ -116,7 +116,7 @@
  },
  "gurgl-obergurgl": {
   "status": "snow",
-  "lastSnowAt": 1798210800000,
+  "lastSnowAt": 1798214400000,
   "soonAt": 1798150531103
  },
  "soelden-tiefenbachkogl": {

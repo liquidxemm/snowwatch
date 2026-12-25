@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797055229180,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "stop",
-  "msg": "7.1 cm in the last 24 h.",
-  "past24": 7.1,
-  "temp": -17.1
- },
- {
   "t": 1797062411616,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4489,14 @@
   "msg": "30.8 cm in the last 24 h.",
   "past24": 30.8,
   "temp": 1
+ },
+ {
+  "t": 1798215337851,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, 0.6 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 16.8,
+  "temp": 0.6
  }
 ]
