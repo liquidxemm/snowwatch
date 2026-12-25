@@ -1,15 +1,6 @@
 [
  {
   "t": 1797062411616,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "15.2 cm in the last 24 h.",
-  "past24": 15.2,
-  "temp": -11.5
- },
- {
-  "t": 1797062411616,
   "id": "lech",
   "name": "Lech am Arlberg",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1750 m, 0.6 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 16.8,
   "temp": 0.6
+ },
+ {
+  "t": 1798221637335,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "stop",
+  "msg": "12.0 cm in the last 24 h.",
+  "past24": 12,
+  "temp": 2.1
  }
 ]
