@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797062411616,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "15.6 cm in the last 24 h.",
-  "past24": 15.6,
-  "temp": -9.6
- },
- {
-  "t": 1797063313925,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -11.4 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 15.2,
-  "temp": -11.4
- },
- {
-  "t": 1797063313925,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "start",
-  "msg": "2060 m, -9.5 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 15.4,
-  "temp": -9.5
- },
- {
   "t": 1797069613575,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4471,32 @@
   "msg": "2170 m, 1.9 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 21.9,
   "temp": 1.9
+ },
+ {
+  "t": 1798239619484,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "21.6 cm in the last 24 h.",
+  "past24": 21.6,
+  "temp": -5.4
+ },
+ {
+  "t": 1798239619484,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "stop",
+  "msg": "21.4 cm in the last 24 h.",
+  "past24": 21.4,
+  "temp": -1.9
+ },
+ {
+  "t": 1798239619484,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "18.3 cm in the last 24 h.",
+  "past24": 18.3,
+  "temp": 1.8
  }
 ]
