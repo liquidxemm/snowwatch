@@ -1,15 +1,6 @@
 [
  {
   "t": 1797062411616,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "stop",
-  "msg": "15.2 cm in the last 24 h.",
-  "past24": 15.2,
-  "temp": -8.3
- },
- {
-  "t": 1797062411616,
   "id": "lech-kriegerhorn",
   "name": "Lech Kriegerhorn",
   "type": "stop",
@@ -4497,6 +4488,15 @@
   "type": "stop",
   "msg": "23.1 cm in the last 24 h.",
   "past24": 23.1,
+  "temp": 1.9
+ },
+ {
+  "t": 1798228817677,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, 1.9 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 21.9,
   "temp": 1.9
  }
 ]
