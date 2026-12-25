@@ -1,33 +1,6 @@
 [
  {
   "t": 1797051616546,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "7.6 cm in the last 24 h.",
-  "past24": 7.6,
-  "temp": -19
- },
- {
-  "t": 1797051616546,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "stop",
-  "msg": "3.7 cm in the last 24 h.",
-  "past24": 3.7,
-  "temp": -9.4
- },
- {
-  "t": 1797051616546,
-  "id": "soelden-rettenbach",
-  "name": "Sölden Rettenbachferner",
-  "type": "stop",
-  "msg": "8.8 cm in the last 24 h.",
-  "past24": 8.8,
-  "temp": -13.3
- },
- {
-  "t": 1797051616546,
   "id": "soelden-gaislachkogl",
   "name": "Sölden Gaislachkogl Mitte",
   "type": "stop",
@@ -4498,5 +4471,32 @@
   "msg": "17.9 cm in the last 24 h.",
   "past24": 17.9,
   "temp": 1.4
+ },
+ {
+  "t": 1798207231640,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "12.6 cm in the last 24 h.",
+  "past24": 12.6,
+  "temp": -5.7
+ },
+ {
+  "t": 1798207231640,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "16.6 cm in the last 24 h.",
+  "past24": 16.6,
+  "temp": 1.1
+ },
+ {
+  "t": 1798207231640,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "12.4 cm in the last 24 h.",
+  "past24": 12.4,
+  "temp": 1.3
  }
 ]
