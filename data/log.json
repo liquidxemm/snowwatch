@@ -1,15 +1,6 @@
 [
  {
   "t": 1797051616546,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "5.1 cm in the last 24 h.",
-  "past24": 5.1,
-  "temp": -17.9
- },
- {
-  "t": 1797051616546,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "6.6 cm in the last 24 h.",
   "past24": 6.6,
   "temp": -3.1
+ },
+ {
+  "t": 1798203630107,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "17.9 cm in the last 24 h.",
+  "past24": 17.9,
+  "temp": 1.4
  }
 ]
