@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797076819407,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "8.4 cm in the last 24 h.",
-  "past24": 8.4,
-  "temp": -15.4
- },
- {
-  "t": 1797145231401,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -11.0 °C. 10.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -11
- },
- {
   "t": 1797146127397,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4480,23 @@
   "msg": "15.8 cm in the last 24 h.",
   "past24": 15.8,
   "temp": -6.4
+ },
+ {
+  "t": 1798257643572,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "stop",
+  "msg": "13.1 cm in the last 24 h.",
+  "past24": 13.1,
+  "temp": -5.9
+ },
+ {
+  "t": 1798257643572,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "13.8 cm in the last 24 h.",
+  "past24": 13.8,
+  "temp": -6
  }
 ]
