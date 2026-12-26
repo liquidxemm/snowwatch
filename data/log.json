@@ -1,24 +1,6 @@
 [
  {
   "t": 1797146127397,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -7.0 °C. 19.3 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7
- },
- {
-  "t": 1797146127397,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -5.6 °C. 18.3 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -5.6
- },
- {
-  "t": 1797146127397,
   "id": "lech-kriegerhorn",
   "name": "Lech Kriegerhorn",
   "type": "start",
@@ -4497,6 +4479,24 @@
   "type": "stop",
   "msg": "13.8 cm in the last 24 h.",
   "past24": 13.8,
+  "temp": -6
+ },
+ {
+  "t": 1798264831533,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "stop",
+  "msg": "14.8 cm in the last 24 h.",
+  "past24": 14.8,
+  "temp": -5.8
+ },
+ {
+  "t": 1798264831533,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "29.1 cm in the last 24 h.",
+  "past24": 29.1,
   "temp": -6
  }
 ]
