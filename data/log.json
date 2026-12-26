@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797146127397,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "start",
-  "msg": "2060 m, -4.1 °C. 19.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -4.1
- },
- {
   "t": 1797148720513,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
@@ -4498,5 +4489,14 @@
   "msg": "29.1 cm in the last 24 h.",
   "past24": 29.1,
   "temp": -6
+ },
+ {
+  "t": 1798268422417,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "stop",
+  "msg": "26.2 cm in the last 24 h.",
+  "past24": 26.2,
+  "temp": -7.9
  }
 ]

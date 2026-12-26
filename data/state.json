@@ -36,11 +36,11 @@
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1798264800000,
+  "lastSnowAt": 1798268400000,
   "soonAt": 1798081220510
  },
  "adlersruhe": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798261200000,
   "soonAt": 1798077629608
  },
