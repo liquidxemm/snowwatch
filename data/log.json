@@ -1,24 +1,6 @@
 [
  {
   "t": 1797069613575,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "11.2 cm in the last 24 h.",
-  "past24": 11.2,
-  "temp": -10.9
- },
- {
-  "t": 1797069613575,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "8.7 cm in the last 24 h.",
-  "past24": 8.7,
-  "temp": -16.4
- },
- {
-  "t": 1797069613575,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "18.3 cm in the last 24 h.",
   "past24": 18.3,
   "temp": 1.8
+ },
+ {
+  "t": 1798243228640,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "stop",
+  "msg": "20.5 cm in the last 24 h.",
+  "past24": 20.5,
+  "temp": -7.1
+ },
+ {
+  "t": 1798243228640,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "13.6 cm in the last 24 h.",
+  "past24": 13.6,
+  "temp": 0.7
  }
 ]
