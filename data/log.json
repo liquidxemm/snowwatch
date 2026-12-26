@@ -1,15 +1,6 @@
 [
  {
   "t": 1797076819407,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "9.3 cm in the last 24 h.",
-  "past24": 9.3,
-  "temp": -18.8
- },
- {
-  "t": 1797076819407,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "10.8 cm in the last 24 h.",
   "past24": 10.8,
   "temp": -5
+ },
+ {
+  "t": 1798250421485,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "stop",
+  "msg": "15.8 cm in the last 24 h.",
+  "past24": 15.8,
+  "temp": -6.4
  }
 ]

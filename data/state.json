@@ -26,32 +26,32 @@
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1798246800000,
+  "lastSnowAt": 1798250400000,
   "soonAt": 1794798575707
  },
  "hintereisferner1": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798243200000,
   "soonAt": 1797703233718
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1798246800000,
+  "lastSnowAt": 1798250400000,
   "soonAt": 1798081220510
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1798246800000,
+  "lastSnowAt": 1798250400000,
   "soonAt": 1798077629608
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1798246800000,
+  "lastSnowAt": 1798250400000,
   "soonAt": 1797703233718
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1798246800000,
+  "lastSnowAt": 1798250400000,
   "soonAt": 1798081220510
  },
  "zugspitze": {
@@ -61,7 +61,7 @@
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798246800000,
+  "lastSnowAt": 1798250400000,
   "soonAt": 1798074020671
  },
  "pitztal-gletscher": {
@@ -71,7 +71,7 @@
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1798246800000,
+  "lastSnowAt": 1798250400000,
   "soonAt": 1798081220510
  },
  "jungfraujoch": {
