@@ -36,12 +36,12 @@
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1798257600000,
+  "lastSnowAt": 1798261200000,
   "soonAt": 1798081220510
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1798257600000,
+  "lastSnowAt": 1798261200000,
   "soonAt": 1798077629608
  },
  "becherhaus": {
@@ -51,7 +51,7 @@
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1798257600000,
+  "lastSnowAt": 1798261200000,
   "soonAt": 1798081220510
  },
  "zugspitze": {
