@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797069613575,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "8.5 cm in the last 24 h.",
-  "past24": 8.5,
-  "temp": -14.5
- },
- {
-  "t": 1797073226649,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "9.1 cm in the last 24 h.",
-  "past24": 9.1,
-  "temp": -8.1
- },
- {
-  "t": 1797076819407,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "6.3 cm in the last 24 h.",
-  "past24": 6.3,
-  "temp": -16.2
- },
- {
   "t": 1797076819407,
   "id": "adlersruhe",
   "name": "Adlersruhe",
@@ -4498,5 +4471,32 @@
   "msg": "13.6 cm in the last 24 h.",
   "past24": 13.6,
   "temp": 0.7
+ },
+ {
+  "t": 1798246815874,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "11.2 cm in the last 24 h.",
+  "past24": 11.2,
+  "temp": -0.7
+ },
+ {
+  "t": 1798246815874,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "10.6 cm in the last 24 h.",
+  "past24": 10.6,
+  "temp": 0.3
+ },
+ {
+  "t": 1798246815874,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "10.8 cm in the last 24 h.",
+  "past24": 10.8,
+  "temp": -5
  }
 ]
