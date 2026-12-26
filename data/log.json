@@ -1,15 +1,6 @@
 [
  {
   "t": 1797148720513,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -12.9 °C. 6.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -12.9
- },
- {
-  "t": 1797148720513,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "26.2 cm in the last 24 h.",
   "past24": 26.2,
   "temp": -7.9
+ },
+ {
+  "t": 1798272029901,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "17.5 cm in the last 24 h.",
+  "past24": 17.5,
+  "temp": -7.1
  }
 ]
