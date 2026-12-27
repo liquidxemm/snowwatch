@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797228921356,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -12.6 °C. 7.8 cm forecast for the next 24 h.",
-  "past24": 6.1,
-  "temp": -12.6
- },
- {
   "t": 1797249619377,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
@@ -4498,5 +4489,14 @@
   "msg": "1.2 cm forecast within 3 h at 2103 m (-1.0 °C now).",
   "past24": 0,
   "temp": -1
+ },
+ {
+  "t": 1798380915128,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -1.2 °C. 1.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.2
  }
 ]
