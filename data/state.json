@@ -17,12 +17,12 @@
  "ruefikopf": {
   "status": "dry",
   "lastSnowAt": 1798239600000,
-  "soonAt": 1797807620778
+  "soonAt": 1798354816994
  },
  "lech": {
   "status": "dry",
   "lastSnowAt": 1798239600000,
-  "soonAt": 1797807620778
+  "soonAt": 1798354816994
  },
  "hintertux-gefrorenewand": {
   "status": "dry",
@@ -57,7 +57,7 @@
  "zugspitze": {
   "status": "dry",
   "lastSnowAt": 1798239600000,
-  "soonAt": 0
+  "soonAt": 1798354816994
  },
  "stubai-gletscher": {
   "status": "dry",
@@ -76,7 +76,7 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1798351200000,
+  "lastSnowAt": 1798354800000,
   "soonAt": 1798347615611
  },
  "cortina-pomedes": {
@@ -107,12 +107,12 @@
  "mohnenfluh": {
   "status": "dry",
   "lastSnowAt": 1798218000000,
-  "soonAt": 1797807620778
+  "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
   "status": "dry",
   "lastSnowAt": 1798236000000,
-  "soonAt": 0
+  "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
   "status": "dry",
