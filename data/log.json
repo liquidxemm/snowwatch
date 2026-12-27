@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797225313001,
-  "id": "soelden-gaislachkogl",
-  "name": "Sölden Gaislachkogl Mitte",
-  "type": "start",
-  "msg": "2170 m, -5.1 °C. 6.0 cm forecast for the next 24 h.",
-  "past24": 2.7,
-  "temp": -5.1
- },
- {
-  "t": 1797225313001,
-  "id": "soelden-hochsoelden",
-  "name": "Hochsölden",
-  "type": "start",
-  "msg": "2070 m, -4.7 °C. 8.1 cm forecast for the next 24 h.",
-  "past24": 3.4,
-  "temp": -4.7
- },
- {
   "t": 1797228021880,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4498,5 +4480,23 @@
   "msg": "2090 m, -0.3 °C. 0.8 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -0.3
+ },
+ {
+  "t": 1798377326875,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -2.1 °C. 1.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.1
+ },
+ {
+  "t": 1798377326875,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -1.8 °C. 1.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.8
  }
 ]

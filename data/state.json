@@ -85,13 +85,13 @@
   "soonAt": 1797703233718
  },
  "cortina-5torri": {
-  "status": "dry",
-  "lastSnowAt": 1798203600000,
+  "status": "snow",
+  "lastSnowAt": 1798376400000,
   "soonAt": 1798376422339
  },
  "cortina-colgallina": {
-  "status": "dry",
-  "lastSnowAt": 1798200000000,
+  "status": "snow",
+  "lastSnowAt": 1798376400000,
   "soonAt": 1798376422339
  },
  "cortina-faloria": {
