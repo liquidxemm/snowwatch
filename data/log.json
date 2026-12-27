@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797163224886,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "soon",
-  "msg": "0.6 cm forecast within 3 h at 3123 m (-8.4 °C now).",
-  "past24": 0,
-  "temp": -8.4
- },
- {
-  "t": 1797163224886,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "soon",
-  "msg": "0.9 cm forecast within 3 h at 3106 m (-7.8 °C now).",
-  "past24": 0,
-  "temp": -7.8
- },
- {
-  "t": 1797163224886,
-  "id": "soelden-hochsoelden",
-  "name": "Hochsölden",
-  "type": "start",
-  "msg": "2070 m, -2.3 °C. 5.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -2.3
- },
- {
   "t": 1797164124483,
   "id": "sonnblick",
   "name": "Sonnblick",
@@ -4498,5 +4471,32 @@
   "msg": "2060 m, -2.3 °C. 4.2 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -2.3
+ },
+ {
+  "t": 1798358427540,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3200 m (-8.1 °C now).",
+  "past24": 0,
+  "temp": -8.1
+ },
+ {
+  "t": 1798358427540,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3210 m (-7.5 °C now).",
+  "past24": 0,
+  "temp": -7.5
+ },
+ {
+  "t": 1798358427540,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2685 m (-4.6 °C now).",
+  "past24": 0,
+  "temp": -4.6
  }
 ]
