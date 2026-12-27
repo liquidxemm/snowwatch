@@ -1,15 +1,6 @@
 [
  {
   "t": 1797289226804,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "stop",
-  "msg": "5.2 cm in the last 24 h.",
-  "past24": 5.2,
-  "temp": -0.3
- },
- {
-  "t": 1797289226804,
   "id": "lech-kriegerhorn",
   "name": "Lech Kriegerhorn",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1.8 cm in the last 24 h.",
   "past24": 1.8,
   "temp": -8.8
+ },
+ {
+  "t": 1798394426397,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "stop",
+  "msg": "2.9 cm in the last 24 h.",
+  "past24": 2.9,
+  "temp": -13.2
  }
 ]
