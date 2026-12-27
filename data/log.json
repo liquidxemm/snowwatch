@@ -1,41 +1,5 @@
 [
  {
-  "t": 1797157826208,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -9.2 °C. 10.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -9.2
- },
- {
-  "t": 1797159628578,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -9.3 °C. 6.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -9.3
- },
- {
-  "t": 1797159628578,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -9.4 °C. 6.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -9.4
- },
- {
-  "t": 1797160526502,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "start",
-  "msg": "1930 m, -6.1 °C. 2.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6.1
- },
- {
   "t": 1797163224886,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4462,41 @@
   "msg": "1.4 cm forecast within 3 h at 2060 m (-2.2 °C now).",
   "past24": 0,
   "temp": -2.2
+ },
+ {
+  "t": 1798355721148,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -3.9 °C. 3.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.9
+ },
+ {
+  "t": 1798355721148,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, -2.4 °C. 3.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.4
+ },
+ {
+  "t": 1798355721148,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, -1.9 °C. 3.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.9
+ },
+ {
+  "t": 1798355721148,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -2.3 °C. 4.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.3
  }
 ]
