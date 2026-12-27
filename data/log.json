@@ -1,15 +1,6 @@
 [
  {
   "t": 1797321613537,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "3.0 cm in the last 24 h.",
-  "past24": 3,
-  "temp": -0.7
- },
- {
-  "t": 1797321613537,
   "id": "zugspitze",
   "name": "Zugspitze Gipfel",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2.5 cm in the last 24 h.",
   "past24": 2.5,
   "temp": -11.5
+ },
+ {
+  "t": 1798408820110,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "stop",
+  "msg": "3.0 cm in the last 24 h.",
+  "past24": 3,
+  "temp": -13.5
  }
 ]
