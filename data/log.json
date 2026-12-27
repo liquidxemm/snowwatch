@@ -1,15 +1,6 @@
 [
  {
   "t": 1797321613537,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "stop",
-  "msg": "6.4 cm in the last 24 h.",
-  "past24": 6.4,
-  "temp": -3.3
- },
- {
-  "t": 1797321613537,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3.0 cm in the last 24 h.",
   "past24": 3,
   "temp": -13.5
+ },
+ {
+  "t": 1798412420549,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "3.0 cm in the last 24 h.",
+  "past24": 3,
+  "temp": -12.8
  }
 ]
