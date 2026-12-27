@@ -1,12 +1,12 @@
 {
  "saasfee-mittelallalin": {
-  "status": "dry",
-  "lastSnowAt": 1798189200000,
+  "status": "snow",
+  "lastSnowAt": 1798358400000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
-  "status": "dry",
-  "lastSnowAt": 1798192800000,
+  "status": "snow",
+  "lastSnowAt": 1798358400000,
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
@@ -55,8 +55,8 @@
   "soonAt": 1798081220510
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1798239600000,
+  "status": "snow",
+  "lastSnowAt": 1798358400000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
