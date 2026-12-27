@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797228021880,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "6.1 cm in the last 24 h.",
-  "past24": 6.1,
-  "temp": -12.6
- },
- {
   "t": 1797228921356,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4498,5 +4489,14 @@
   "msg": "2169 m, -1.8 °C. 1.1 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -1.8
+ },
+ {
+  "t": 1798380028349,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "soon",
+  "msg": "1.2 cm forecast within 3 h at 2103 m (-1.0 °C now).",
+  "past24": 0,
+  "temp": -1
  }
 ]
