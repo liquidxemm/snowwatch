@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797289226804,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "6.9 cm in the last 24 h.",
-  "past24": 6.9,
-  "temp": -2
- },
- {
   "t": 1797290110826,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4489,14 @@
   "msg": "2.9 cm in the last 24 h.",
   "past24": 2.9,
   "temp": -13.2
+ },
+ {
+  "t": 1798398030397,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -11.5 °C. 1.0 cm forecast for the next 24 h.",
+  "past24": 2.5,
+  "temp": -11.5
  }
 ]
