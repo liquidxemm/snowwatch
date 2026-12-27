@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797149716811,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -8.4 °C. 8.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.4
- },
- {
   "t": 1797156015499,
   "id": "soelden-tiefenbachkogl",
   "name": "Sölden Tiefenbachkogl",
@@ -4498,5 +4489,14 @@
   "msg": "12.4 cm in the last 24 h.",
   "past24": 12.4,
   "temp": -6.3
+ },
+ {
+  "t": 1798347615611,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3466 m (-9.4 °C now).",
+  "past24": 0,
+  "temp": -9.4
  }
 ]
