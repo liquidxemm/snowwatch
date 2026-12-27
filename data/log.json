@@ -1,68 +1,5 @@
 [
  {
-  "t": 1797196522413,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -9.4 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.8,
-  "temp": -9.4
- },
- {
-  "t": 1797199237828,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, -0.7 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 0.4,
-  "temp": -0.7
- },
- {
-  "t": 1797206417663,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -4.9
- },
- {
-  "t": 1797206417663,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -4.5
- },
- {
-  "t": 1797206417663,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -5.2
- },
- {
-  "t": 1797206417663,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -3.9
- },
- {
-  "t": 1797206417663,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -3.8
- },
- {
   "t": 1797210025468,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4435,68 @@
   "msg": "0.9 cm forecast within 3 h at 2070 m (-1.7 °C now).",
   "past24": 0,
   "temp": -1.7
+ },
+ {
+  "t": 1798362915431,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -9.1 °C. 3.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.1
+ },
+ {
+  "t": 1798362915431,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -9.1 °C. 3.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.1
+ },
+ {
+  "t": 1798362915431,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -10.4 °C. 3.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -10.4
+ },
+ {
+  "t": 1798362915431,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -8.7 °C. 3.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -8.7
+ },
+ {
+  "t": 1798362915431,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -5.2 °C. 3.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5.2
+ },
+ {
+  "t": 1798362915431,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -2.5 °C. 2.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.5
+ },
+ {
+  "t": 1798362915431,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -1.6 °C. 3.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.6
  }
 ]

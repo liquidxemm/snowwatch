@@ -30,13 +30,13 @@
   "soonAt": 1798362015813
  },
  "hintereisferner1": {
-  "status": "dry",
-  "lastSnowAt": 1798243200000,
+  "status": "snow",
+  "lastSnowAt": 1798362000000,
   "soonAt": 1798362015813
  },
  "gletscher-schareck": {
-  "status": "dry",
-  "lastSnowAt": 1798272000000,
+  "status": "snow",
+  "lastSnowAt": 1798362000000,
   "soonAt": 1798081220510
  },
  "adlersruhe": {
@@ -65,8 +65,8 @@
   "soonAt": 1798362015813
  },
  "pitztal-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1798236000000,
+  "status": "snow",
+  "lastSnowAt": 1798362000000,
   "soonAt": 1798362015813
  },
  "kitzsteinhorn": {
@@ -120,23 +120,23 @@
   "soonAt": 1798150531103
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798232400000,
+  "status": "snow",
+  "lastSnowAt": 1798362000000,
   "soonAt": 1798358427540
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1798232400000,
+  "status": "snow",
+  "lastSnowAt": 1798362000000,
   "soonAt": 1798358427540
  },
  "soelden-gaislachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798232400000,
+  "status": "snow",
+  "lastSnowAt": 1798362000000,
   "soonAt": 1798362015813
  },
  "soelden-hochsoelden": {
-  "status": "dry",
-  "lastSnowAt": 1798203600000,
+  "status": "snow",
+  "lastSnowAt": 1798362000000,
   "soonAt": 1798362015813
  }
 }
