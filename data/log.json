@@ -1,33 +1,6 @@
 [
  {
   "t": 1797210025468,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "stop",
-  "msg": "0.8 cm in the last 24 h.",
-  "past24": 0.8,
-  "temp": -9.8
- },
- {
-  "t": 1797210025468,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "stop",
-  "msg": "1.1 cm in the last 24 h.",
-  "past24": 1.1,
-  "temp": -11.3
- },
- {
-  "t": 1797210025468,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -0.7
- },
- {
-  "t": 1797210025468,
   "id": "gurgl-obergurgl",
   "name": "Obergurgl",
   "type": "stop",
@@ -4498,5 +4471,32 @@
   "msg": "2070 m, -1.6 °C. 3.6 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -1.6
+ },
+ {
+  "t": 1798365621875,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "soon",
+  "msg": "1.0 cm forecast within 3 h at 3454 m (-10.0 °C now).",
+  "past24": 0,
+  "temp": -10
+ },
+ {
+  "t": 1798365621875,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "soon",
+  "msg": "0.8 cm forecast within 3 h at 3106 m (-10.5 °C now).",
+  "past24": 0,
+  "temp": -10.5
+ },
+ {
+  "t": 1798365621875,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "soon",
+  "msg": "1.0 cm forecast within 3 h at 1930 m (-4.4 °C now).",
+  "past24": 0,
+  "temp": -4.4
  }
 ]
