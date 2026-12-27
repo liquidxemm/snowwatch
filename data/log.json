@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797267616543,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "2.4 cm in the last 24 h.",
-  "past24": 2.4,
-  "temp": -7.7
- },
- {
-  "t": 1797269419095,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -7.5 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 2.4,
-  "temp": -7.5
- },
- {
-  "t": 1797274816390,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "7.3 cm in the last 24 h.",
-  "past24": 7.3,
-  "temp": -4.6
- },
- {
   "t": 1797274816390,
   "id": "lech",
   "name": "Lech am Arlberg",
@@ -4498,5 +4471,32 @@
   "msg": "0.7 cm in the last 24 h.",
   "past24": 0.7,
   "temp": -11.9
+ },
+ {
+  "t": 1798387229045,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "2.5 cm in the last 24 h.",
+  "past24": 2.5,
+  "temp": -11.6
+ },
+ {
+  "t": 1798387229045,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "1.9 cm in the last 24 h.",
+  "past24": 1.9,
+  "temp": -5.1
+ },
+ {
+  "t": 1798387229045,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "1.4 cm in the last 24 h.",
+  "past24": 1.4,
+  "temp": -4.5
  }
 ]
