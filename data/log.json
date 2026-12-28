@@ -1,68 +1,5 @@
 [
  {
-  "t": 1797325225375,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "6.9 cm in the last 24 h.",
-  "past24": 6.9,
-  "temp": -5.6
- },
- {
-  "t": 1797325225375,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "9.1 cm in the last 24 h.",
-  "past24": 9.1,
-  "temp": -5.9
- },
- {
-  "t": 1797325225375,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "stop",
-  "msg": "6.9 cm in the last 24 h.",
-  "past24": 6.9,
-  "temp": -4.6
- },
- {
-  "t": 1797325225375,
-  "id": "soelden-gaislachkogl",
-  "name": "Sölden Gaislachkogl Mitte",
-  "type": "stop",
-  "msg": "5.1 cm in the last 24 h.",
-  "past24": 5.1,
-  "temp": 0.3
- },
- {
-  "t": 1797328815892,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "4.0 cm in the last 24 h.",
-  "past24": 4,
-  "temp": -3.8
- },
- {
-  "t": 1797328815892,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "4.9 cm in the last 24 h.",
-  "past24": 4.9,
-  "temp": -6.9
- },
- {
-  "t": 1797328815892,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "8.8 cm in the last 24 h.",
-  "past24": 8.8,
-  "temp": -7.1
- },
- {
   "t": 1797328815892,
   "id": "sonnblick",
   "name": "Sonnblick",
@@ -4498,5 +4435,68 @@
   "msg": "3466 m, -8.4 °C. 1.7 cm forecast for the next 24 h.",
   "past24": 3.1,
   "temp": -8.4
+ },
+ {
+  "t": 1798423227917,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "soon",
+  "msg": "0.5 cm forecast within 3 h at 3245 m (-10.8 °C now).",
+  "past24": 1.7,
+  "temp": -10.8
+ },
+ {
+  "t": 1798423227917,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3195 m (-10.2 °C now).",
+  "past24": 1.7,
+  "temp": -10.2
+ },
+ {
+  "t": 1798423227917,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3210 m (-10.3 °C now).",
+  "past24": 1.6,
+  "temp": -10.3
+ },
+ {
+  "t": 1798423227917,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "soon",
+  "msg": "0.7 cm forecast within 3 h at 3440 m (-11.8 °C now).",
+  "past24": 1.9,
+  "temp": -11.8
+ },
+ {
+  "t": 1798423227917,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "soon",
+  "msg": "0.7 cm forecast within 3 h at 3210 m (-10.4 °C now).",
+  "past24": 1.8,
+  "temp": -10.4
+ },
+ {
+  "t": 1798423227917,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2685 m (-7.9 °C now).",
+  "past24": 1.9,
+  "temp": -7.9
+ },
+ {
+  "t": 1798423227917,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2070 m (-6.6 °C now).",
+  "past24": 1.5,
+  "temp": -6.6
  }
 ]
