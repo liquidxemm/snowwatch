@@ -1,41 +1,5 @@
 [
  {
-  "t": 1797321613537,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "stop",
-  "msg": "2.9 cm in the last 24 h.",
-  "past24": 2.9,
-  "temp": 0.8
- },
- {
-  "t": 1797321613537,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "3.6 cm in the last 24 h.",
-  "past24": 3.6,
-  "temp": 0.6
- },
- {
-  "t": 1797321613537,
-  "id": "soelden-hochsoelden",
-  "name": "Hochsölden",
-  "type": "stop",
-  "msg": "5.5 cm in the last 24 h.",
-  "past24": 5.5,
-  "temp": 0.3
- },
- {
-  "t": 1797325225375,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "6.5 cm in the last 24 h.",
-  "past24": 6.5,
-  "temp": -5
- },
- {
   "t": 1797325225375,
   "id": "becherhaus",
   "name": "Becherhaus",
@@ -4498,5 +4462,41 @@
   "msg": "3.0 cm in the last 24 h.",
   "past24": 3,
   "temp": -12.8
+ },
+ {
+  "t": 1798416026424,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "2.2 cm in the last 24 h.",
+  "past24": 2.2,
+  "temp": -6.8
+ },
+ {
+  "t": 1798416026424,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "2.2 cm in the last 24 h.",
+  "past24": 2.2,
+  "temp": -4.4
+ },
+ {
+  "t": 1798416026424,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "2.3 cm in the last 24 h.",
+  "past24": 2.3,
+  "temp": -3.4
+ },
+ {
+  "t": 1798416026424,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "3.0 cm in the last 24 h.",
+  "past24": 3,
+  "temp": -4.7
  }
 ]
