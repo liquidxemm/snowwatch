@@ -1,15 +1,6 @@
 [
  {
   "t": 1797573631207,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "0.2 cm in the last 24 h.",
-  "past24": 0.2,
-  "temp": -9.9
- },
- {
-  "t": 1797573631207,
   "id": "gurgl-obergurgl",
   "name": "Obergurgl",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2169 m, -5.3 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 1.4,
   "temp": -5.3
+ },
+ {
+  "t": 1798444823224,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "stop",
+  "msg": "0.3 cm in the last 24 h.",
+  "past24": 0.3,
+  "temp": -4.3
  }
 ]
