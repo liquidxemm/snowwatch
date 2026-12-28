@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797549332570,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "start",
-  "msg": "2103 m, -2.1 °C. 9.5 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -2.1
- },
- {
-  "t": 1797549332570,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -2.1 °C. 11.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -2.1
- },
- {
   "t": 1797552916230,
   "id": "hintertux-gefrorenewand",
   "name": "Hintertux Glacier",
@@ -4498,5 +4480,23 @@
   "msg": "2170 m, -5.3 °C. 1.6 cm forecast for the next 24 h.",
   "past24": 2,
   "temp": -5.3
+ },
+ {
+  "t": 1798426817912,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -6.4 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0.3,
+  "temp": -6.4
+ },
+ {
+  "t": 1798426817912,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 1930 m (-6.9 °C now).",
+  "past24": 1.3,
+  "temp": -6.9
  }
 ]
