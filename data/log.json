@@ -1,95 +1,5 @@
 [
  {
-  "t": 1797328815892,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "6.6 cm in the last 24 h.",
-  "past24": 6.6,
-  "temp": -5.9
- },
- {
-  "t": 1797332431597,
-  "id": "soelden-rettenbach",
-  "name": "Sölden Rettenbachferner",
-  "type": "stop",
-  "msg": "6.4 cm in the last 24 h.",
-  "past24": 6.4,
-  "temp": -0.4
- },
- {
-  "t": 1797530431318,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "soon",
-  "msg": "0.7 cm forecast within 3 h at 3200 m (-6.1 °C now).",
-  "past24": 0,
-  "temp": -6.1
- },
- {
-  "t": 1797531309043,
-  "id": "saasfee-mittelallalin",
-  "name": "Saas-Fee Mittelallalin",
-  "type": "start",
-  "msg": "3456 m, -6.7 °C. 11.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6.7
- },
- {
-  "t": 1797531309043,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -10.8 °C. 3.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -10.8
- },
- {
-  "t": 1797534926615,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -6.8 °C. 12.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -6.8
- },
- {
-  "t": 1797534926615,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, 2.0 °C. 2.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": 2
- },
- {
-  "t": 1797545718553,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "start",
-  "msg": "2169 m, -3.4 °C. 12.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.4
- },
- {
-  "t": 1797548424401,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "start",
-  "msg": "2300 m, -3.3 °C. 10.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.3
- },
- {
-  "t": 1797548424401,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "start",
-  "msg": "2256 m, -3.3 °C. 11.0 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -3.3
- },
- {
   "t": 1797549332570,
   "id": "cortina-faloria",
   "name": "Cortina Faloria",
@@ -4498,5 +4408,95 @@
   "msg": "0.6 cm forecast within 3 h at 2070 m (-6.6 °C now).",
   "past24": 1.5,
   "temp": -6.6
+ },
+ {
+  "t": 1798424150200,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "start",
+  "msg": "3250 m, -11.6 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 3,
+  "temp": -11.6
+ },
+ {
+  "t": 1798424150200,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -10.7 °C. 1.6 cm forecast for the next 24 h.",
+  "past24": 1.7,
+  "temp": -10.7
+ },
+ {
+  "t": 1798424150200,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "start",
+  "msg": "3195 m, -10.2 °C. 1.9 cm forecast for the next 24 h.",
+  "past24": 1.7,
+  "temp": -10.2
+ },
+ {
+  "t": 1798424150200,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -10.2 °C. 1.0 cm forecast for the next 24 h.",
+  "past24": 2.5,
+  "temp": -10.2
+ },
+ {
+  "t": 1798424150200,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -10.3 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 1.6,
+  "temp": -10.3
+ },
+ {
+  "t": 1798424150200,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -11.7 °C. 2.2 cm forecast for the next 24 h.",
+  "past24": 1.9,
+  "temp": -11.7
+ },
+ {
+  "t": 1798424150200,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -4.3 °C. 1.7 cm forecast for the next 24 h.",
+  "past24": 3,
+  "temp": -4.3
+ },
+ {
+  "t": 1798424150200,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -10.3 °C. 2.2 cm forecast for the next 24 h.",
+  "past24": 1.8,
+  "temp": -10.3
+ },
+ {
+  "t": 1798424150200,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -7.8 °C. 2.1 cm forecast for the next 24 h.",
+  "past24": 1.9,
+  "temp": -7.8
+ },
+ {
+  "t": 1798424150200,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -5.3 °C. 1.6 cm forecast for the next 24 h.",
+  "past24": 2,
+  "temp": -5.3
  }
 ]
