@@ -16,11 +16,11 @@
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798473600000,
+  "lastSnowAt": 1798477200000,
   "soonAt": 1798354816994
  },
  "lech": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798470000000,
   "soonAt": 1798430431648
  },
@@ -35,13 +35,13 @@
   "soonAt": 1798423227917
  },
  "gletscher-schareck": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798470000000,
   "soonAt": 1798434032503
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1798473600000,
+  "lastSnowAt": 1798477200000,
   "soonAt": 1798365621875
  },
  "becherhaus": {
@@ -50,7 +50,7 @@
   "soonAt": 1798423227917
  },
  "sonnblick": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798470000000,
   "soonAt": 1798434032503
  },
@@ -71,7 +71,7 @@
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1798473600000,
+  "lastSnowAt": 1798477200000,
   "soonAt": 1798430431648
  },
  "jungfraujoch": {
@@ -106,7 +106,7 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798470000000,
+  "lastSnowAt": 1798477200000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
