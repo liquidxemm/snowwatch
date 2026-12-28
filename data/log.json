@@ -1,41 +1,5 @@
 [
  {
-  "t": 1797552916230,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -8.1 °C. 3.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.1
- },
- {
-  "t": 1797552916230,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -7.5 °C. 5.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.5
- },
- {
-  "t": 1797552916230,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -7.6 °C. 3.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.6
- },
- {
-  "t": 1797555622523,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -8.8 °C. 3.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.8
- },
- {
   "t": 1797555622523,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
@@ -4498,5 +4462,41 @@
   "msg": "0.6 cm forecast within 3 h at 1930 m (-6.9 °C now).",
   "past24": 1.3,
   "temp": -6.9
+ },
+ {
+  "t": 1798427731768,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -6.0 °C. 2.5 cm forecast for the next 24 h.",
+  "past24": 2.1,
+  "temp": -6
+ },
+ {
+  "t": 1798427731768,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "start",
+  "msg": "3454 m, -14.1 °C. 3.8 cm forecast for the next 24 h.",
+  "past24": 2.7,
+  "temp": -14.1
+ },
+ {
+  "t": 1798427731768,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -6.9 °C. 1.5 cm forecast for the next 24 h.",
+  "past24": 1.3,
+  "temp": -6.9
+ },
+ {
+  "t": 1798427731768,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -6.5 °C. 1.5 cm forecast for the next 24 h.",
+  "past24": 1.5,
+  "temp": -6.5
  }
 ]

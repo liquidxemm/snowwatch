@@ -15,8 +15,8 @@
   "soonAt": 1797567337691
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1798408800000,
+  "status": "snow",
+  "lastSnowAt": 1798426800000,
   "soonAt": 1798354816994
  },
  "lech": {
@@ -40,8 +40,8 @@
   "soonAt": 1798081220510
  },
  "adlersruhe": {
-  "status": "dry",
-  "lastSnowAt": 1798394400000,
+  "status": "snow",
+  "lastSnowAt": 1798426800000,
   "soonAt": 1798365621875
  },
  "becherhaus": {
@@ -56,7 +56,7 @@
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1798423200000,
+  "lastSnowAt": 1798426800000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
@@ -111,12 +111,12 @@
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798423200000,
+  "lastSnowAt": 1798426800000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1798383600000,
+  "status": "snow",
+  "lastSnowAt": 1798426800000,
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
@@ -131,12 +131,12 @@
  },
  "soelden-gaislachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798423200000,
+  "lastSnowAt": 1798426800000,
   "soonAt": 1798362015813
  },
  "soelden-hochsoelden": {
-  "status": "dry",
-  "lastSnowAt": 1798380000000,
+  "status": "snow",
+  "lastSnowAt": 1798426800000,
   "soonAt": 1798423227917
  }
 }
