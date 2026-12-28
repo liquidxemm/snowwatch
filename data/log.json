@@ -1,41 +1,5 @@
 [
  {
-  "t": 1797559219137,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -8.7 °C. 2.3 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.7
- },
- {
-  "t": 1797560117773,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -7.6 °C. 2.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -7.6
- },
- {
-  "t": 1797562844889,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "start",
-  "msg": "3210 m, -6.6 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -6.6
- },
- {
-  "t": 1797563723815,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "start",
-  "msg": "1930 m, -1.0 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -1
- },
- {
   "t": 1797566415458,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4462,41 @@
   "msg": "0.8 cm forecast within 3 h at 3029 m (-11.7 °C now).",
   "past24": 3,
   "temp": -11.7
+ },
+ {
+  "t": 1798431338021,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "start",
+  "msg": "3200 m, -6.4 °C. 0.2 cm forecast for the next 24 h.",
+  "past24": 0.7,
+  "temp": -6.4
+ },
+ {
+  "t": 1798431338021,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, -3.9 °C. 2.2 cm forecast for the next 24 h.",
+  "past24": 2.1,
+  "temp": -3.9
+ },
+ {
+  "t": 1798431338021,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -11.6 °C. 3.5 cm forecast for the next 24 h.",
+  "past24": 3,
+  "temp": -11.6
+ },
+ {
+  "t": 1798431338021,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, -2.3 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 2.3,
+  "temp": -2.3
  }
 ]

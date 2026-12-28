@@ -1,12 +1,12 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1798426800000,
+  "lastSnowAt": 1798430400000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
-  "status": "dry",
-  "lastSnowAt": 1798376400000,
+  "status": "snow",
+  "lastSnowAt": 1798430400000,
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
@@ -20,8 +20,8 @@
   "soonAt": 1798354816994
  },
  "lech": {
-  "status": "dry",
-  "lastSnowAt": 1798408800000,
+  "status": "snow",
+  "lastSnowAt": 1798430400000,
   "soonAt": 1798430431648
  },
  "hintertux-gefrorenewand": {
@@ -70,8 +70,8 @@
   "soonAt": 1798423227917
  },
  "kitzsteinhorn": {
-  "status": "dry",
-  "lastSnowAt": 1798405200000,
+  "status": "snow",
+  "lastSnowAt": 1798430400000,
   "soonAt": 1798430431648
  },
  "jungfraujoch": {
@@ -105,8 +105,8 @@
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1798408800000,
+  "status": "snow",
+  "lastSnowAt": 1798430400000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
