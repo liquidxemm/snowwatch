@@ -1,24 +1,6 @@
 [
  {
   "t": 1797627644061,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "8.0 cm in the last 24 h.",
-  "past24": 8,
-  "temp": -2.8
- },
- {
-  "t": 1797627644061,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "8.4 cm in the last 24 h.",
-  "past24": 8.4,
-  "temp": -1.5
- },
- {
-  "t": 1797627644061,
   "id": "gurgl-obergurgl",
   "name": "Obergurgl",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "0.7 cm in the last 24 h.",
   "past24": 0.7,
   "temp": -8
+ },
+ {
+  "t": 1798484424173,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "1.1 cm in the last 24 h.",
+  "past24": 1.1,
+  "temp": -4.3
+ },
+ {
+  "t": 1798484424173,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "0.8 cm in the last 24 h.",
+  "past24": 0.8,
+  "temp": -0.2
  }
 ]
