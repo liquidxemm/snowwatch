@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797609624196,
-  "id": "soelden-gaislachkogl",
-  "name": "Sölden Gaislachkogl Mitte",
-  "type": "start",
-  "msg": "2170 m, -2.4 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0.2,
-  "temp": -2.4
- },
- {
   "t": 1797613233654,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4489,14 @@
   "msg": "2.7 cm in the last 24 h.",
   "past24": 2.7,
   "temp": -1
+ },
+ {
+  "t": 1798462825105,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "0.8 cm in the last 24 h.",
+  "past24": 0.8,
+  "temp": -7.8
  }
 ]
