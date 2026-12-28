@@ -1,15 +1,6 @@
 [
  {
   "t": 1797627644061,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "8.1 cm in the last 24 h.",
-  "past24": 8.1,
-  "temp": -3.4
- },
- {
-  "t": 1797627644061,
   "id": "cortina-colgallina",
   "name": "Cortina Col Gallina",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1.2 cm in the last 24 h.",
   "past24": 1.2,
   "temp": -9.3
+ },
+ {
+  "t": 1798480852358,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "0.7 cm in the last 24 h.",
+  "past24": 0.7,
+  "temp": -8
  }
 ]

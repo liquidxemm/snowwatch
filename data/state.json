@@ -41,7 +41,7 @@
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1798477200000,
+  "lastSnowAt": 1798480800000,
   "soonAt": 1798365621875
  },
  "becherhaus": {
@@ -55,7 +55,7 @@
   "soonAt": 1798434032503
  },
  "zugspitze": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798473600000,
   "soonAt": 1798354816994
  },
@@ -71,7 +71,7 @@
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1798477200000,
+  "lastSnowAt": 1798480800000,
   "soonAt": 1798430431648
  },
  "jungfraujoch": {
@@ -111,7 +111,7 @@
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798477200000,
+  "lastSnowAt": 1798480800000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
