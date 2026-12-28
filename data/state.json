@@ -15,8 +15,8 @@
   "soonAt": 1797567337691
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1798477200000,
+  "status": "snow",
+  "lastSnowAt": 1798488000000,
   "soonAt": 1798354816994
  },
  "lech": {
@@ -40,7 +40,7 @@
   "soonAt": 1798434032503
  },
  "adlersruhe": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798480800000,
   "soonAt": 1798365621875
  },
@@ -70,7 +70,7 @@
   "soonAt": 1798423227917
  },
  "kitzsteinhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798480800000,
   "soonAt": 1798430431648
  },
@@ -105,13 +105,13 @@
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1798477200000,
+  "status": "snow",
+  "lastSnowAt": 1798488000000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798484400000,
+  "lastSnowAt": 1798488000000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
