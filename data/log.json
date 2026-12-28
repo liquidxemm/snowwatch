@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797567337691,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "soon",
-  "msg": "0.9 cm forecast within 3 h at 1800 m (0.3 °C now).",
-  "past24": 0,
-  "temp": 0.3
- },
- {
-  "t": 1797569141135,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, -0.1 °C. 2.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -0.1
- },
- {
   "t": 1797570023799,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4480,23 @@
   "msg": "1.0 cm forecast within 3 h at 3106 m (-11.0 °C now).",
   "past24": 2.8,
   "temp": -11
+ },
+ {
+  "t": 1798434919866,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -11.5 °C. 2.9 cm forecast for the next 24 h.",
+  "past24": 3,
+  "temp": -11.5
+ },
+ {
+  "t": 1798434919866,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -10.8 °C. 2.6 cm forecast for the next 24 h.",
+  "past24": 2.8,
+  "temp": -10.8
  }
 ]
