@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797570023799,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -8.4
- },
- {
-  "t": 1797570023799,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -8
- },
- {
-  "t": 1797570931762,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -8.5 °C. 5.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -8.5
- },
- {
   "t": 1797573631207,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
@@ -4498,5 +4471,32 @@
   "msg": "3106 m, -10.8 °C. 2.6 cm forecast for the next 24 h.",
   "past24": 2.8,
   "temp": -10.8
+ },
+ {
+  "t": 1798442133332,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "start",
+  "msg": "2300 m, -3.3 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 1.5,
+  "temp": -3.3
+ },
+ {
+  "t": 1798442133332,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -3.5 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 1.3,
+  "temp": -3.5
+ },
+ {
+  "t": 1798442133332,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -5.3 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 1.4,
+  "temp": -5.3
  }
 ]
