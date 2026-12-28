@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797638425859,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "1.6 cm in the last 24 h.",
-  "past24": 1.6,
-  "temp": -11.4
- },
- {
   "t": 1797642013904,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
@@ -4498,5 +4489,14 @@
   "msg": "3123 m, -10.1 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 0.5,
   "temp": -10.1
+ },
+ {
+  "t": 1798496122608,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -8.6 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 0.7,
+  "temp": -8.6
  }
 ]
