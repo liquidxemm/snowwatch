@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797660912643,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, -2.5 °C. 0.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -2.5
- },
- {
   "t": 1797663621341,
   "id": "gurgl-obergurgl",
   "name": "Obergurgl",
@@ -4498,5 +4489,14 @@
   "msg": "0.8 cm in the last 24 h.",
   "past24": 0.8,
   "temp": -1.4
+ },
+ {
+  "t": 1798514121831,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -9.7 °C. 0.0 cm forecast for the next 24 h.",
+  "past24": 1.3,
+  "temp": -9.7
  }
 ]
