@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797642930598,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "start",
-  "msg": "1930 m, -0.9 °C. 0.6 cm forecast for the next 24 h.",
-  "past24": 0.3,
-  "temp": -0.9
- },
- {
   "t": 1797649212675,
   "id": "gletscher-schareck",
   "name": "Gletscher - Schareck",
@@ -4498,5 +4489,14 @@
   "msg": "3106 m, -9.5 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 0.6,
   "temp": -9.5
+ },
+ {
+  "t": 1798506030243,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "0.9 cm in the last 24 h.",
+  "past24": 0.9,
+  "temp": -2
  }
 ]
