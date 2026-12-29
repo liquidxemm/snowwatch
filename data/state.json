@@ -40,7 +40,7 @@
   "soonAt": 1798434032503
  },
  "adlersruhe": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798502400000,
   "soonAt": 1798365621875
  },
@@ -50,12 +50,12 @@
   "soonAt": 1798423227917
  },
  "sonnblick": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798502400000,
   "soonAt": 1798434032503
  },
  "zugspitze": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798502400000,
   "soonAt": 1798354816994
  },
@@ -70,7 +70,7 @@
   "soonAt": 1798423227917
  },
  "kitzsteinhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798502400000,
   "soonAt": 1798430431648
  },
@@ -111,7 +111,7 @@
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798506000000,
+  "lastSnowAt": 1798509600000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
