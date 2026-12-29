@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797663621341,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "stop",
-  "msg": "0.4 cm in the last 24 h.",
-  "past24": 0.4,
-  "temp": -0.9
- },
- {
-  "t": 1797670831509,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": 0
- },
- {
   "t": 1797670831509,
   "id": "soelden-tiefenbachkogl",
   "name": "Sölden Tiefenbachkogl",
@@ -4498,5 +4480,23 @@
   "msg": "3029 m, -9.7 °C. 0.0 cm forecast for the next 24 h.",
   "past24": 1.3,
   "temp": -9.7
+ },
+ {
+  "t": 1798521315796,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "stop",
+  "msg": "1.3 cm in the last 24 h.",
+  "past24": 1.3,
+  "temp": -9.6
+ },
+ {
+  "t": 1798521315796,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "1.1 cm in the last 24 h.",
+  "past24": 1.1,
+  "temp": -3.2
  }
 ]
