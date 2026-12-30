@@ -1,77 +1,5 @@
 [
  {
-  "t": 1797688817514,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "1.7 cm in the last 24 h.",
-  "past24": 1.7,
-  "temp": -10.3
- },
- {
-  "t": 1797688817514,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "1.8 cm in the last 24 h.",
-  "past24": 1.8,
-  "temp": -8
- },
- {
-  "t": 1797688817514,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": 3.7
- },
- {
-  "t": 1797692446024,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -0.8
- },
- {
-  "t": 1797692446024,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": 1.9
- },
- {
-  "t": 1797692446024,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": 1.4
- },
- {
-  "t": 1797696032995,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "2.4 cm in the last 24 h.",
-  "past24": 2.4,
-  "temp": -9.5
- },
- {
-  "t": 1797696936395,
-  "id": "saasgrund-hohsaas",
-  "name": "Hohsaas 3200",
-  "type": "start",
-  "msg": "3200 m, -7.8 °C. 5.8 cm forecast for the next 24 h.",
-  "past24": 0.5,
-  "temp": -7.8
- },
- {
   "t": 1797696936395,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4426,77 @@
   "msg": "2170 m, -2.4 °C. 4.0 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -2.4
+ },
+ {
+  "t": 1798672519036,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -1.9 °C. 13.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.9
+ },
+ {
+  "t": 1798672519036,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, 0.7 °C. 13.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 0.7
+ },
+ {
+  "t": 1798672519036,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "start",
+  "msg": "3123 m, -9.3 °C. 14.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.3
+ },
+ {
+  "t": 1798672519036,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -4.7 °C. 8.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -4.7
+ },
+ {
+  "t": 1798672519036,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -2.5 °C. 4.6 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.5
+ },
+ {
+  "t": 1798672519036,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "start",
+  "msg": "2090 m, -3.2 °C. 8.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.2
+ },
+ {
+  "t": 1798672519036,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "start",
+  "msg": "1750 m, 2.0 °C. 13.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 2
+ },
+ {
+  "t": 1798672519036,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -3.2 °C. 5.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.2
  }
 ]
