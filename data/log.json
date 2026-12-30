@@ -1,15 +1,6 @@
 [
  {
   "t": 1797670831509,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "stop",
-  "msg": "1.8 cm in the last 24 h.",
-  "past24": 1.8,
-  "temp": -8.5
- },
- {
-  "t": 1797670831509,
   "id": "soelden-rettenbach",
   "name": "Sölden Rettenbachferner",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "1.1 cm in the last 24 h.",
   "past24": 1.1,
   "temp": -3.2
+ },
+ {
+  "t": 1798657227758,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3466 m (-9.1 °C now).",
+  "past24": 0,
+  "temp": -9.1
  }
 ]
