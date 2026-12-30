@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797696936395,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, 1.7 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": 1.7
- },
- {
   "t": 1797699620785,
   "id": "cortina-5torri",
   "name": "Cortina 5 Torri",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -3.2 °C. 5.9 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -3.2
+ },
+ {
+  "t": 1798673423226,
+  "id": "kitzsteinhorn",
+  "name": "Kitzsteinhorn",
+  "type": "start",
+  "msg": "3029 m, -6.8 °C. 15.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -6.8
  }
 ]
