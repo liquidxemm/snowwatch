@@ -80,13 +80,13 @@
   "soonAt": 1798657227758
  },
  "cortina-pomedes": {
-  "status": "dry",
-  "lastSnowAt": 1798452000000,
+  "status": "snow",
+  "lastSnowAt": 1798664400000,
   "soonAt": 1797703233718
  },
  "cortina-5torri": {
-  "status": "dry",
-  "lastSnowAt": 1798448400000,
+  "status": "snow",
+  "lastSnowAt": 1798664400000,
   "soonAt": 1798376422339
  },
  "cortina-colgallina": {
@@ -110,8 +110,8 @@
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
-  "status": "dry",
-  "lastSnowAt": 1798513200000,
+  "status": "snow",
+  "lastSnowAt": 1798664400000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
@@ -120,8 +120,8 @@
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798452000000,
+  "status": "snow",
+  "lastSnowAt": 1798664400000,
   "soonAt": 1798423227917
  },
  "soelden-rettenbach": {

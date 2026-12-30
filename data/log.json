@@ -1,41 +1,5 @@
 [
  {
-  "t": 1797675330044,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -2.3 °C. 2.3 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -2.3
- },
- {
-  "t": 1797675330044,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, 0.4 °C. 2.3 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": 0.4
- },
- {
-  "t": 1797675330044,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "start",
-  "msg": "2060 m, -0.2 °C. 2.5 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -0.2
- },
- {
-  "t": 1797678028704,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "stop",
-  "msg": "5.8 cm in the last 24 h.",
-  "past24": 5.8,
-  "temp": -3.4
- },
- {
   "t": 1797678028704,
   "id": "cortina-5torri",
   "name": "Cortina 5 Torri",
@@ -4498,5 +4462,41 @@
   "msg": "3440 m, -9.4 °C. 7.0 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -9.4
+ },
+ {
+  "t": 1798666233409,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "start",
+  "msg": "2300 m, -5.0 °C. 7.1 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5
+ },
+ {
+  "t": 1798666233409,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -5.2 °C. 7.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5.2
+ },
+ {
+  "t": 1798666233409,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, 0.6 °C. 13.5 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 0.6
+ },
+ {
+  "t": 1798666233409,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -7.0 °C. 6.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -7
  }
 ]
