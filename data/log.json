@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797674426600,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "1.6 cm in the last 24 h.",
-  "past24": 1.6,
-  "temp": -10.7
- },
- {
-  "t": 1797675330044,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, -0.3 °C. 0.7 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -0.3
- },
- {
   "t": 1797675330044,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4480,23 @@
   "msg": "3466 m, -10.4 °C. 9.3 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -10.4
+ },
+ {
+  "t": 1798665327490,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -9.2 °C. 5.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.2
+ },
+ {
+  "t": 1798665327490,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -9.4 °C. 7.0 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -9.4
  }
 ]
