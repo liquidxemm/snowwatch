@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797678028704,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "6.4 cm in the last 24 h.",
-  "past24": 6.4,
-  "temp": -3
- },
- {
-  "t": 1797678028704,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "6.3 cm in the last 24 h.",
-  "past24": 6.3,
-  "temp": -2.5
- },
- {
   "t": 1797681640048,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4480,23 @@
   "msg": "3210 m, -7.0 °C. 6.8 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -7
+ },
+ {
+  "t": 1798668031192,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -8.7 °C. 3.1 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -8.7
+ },
+ {
+  "t": 1798668031192,
+  "id": "hintertux-gefrorenewand",
+  "name": "Hintertux Glacier",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 3250 m (-9.5 °C now).",
+  "past24": 0,
+  "temp": -9.5
  }
 ]
