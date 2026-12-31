@@ -46,7 +46,7 @@
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1798722000000,
+  "lastSnowAt": 1798725600000,
   "soonAt": 1798423227917
  },
  "sonnblick": {
@@ -61,7 +61,7 @@
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798722000000,
+  "lastSnowAt": 1798725600000,
   "soonAt": 1798423227917
  },
  "pitztal-gletscher": {
@@ -116,7 +116,7 @@
  },
  "gurgl-obergurgl": {
   "status": "snow",
-  "lastSnowAt": 1798722000000,
+  "lastSnowAt": 1798725600000,
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
