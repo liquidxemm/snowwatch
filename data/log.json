@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797746430319,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": 1
- },
- {
   "t": 1797749116240,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -0.2 °C. 3.8 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -0.2
+ },
+ {
+  "t": 1798725622401,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -2.1 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -2.1
  }
 ]
