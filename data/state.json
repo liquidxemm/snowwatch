@@ -15,13 +15,13 @@
   "soonAt": 1798704027133
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1798729200000,
+  "status": "snow",
+  "lastSnowAt": 1798754400000,
   "soonAt": 1798755225988
  },
  "lech": {
-  "status": "dry",
-  "lastSnowAt": 1798729200000,
+  "status": "snow",
+  "lastSnowAt": 1798754400000,
   "soonAt": 1798755225988
  },
  "hintertux-gefrorenewand": {
@@ -105,8 +105,8 @@
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1798729200000,
+  "status": "snow",
+  "lastSnowAt": 1798754400000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
