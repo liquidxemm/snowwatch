@@ -1,24 +1,6 @@
 [
  {
   "t": 1797735629283,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": -1.5
- },
- {
-  "t": 1797735629283,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "0.1 cm in the last 24 h.",
-  "past24": 0.1,
-  "temp": 0.6
- },
- {
-  "t": 1797735629283,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": -3.4
+ },
+ {
+  "t": 1798711226506,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "0.3 cm in the last 24 h.",
+  "past24": 0.3,
+  "temp": -10.5
+ },
+ {
+  "t": 1798711226506,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "stop",
+  "msg": "0.2 cm in the last 24 h.",
+  "past24": 0.2,
+  "temp": -5.5
  }
 ]
