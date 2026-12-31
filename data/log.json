@@ -1,41 +1,5 @@
 [
  {
-  "t": 1797704130131,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "start",
-  "msg": "3210 m, -9.5 °C. 13.0 cm forecast for the next 24 h.",
-  "past24": 1.9,
-  "temp": -9.5
- },
- {
-  "t": 1797704130131,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "start",
-  "msg": "2300 m, -4.2 °C. 26.9 cm forecast for the next 24 h.",
-  "past24": 2.8,
-  "temp": -4.2
- },
- {
-  "t": 1797704130131,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "start",
-  "msg": "2103 m, -1.8 °C. 29.7 cm forecast for the next 24 h.",
-  "past24": 2.6,
-  "temp": -1.8
- },
- {
-  "t": 1797704130131,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -2.4 °C. 21.8 cm forecast for the next 24 h.",
-  "past24": 3.2,
-  "temp": -2.4
- },
- {
   "t": 1797706819753,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
@@ -4498,5 +4462,41 @@
   "msg": "2060 m, 0.2 °C. 15.2 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": 0.2
+ },
+ {
+  "t": 1798686012476,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -6.7
+ },
+ {
+  "t": 1798686012476,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "stop",
+  "msg": "0.4 cm in the last 24 h.",
+  "past24": 0.4,
+  "temp": -10.9
+ },
+ {
+  "t": 1798686012476,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "0.2 cm in the last 24 h.",
+  "past24": 0.2,
+  "temp": -8.5
+ },
+ {
+  "t": 1798686012476,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "stop",
+  "msg": "0.1 cm in the last 24 h.",
+  "past24": 0.1,
+  "temp": -5.1
  }
 ]
