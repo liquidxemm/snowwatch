@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797779732655,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "start",
-  "msg": "1930 m, 0.0 °C. 2.0 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": 0
- },
- {
   "t": 1797790532676,
   "id": "saasfee-mittelallalin",
   "name": "Saas-Fee Mittelallalin",
@@ -4498,5 +4489,14 @@
   "msg": "6.9 cm in the last 24 h.",
   "past24": 6.9,
   "temp": -7.1
+ },
+ {
+  "t": 1798737322495,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -17.3 °C. 4.6 cm forecast for the next 24 h.",
+  "past24": 2.3,
+  "temp": -17.3
  }
 ]
