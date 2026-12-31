@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797736542100,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "start",
-  "msg": "1750 m, 1.0 °C. 5.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": 1
- },
- {
   "t": 1797739230460,
   "id": "kitzsteinhorn",
   "name": "Kitzsteinhorn",
@@ -4498,5 +4489,14 @@
   "msg": "2170 m, -2.5 °C. 2.3 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -2.5
+ },
+ {
+  "t": 1798719330522,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "soon",
+  "msg": "0.7 cm forecast within 3 h at 2070 m (-0.3 °C now).",
+  "past24": 0,
+  "temp": -0.3
  }
 ]
