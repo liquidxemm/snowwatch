@@ -1,77 +1,5 @@
 [
  {
-  "t": 1797699620785,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "soon",
-  "msg": "0.5 cm forecast within 3 h at 2256 m (-3.5 °C now).",
-  "past24": 3.8,
-  "temp": -3.5
- },
- {
-  "t": 1797700536455,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "start",
-  "msg": "3454 m, -10.0 °C. 16.6 cm forecast for the next 24 h.",
-  "past24": 1.1,
-  "temp": -10
- },
- {
-  "t": 1797703233718,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "soon",
-  "msg": "0.6 cm forecast within 3 h at 3245 m (-9.2 °C now).",
-  "past24": 1.9,
-  "temp": -9.2
- },
- {
-  "t": 1797703233718,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "soon",
-  "msg": "0.5 cm forecast within 3 h at 3195 m (-9.4 °C now).",
-  "past24": 2.7,
-  "temp": -9.4
- },
- {
-  "t": 1797703233718,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "soon",
-  "msg": "0.8 cm forecast within 3 h at 2300 m (-4.1 °C now).",
-  "past24": 2.8,
-  "temp": -4.1
- },
- {
-  "t": 1797703233718,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "start",
-  "msg": "2256 m, -3.8 °C. 28.1 cm forecast for the next 24 h.",
-  "past24": 3.4,
-  "temp": -3.8
- },
- {
-  "t": 1797703233718,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "start",
-  "msg": "2169 m, -3.2 °C. 24.3 cm forecast for the next 24 h.",
-  "past24": 3.5,
-  "temp": -3.2
- },
- {
-  "t": 1797703233718,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "soon",
-  "msg": "0.7 cm forecast within 3 h at 2103 m (-1.7 °C now).",
-  "past24": 2.6,
-  "temp": -1.7
- },
- {
   "t": 1797703233718,
   "id": "cortina-ducadaosta",
   "name": "Cortina Duca d'Aosta",
@@ -4498,5 +4426,77 @@
   "msg": "3029 m, -6.8 °C. 15.1 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -6.8
+ },
+ {
+  "t": 1798682442696,
+  "id": "saasgrund-hohsaas",
+  "name": "Hohsaas 3200",
+  "type": "start",
+  "msg": "3200 m, -8.4 °C. 4.5 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -8.4
+ },
+ {
+  "t": 1798682442696,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -1.7
+ },
+ {
+  "t": 1798682442696,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 0.8
+ },
+ {
+  "t": 1798682442696,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 2.1
+ },
+ {
+  "t": 1798682442696,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": 0.3
+ },
+ {
+  "t": 1798682442696,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -1.1
+ },
+ {
+  "t": 1798682442696,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -3.1
+ },
+ {
+  "t": 1798682442696,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -1.5
  }
 ]
