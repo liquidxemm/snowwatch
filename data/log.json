@@ -1,15 +1,6 @@
 [
  {
   "t": 1797796818003,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "19.1 cm in the last 24 h.",
-  "past24": 19.1,
-  "temp": -9.7
- },
- {
-  "t": 1797796818003,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.6 cm forecast within 3 h at 2169 m (-4.1 °C now).",
   "past24": 5.1,
   "temp": -4.1
+ },
+ {
+  "t": 1798741837840,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -18.0 °C. 8.9 cm forecast for the next 24 h.",
+  "past24": 7.2,
+  "temp": -18
  }
 ]
