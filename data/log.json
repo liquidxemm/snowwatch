@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797740115201,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "soon",
-  "msg": "0.7 cm forecast within 3 h at 3029 m (-5.2 °C now).",
-  "past24": 0.2,
-  "temp": -5.2
- },
- {
-  "t": 1797742821765,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "start",
-  "msg": "3029 m, -5.4 °C. 21.8 cm forecast for the next 24 h.",
-  "past24": 0.2,
-  "temp": -5.4
- },
- {
   "t": 1797746430319,
   "id": "saasfee-dorf",
   "name": "Saas-Fee Village",
@@ -4498,5 +4480,23 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": -2
+ },
+ {
+  "t": 1798722915127,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "soon",
+  "msg": "2.2 cm forecast within 3 h at 2170 m (-1.9 °C now).",
+  "past24": 0,
+  "temp": -1.9
+ },
+ {
+  "t": 1798722915127,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -0.2 °C. 3.8 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.2
  }
 ]
