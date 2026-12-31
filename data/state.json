@@ -55,8 +55,8 @@
   "soonAt": 1798434032503
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1798678800000,
+  "status": "snow",
+  "lastSnowAt": 1798686000000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
@@ -65,8 +65,8 @@
   "soonAt": 1798423227917
  },
  "pitztal-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1798678800000,
+  "status": "snow",
+  "lastSnowAt": 1798686000000,
   "soonAt": 1798423227917
  },
  "kitzsteinhorn": {
@@ -105,8 +105,8 @@
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1798675200000,
+  "status": "snow",
+  "lastSnowAt": 1798686000000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
@@ -120,13 +120,13 @@
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798678800000,
+  "status": "snow",
+  "lastSnowAt": 1798686000000,
   "soonAt": 1798423227917
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1798678800000,
+  "status": "snow",
+  "lastSnowAt": 1798686000000,
   "soonAt": 1798423227917
  },
  "soelden-gaislachkogl": {
