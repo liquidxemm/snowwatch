@@ -1,17 +1,17 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798704027133
  },
  "ruefikopf": {
@@ -25,7 +25,7 @@
   "soonAt": 1798430431648
  },
  "hintertux-gefrorenewand": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798740000000,
   "soonAt": 1798668031192
  },
@@ -36,22 +36,22 @@
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798434032503
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798365621875
  },
  "becherhaus": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798740000000,
   "soonAt": 1798423227917
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798434032503
  },
  "zugspitze": {
@@ -71,37 +71,37 @@
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798430431648
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798657227758
  },
  "cortina-pomedes": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798740907778
  },
  "cortina-5torri": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798376422339
  },
  "cortina-colgallina": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798740907778
  },
  "cortina-faloria": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1798380028349
  },
  "cortina-ducadaosta": {
   "status": "snow",
-  "lastSnowAt": 1798743600000,
+  "lastSnowAt": 1798747200000,
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
