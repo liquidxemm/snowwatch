@@ -1,24 +1,6 @@
 [
  {
   "t": 1797800424893,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "stop",
-  "msg": "12.6 cm in the last 24 h.",
-  "past24": 12.6,
-  "temp": -11.5
- },
- {
-  "t": 1797800424893,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "18.6 cm in the last 24 h.",
-  "past24": 18.6,
-  "temp": -7.2
- },
- {
-  "t": 1797800424893,
   "id": "soelden-rettenbach",
   "name": "Sölden Rettenbachferner",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "2.8 cm in the last 24 h.",
   "past24": 2.8,
   "temp": -6.6
+ },
+ {
+  "t": 1798744524794,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -6.0 °C. 4.6 cm forecast for the next 24 h.",
+  "past24": 2,
+  "temp": -6
+ },
+ {
+  "t": 1798744524794,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "start",
+  "msg": "2103 m, -4.6 °C. 0.4 cm forecast for the next 24 h.",
+  "past24": 2.8,
+  "temp": -4.6
  }
 ]
