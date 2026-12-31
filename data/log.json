@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797703233718,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "soon",
-  "msg": "0.8 cm forecast within 3 h at 2090 m (-2.3 °C now).",
-  "past24": 3.2,
-  "temp": -2.3
- },
- {
-  "t": 1797704130131,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -9.7 °C. 17.7 cm forecast for the next 24 h.",
-  "past24": 2,
-  "temp": -9.7
- },
- {
-  "t": 1797704130131,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "start",
-  "msg": "3195 m, -9.4 °C. 14.9 cm forecast for the next 24 h.",
-  "past24": 2.7,
-  "temp": -9.4
- },
- {
   "t": 1797704130131,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
@@ -4498,5 +4471,32 @@
   "msg": "0.0 cm in the last 24 h.",
   "past24": 0,
   "temp": -1.5
+ },
+ {
+  "t": 1798683327050,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "start",
+  "msg": "2350 m, -1.8 °C. 11.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.8
+ },
+ {
+  "t": 1798683327050,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "start",
+  "msg": "1970 m, 0.7 °C. 12.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 0.7
+ },
+ {
+  "t": 1798683327050,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, 0.2 °C. 15.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": 0.2
  }
 ]
