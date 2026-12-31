@@ -1,15 +1,6 @@
 [
  {
   "t": 1797804018324,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "32.9 cm in the last 24 h.",
-  "past24": 32.9,
-  "temp": -9
- },
- {
-  "t": 1797804018324,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "3.9 cm in the last 24 h.",
   "past24": 3.9,
   "temp": -14.7
+ },
+ {
+  "t": 1798751721061,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "start",
+  "msg": "2060 m, -7.5 °C. 2.9 cm forecast for the next 24 h.",
+  "past24": 6.9,
+  "temp": -7.5
  }
 ]
