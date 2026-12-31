@@ -1,113 +1,5 @@
 [
  {
-  "t": 1797796818003,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "18.0 cm in the last 24 h.",
-  "past24": 18,
-  "temp": -9.8
- },
- {
-  "t": 1797796818003,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "stop",
-  "msg": "25.8 cm in the last 24 h.",
-  "past24": 25.8,
-  "temp": -3.4
- },
- {
-  "t": 1797796818003,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "26.0 cm in the last 24 h.",
-  "past24": 26,
-  "temp": -3
- },
- {
-  "t": 1797796818003,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "25.3 cm in the last 24 h.",
-  "past24": 25.3,
-  "temp": -2.4
- },
- {
-  "t": 1797796818003,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "29.4 cm in the last 24 h.",
-  "past24": 29.4,
-  "temp": -1.3
- },
- {
-  "t": 1797796818003,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "26.7 cm in the last 24 h.",
-  "past24": 26.7,
-  "temp": -1.9
- },
- {
-  "t": 1797796818003,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "stop",
-  "msg": "7.8 cm in the last 24 h.",
-  "past24": 7.8,
-  "temp": -3.4
- },
- {
-  "t": 1797796818003,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "stop",
-  "msg": "9.4 cm in the last 24 h.",
-  "past24": 9.4,
-  "temp": -4.4
- },
- {
-  "t": 1797797720966,
-  "id": "lech-kriegerhorn",
-  "name": "Lech Kriegerhorn",
-  "type": "start",
-  "msg": "2060 m, -4.3 °C. 5.3 cm forecast for the next 24 h.",
-  "past24": 9.4,
-  "temp": -4.3
- },
- {
-  "t": 1797800424893,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "15.2 cm in the last 24 h.",
-  "past24": 15.2,
-  "temp": -10.4
- },
- {
-  "t": 1797800424893,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "22.9 cm in the last 24 h.",
-  "past24": 22.9,
-  "temp": -10.8
- },
- {
-  "t": 1797800424893,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "26.6 cm in the last 24 h.",
-  "past24": 26.6,
-  "temp": -8.5
- },
- {
   "t": 1797800424893,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
@@ -4498,5 +4390,113 @@
   "msg": "3466 m, -18.0 °C. 8.9 cm forecast for the next 24 h.",
   "past24": 7.2,
   "temp": -18
+ },
+ {
+  "t": 1798743617008,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "stop",
+  "msg": "4.7 cm in the last 24 h.",
+  "past24": 4.7,
+  "temp": -15.7
+ },
+ {
+  "t": 1798743617008,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "stop",
+  "msg": "3.4 cm in the last 24 h.",
+  "past24": 3.4,
+  "temp": -14.5
+ },
+ {
+  "t": 1798743617008,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "stop",
+  "msg": "6.9 cm in the last 24 h.",
+  "past24": 6.9,
+  "temp": -16.9
+ },
+ {
+  "t": 1798743617008,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "start",
+  "msg": "2300 m, -5.1 °C. 0.6 cm forecast for the next 24 h.",
+  "past24": 5.3,
+  "temp": -5.1
+ },
+ {
+  "t": 1798743617008,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "start",
+  "msg": "2256 m, -5.3 °C. 0.5 cm forecast for the next 24 h.",
+  "past24": 5.7,
+  "temp": -5.3
+ },
+ {
+  "t": 1798743617008,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "start",
+  "msg": "2169 m, -5.1 °C. 0.6 cm forecast for the next 24 h.",
+  "past24": 5.4,
+  "temp": -5.1
+ },
+ {
+  "t": 1798743617008,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "start",
+  "msg": "2090 m, -4.4 °C. 0.5 cm forecast for the next 24 h.",
+  "past24": 5.1,
+  "temp": -4.4
+ },
+ {
+  "t": 1798743617008,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "stop",
+  "msg": "3.0 cm in the last 24 h.",
+  "past24": 3,
+  "temp": -6.6
+ },
+ {
+  "t": 1798743617008,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "6.1 cm in the last 24 h.",
+  "past24": 6.1,
+  "temp": -14.6
+ },
+ {
+  "t": 1798743617008,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "stop",
+  "msg": "4.2 cm in the last 24 h.",
+  "past24": 4.2,
+  "temp": -10.6
+ },
+ {
+  "t": 1798743617008,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "stop",
+  "msg": "2.2 cm in the last 24 h.",
+  "past24": 2.2,
+  "temp": -6.8
+ },
+ {
+  "t": 1798743617008,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "2.8 cm in the last 24 h.",
+  "past24": 2.8,
+  "temp": -6.6
  }
 ]
