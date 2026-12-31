@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797735629283,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": 1.1
- },
- {
-  "t": 1797736542100,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, 1.7 °C. 0.8 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": 1.7
- },
- {
-  "t": 1797736542100,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -1.8 °C. 6.2 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -1.8
- },
- {
   "t": 1797736542100,
   "id": "lech",
   "name": "Lech am Arlberg",
@@ -4498,5 +4471,32 @@
   "msg": "0.2 cm in the last 24 h.",
   "past24": 0.2,
   "temp": -5.5
+ },
+ {
+  "t": 1798713030534,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -10.3 °C. 3.1 cm forecast for the next 24 h.",
+  "past24": 0.3,
+  "temp": -10.3
+ },
+ {
+  "t": 1798713030534,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -0.9 °C. 1.9 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -0.9
+ },
+ {
+  "t": 1798713030534,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -5.3 °C. 2.7 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -5.3
  }
 ]

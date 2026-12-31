@@ -60,8 +60,8 @@
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1798704000000,
+  "status": "snow",
+  "lastSnowAt": 1798711200000,
   "soonAt": 1798423227917
  },
  "pitztal-gletscher": {
@@ -115,8 +115,8 @@
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1798700400000,
+  "status": "snow",
+  "lastSnowAt": 1798711200000,
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
@@ -125,8 +125,8 @@
   "soonAt": 1798423227917
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1798704000000,
+  "status": "snow",
+  "lastSnowAt": 1798711200000,
   "soonAt": 1798423227917
  },
  "soelden-gaislachkogl": {
