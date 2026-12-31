@@ -1,24 +1,6 @@
 [
  {
   "t": 1797804918391,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "start",
-  "msg": "3245 m, -10.7 °C. 3.5 cm forecast for the next 24 h.",
-  "past24": 14.8,
-  "temp": -10.7
- },
- {
-  "t": 1797804918391,
-  "id": "pitztal-gletscher",
-  "name": "Pitztal Glacier",
-  "type": "start",
-  "msg": "3440 m, -11.8 °C. 3.1 cm forecast for the next 24 h.",
-  "past24": 12.5,
-  "temp": -11.8
- },
- {
-  "t": 1797804918391,
   "id": "soelden-rettenbach",
   "name": "Sölden Rettenbachferner",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "5.3 cm in the last 24 h.",
   "past24": 5.3,
   "temp": -5.5
+ },
+ {
+  "t": 1798755225988,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2350 m (-9.5 °C now).",
+  "past24": 6,
+  "temp": -9.5
+ },
+ {
+  "t": 1798755225988,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 1970 m (-6.9 °C now).",
+  "past24": 6.2,
+  "temp": -6.9
  }
 ]
