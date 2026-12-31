@@ -1,32 +1,5 @@
 [
  {
-  "t": 1797749116240,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "start",
-  "msg": "1800 m, -0.3 °C. 0.1 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -0.3
- },
- {
-  "t": 1797750020468,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -5.5 °C. 8.5 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -5.5
- },
- {
-  "t": 1797753647199,
-  "id": "saasfee-dorf",
-  "name": "Saas-Fee Village",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -0.2
- },
- {
   "t": 1797753647199,
   "id": "gurgl-obergurgl",
   "name": "Obergurgl",
@@ -4498,5 +4471,32 @@
   "msg": "2170 m, -2.1 °C. 2.3 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -2.1
+ },
+ {
+  "t": 1798732833275,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "stop",
+  "msg": "2.3 cm in the last 24 h.",
+  "past24": 2.3,
+  "temp": -16.5
+ },
+ {
+  "t": 1798732833275,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "2.0 cm in the last 24 h.",
+  "past24": 2,
+  "temp": -5.7
+ },
+ {
+  "t": 1798732833275,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "7.2 cm in the last 24 h.",
+  "past24": 7.2,
+  "temp": -17.8
  }
 ]
