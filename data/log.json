@@ -1,24 +1,6 @@
 [
  {
   "t": 1797796818003,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "stop",
-  "msg": "8.1 cm in the last 24 h.",
-  "past24": 8.1,
-  "temp": -5.4
- },
- {
-  "t": 1797796818003,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "stop",
-  "msg": "7.9 cm in the last 24 h.",
-  "past24": 7.9,
-  "temp": -3.4
- },
- {
-  "t": 1797796818003,
   "id": "becherhaus",
   "name": "Becherhaus",
   "type": "stop",
@@ -4498,5 +4480,23 @@
   "msg": "4.7 cm in the last 24 h.",
   "past24": 4.7,
   "temp": -2.8
+ },
+ {
+  "t": 1798740907778,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2300 m (-4.9 °C now).",
+  "past24": 5,
+  "temp": -4.9
+ },
+ {
+  "t": 1798740907778,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "soon",
+  "msg": "0.6 cm forecast within 3 h at 2169 m (-4.1 °C now).",
+  "past24": 5.1,
+  "temp": -4.1
  }
 ]
