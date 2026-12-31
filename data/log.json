@@ -1,24 +1,6 @@
 [
  {
   "t": 1797725732036,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -1.5 °C. 5.4 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -1.5
- },
- {
-  "t": 1797725732036,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, 0.8 °C. 5.5 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": 0.8
- },
- {
-  "t": 1797725732036,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "3029 m, -7.7 °C. 11.8 cm forecast for the next 24 h.",
   "past24": 0.3,
   "temp": -7.7
+ },
+ {
+  "t": 1798697736064,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -1.7 °C. 2.7 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -1.7
+ },
+ {
+  "t": 1798697736064,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -3.5 °C. 3.4 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -3.5
  }
 ]
