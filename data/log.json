@@ -1,15 +1,6 @@
 [
  {
   "t": 1797736542100,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, 0.5 °C. 6.3 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": 0.5
- },
- {
-  "t": 1797736542100,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "2685 m, -5.3 °C. 2.7 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -5.3
+ },
+ {
+  "t": 1798715717120,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -2.5 °C. 2.3 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -2.5
  }
 ]
