@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797897621851,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "4.2 cm in the last 24 h.",
-  "past24": 4.2,
-  "temp": -4.3
- },
- {
   "t": 1797898521348,
   "id": "cortina-faloria",
   "name": "Cortina Faloria",
@@ -4498,5 +4489,14 @@
   "msg": "2685 m, -9.0 °C. 1.8 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -9
+ },
+ {
+  "t": 1798844440021,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "start",
+  "msg": "1930 m, -4.2 °C. 0.2 cm forecast for the next 24 h.",
+  "past24": 0.2,
+  "temp": -4.2
  }
 ]
