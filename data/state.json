@@ -15,13 +15,13 @@
   "soonAt": 1798808419920
  },
  "ruefikopf": {
-  "status": "dry",
-  "lastSnowAt": 1798786800000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798755225988
  },
  "lech": {
-  "status": "dry",
-  "lastSnowAt": 1798786800000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798755225988
  },
  "hintertux-gefrorenewand": {
@@ -30,8 +30,8 @@
   "soonAt": 1798668031192
  },
  "hintereisferner1": {
-  "status": "dry",
-  "lastSnowAt": 1798736400000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798819228136
  },
  "gletscher-schareck": {
@@ -65,8 +65,8 @@
   "soonAt": 1798815618643
  },
  "pitztal-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1798736400000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798819228136
  },
  "kitzsteinhorn": {
@@ -105,13 +105,13 @@
   "soonAt": 1798819228136
  },
  "mohnenfluh": {
-  "status": "dry",
-  "lastSnowAt": 1798783200000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
-  "status": "dry",
-  "lastSnowAt": 1798786800000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
@@ -120,13 +120,13 @@
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798736400000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798819228136
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1798736400000,
+  "status": "snow",
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798423227917
  },
  "soelden-gaislachkogl": {
