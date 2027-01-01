@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797886816953,
-  "id": "hintereisferner1",
-  "name": "Hintereisferner 1",
-  "type": "stop",
-  "msg": "2.8 cm in the last 24 h.",
-  "past24": 2.8,
-  "temp": -12.9
- },
- {
   "t": 1797887719430,
   "id": "hintereisferner1",
   "name": "Hintereisferner 1",
@@ -4498,5 +4489,14 @@
   "msg": "2170 m, -6.6 °C. 0.1 cm forecast for the next 24 h.",
   "past24": 0.3,
   "temp": -6.6
+ },
+ {
+  "t": 1798825523790,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "start",
+  "msg": "3106 m, -15.3 °C. 4.4 cm forecast for the next 24 h.",
+  "past24": 4.7,
+  "temp": -15.3
  }
 ]
