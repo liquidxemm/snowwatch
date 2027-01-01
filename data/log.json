@@ -1,15 +1,6 @@
 [
  {
   "t": 1797894040385,
-  "id": "adlersruhe",
-  "name": "Adlersruhe",
-  "type": "stop",
-  "msg": "1.5 cm in the last 24 h.",
-  "past24": 1.5,
-  "temp": -13.6
- },
- {
-  "t": 1797894040385,
   "id": "pitztal-gletscher",
   "name": "Pitztal Glacier",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -6.7 °C. 0.6 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -6.7
+ },
+ {
+  "t": 1798833648253,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "stop",
+  "msg": "0.0 cm in the last 24 h.",
+  "past24": 0,
+  "temp": -6
  }
 ]
