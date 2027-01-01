@@ -16,12 +16,12 @@
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798833600000,
+  "lastSnowAt": 1798837200000,
   "soonAt": 1798755225988
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1798833600000,
+  "lastSnowAt": 1798837200000,
   "soonAt": 1798755225988
  },
  "hintertux-gefrorenewand": {
@@ -55,8 +55,8 @@
   "soonAt": 1798822817188
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1798830000000,
+  "status": "snow",
+  "lastSnowAt": 1798837200000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
@@ -106,7 +106,7 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798833600000,
+  "lastSnowAt": 1798837200000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
@@ -121,7 +121,7 @@
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798833600000,
+  "lastSnowAt": 1798837200000,
   "soonAt": 1798819228136
  },
  "soelden-rettenbach": {
