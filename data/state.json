@@ -1,17 +1,17 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1798815600000,
+  "lastSnowAt": 1798819200000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1798815600000,
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1798815600000,
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798808419920
  },
  "ruefikopf": {
@@ -32,7 +32,7 @@
  "hintereisferner1": {
   "status": "dry",
   "lastSnowAt": 1798736400000,
-  "soonAt": 1798423227917
+  "soonAt": 1798819228136
  },
  "gletscher-schareck": {
   "status": "dry",
@@ -42,7 +42,7 @@
  "adlersruhe": {
   "status": "dry",
   "lastSnowAt": 1798754400000,
-  "soonAt": 1798365621875
+  "soonAt": 1798819228136
  },
  "becherhaus": {
   "status": "dry",
@@ -67,7 +67,7 @@
  "pitztal-gletscher": {
   "status": "dry",
   "lastSnowAt": 1798736400000,
-  "soonAt": 1798423227917
+  "soonAt": 1798819228136
  },
  "kitzsteinhorn": {
   "status": "dry",
@@ -76,33 +76,33 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1798815600000,
+  "lastSnowAt": 1798819200000,
   "soonAt": 1798801243999
  },
  "cortina-pomedes": {
   "status": "dry",
   "lastSnowAt": 1798750800000,
-  "soonAt": 1798740907778
+  "soonAt": 1798819228136
  },
  "cortina-5torri": {
   "status": "dry",
   "lastSnowAt": 1798747200000,
-  "soonAt": 1798376422339
+  "soonAt": 1798819228136
  },
  "cortina-colgallina": {
   "status": "dry",
   "lastSnowAt": 1798747200000,
-  "soonAt": 1798740907778
+  "soonAt": 1798819228136
  },
  "cortina-faloria": {
   "status": "dry",
   "lastSnowAt": 1798747200000,
-  "soonAt": 1798380028349
+  "soonAt": 1798819228136
  },
  "cortina-ducadaosta": {
   "status": "dry",
   "lastSnowAt": 1798747200000,
-  "soonAt": 1797703233718
+  "soonAt": 1798819228136
  },
  "mohnenfluh": {
   "status": "dry",
@@ -122,7 +122,7 @@
  "soelden-tiefenbachkogl": {
   "status": "dry",
   "lastSnowAt": 1798736400000,
-  "soonAt": 1798423227917
+  "soonAt": 1798819228136
  },
  "soelden-rettenbach": {
   "status": "dry",
