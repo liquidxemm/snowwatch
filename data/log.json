@@ -1,15 +1,6 @@
 [
  {
   "t": 1797810329168,
-  "id": "soelden-tiefenbachkogl",
-  "name": "Sölden Tiefenbachkogl",
-  "type": "start",
-  "msg": "3210 m, -10.0 °C. 4.4 cm forecast for the next 24 h.",
-  "past24": 11.8,
-  "temp": -10
- },
- {
-  "t": 1797810329168,
   "id": "soelden-hochsoelden",
   "name": "Hochsölden",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "4.3 cm in the last 24 h.",
   "past24": 4.3,
   "temp": -17
+ },
+ {
+  "t": 1798786824259,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "stop",
+  "msg": "6.8 cm in the last 24 h.",
+  "past24": 6.8,
+  "temp": -17.5
  }
 ]
