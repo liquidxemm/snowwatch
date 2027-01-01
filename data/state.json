@@ -1,6 +1,6 @@
 {
  "saasfee-mittelallalin": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798772400000,
   "soonAt": 1797652825058
  },
@@ -10,18 +10,18 @@
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798772400000,
   "soonAt": 1798704027133
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798776000000,
+  "lastSnowAt": 1798779600000,
   "soonAt": 1798755225988
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1798776000000,
+  "lastSnowAt": 1798779600000,
   "soonAt": 1798755225988
  },
  "hintertux-gefrorenewand": {
@@ -56,7 +56,7 @@
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1798772400000,
+  "lastSnowAt": 1798779600000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
@@ -106,12 +106,12 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798776000000,
+  "lastSnowAt": 1798779600000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798776000000,
+  "lastSnowAt": 1798779600000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {

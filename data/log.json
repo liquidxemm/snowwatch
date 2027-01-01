@@ -1,24 +1,6 @@
 [
  {
   "t": 1797808523593,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "start",
-  "msg": "1970 m, -3.7 °C. 4.5 cm forecast for the next 24 h.",
-  "past24": 7.9,
-  "temp": -3.7
- },
- {
-  "t": 1797808523593,
-  "id": "zugspitze",
-  "name": "Zugspitze Gipfel",
-  "type": "start",
-  "msg": "2962 m, -8.5 °C. 5.8 cm forecast for the next 24 h.",
-  "past24": 5.3,
-  "temp": -8.5
- },
- {
-  "t": 1797808523593,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "start",
@@ -4498,5 +4480,23 @@
   "msg": "2962 m, -14.2 °C. 1.2 cm forecast for the next 24 h.",
   "past24": 5.7,
   "temp": -14.2
+ },
+ {
+  "t": 1798779619914,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "stop",
+  "msg": "3.0 cm in the last 24 h.",
+  "past24": 3,
+  "temp": -18.4
+ },
+ {
+  "t": 1798779619914,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "stop",
+  "msg": "2.6 cm in the last 24 h.",
+  "past24": 2.6,
+  "temp": -7.5
  }
 ]
