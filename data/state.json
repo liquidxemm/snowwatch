@@ -1,17 +1,17 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1798812000000,
+  "lastSnowAt": 1798815600000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1798812000000,
+  "lastSnowAt": 1798815600000,
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1798812000000,
+  "lastSnowAt": 1798815600000,
   "soonAt": 1798808419920
  },
  "ruefikopf": {
@@ -47,7 +47,7 @@
  "becherhaus": {
   "status": "dry",
   "lastSnowAt": 1798740000000,
-  "soonAt": 1798423227917
+  "soonAt": 1798815618643
  },
  "sonnblick": {
   "status": "dry",
@@ -62,7 +62,7 @@
  "stubai-gletscher": {
   "status": "dry",
   "lastSnowAt": 1798736400000,
-  "soonAt": 1798423227917
+  "soonAt": 1798815618643
  },
  "pitztal-gletscher": {
   "status": "dry",
@@ -76,7 +76,7 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1798812000000,
+  "lastSnowAt": 1798815600000,
   "soonAt": 1798801243999
  },
  "cortina-pomedes": {
