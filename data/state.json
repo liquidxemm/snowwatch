@@ -55,7 +55,7 @@
   "soonAt": 1798434032503
  },
  "zugspitze": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798783200000,
   "soonAt": 1798354816994
  },
@@ -105,7 +105,7 @@
   "soonAt": 1797703233718
  },
  "mohnenfluh": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798783200000,
   "soonAt": 1798354816994
  },

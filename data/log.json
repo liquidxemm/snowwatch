@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797810329168,
-  "id": "soelden-hochsoelden",
-  "name": "Hochsölden",
-  "type": "start",
-  "msg": "2070 m, -3.6 °C. 2.7 cm forecast for the next 24 h.",
-  "past24": 4.2,
-  "temp": -3.6
- },
- {
-  "t": 1797814578929,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -14.0 °C. 0.5 cm forecast for the next 24 h.",
-  "past24": 11.3,
-  "temp": -14
- },
- {
   "t": 1797815713515,
   "id": "cortina-pomedes",
   "name": "Cortina Pomedes",
@@ -4498,5 +4480,23 @@
   "msg": "6.8 cm in the last 24 h.",
   "past24": 6.8,
   "temp": -17.5
+ },
+ {
+  "t": 1798790416171,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "stop",
+  "msg": "5.7 cm in the last 24 h.",
+  "past24": 5.7,
+  "temp": -14.4
+ },
+ {
+  "t": 1798790416171,
+  "id": "mohnenfluh",
+  "name": "Hotel Mohnenfluh",
+  "type": "stop",
+  "msg": "7.1 cm in the last 24 h.",
+  "past24": 7.1,
+  "temp": -6.5
  }
 ]
