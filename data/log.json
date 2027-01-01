@@ -1,15 +1,6 @@
 [
  {
   "t": 1797818420246,
-  "id": "gurgl-obergurgl",
-  "name": "Obergurgl",
-  "type": "start",
-  "msg": "1930 m, -2.4 °C. 0.3 cm forecast for the next 24 h.",
-  "past24": 0.9,
-  "temp": -2.4
- },
- {
-  "t": 1797818420246,
   "id": "soelden-hochsoelden",
   "name": "Hochsölden",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "3456 m, -15.5 °C. 10.5 cm forecast for the next 24 h.",
   "past24": 2.7,
   "temp": -15.5
+ },
+ {
+  "t": 1798801243999,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "soon",
+  "msg": "1.2 cm forecast within 3 h at 3466 m (-15.6 °C now).",
+  "past24": 5.3,
+  "temp": -15.6
  }
 ]
