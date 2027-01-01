@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797807620778,
-  "id": "mohnenfluh",
-  "name": "Hotel Mohnenfluh",
-  "type": "soon",
-  "msg": "0.8 cm forecast within 3 h at 1750 m (-2.7 °C now).",
-  "past24": 7.8,
-  "temp": -2.7
- },
- {
   "t": 1797808523593,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4489,14 @@
   "msg": "8.2 cm in the last 24 h.",
   "past24": 8.2,
   "temp": -14
+ },
+ {
+  "t": 1798765218370,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "stop",
+  "msg": "9.4 cm in the last 24 h.",
+  "past24": 9.4,
+  "temp": -14.1
  }
 ]

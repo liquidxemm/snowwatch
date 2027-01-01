@@ -1,27 +1,27 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1798704027133
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1798755225988
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1798755225988
  },
  "hintertux-gefrorenewand": {
@@ -35,7 +35,7 @@
   "soonAt": 1798423227917
  },
  "gletscher-schareck": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798758000000,
   "soonAt": 1798434032503
  },
@@ -76,7 +76,7 @@
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1798657227758
  },
  "cortina-pomedes": {
@@ -106,12 +106,12 @@
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798761600000,
+  "lastSnowAt": 1798765200000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
