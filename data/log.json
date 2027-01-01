@@ -1,15 +1,6 @@
 [
  {
   "t": 1797808523593,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -5.1 °C. 5.5 cm forecast for the next 24 h.",
-  "past24": 8.1,
-  "temp": -5.1
- },
- {
-  "t": 1797808523593,
   "id": "lech",
   "name": "Lech am Arlberg",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "9.4 cm in the last 24 h.",
   "past24": 9.4,
   "temp": -14.1
+ },
+ {
+  "t": 1798773326170,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -14.2 °C. 1.2 cm forecast for the next 24 h.",
+  "past24": 5.7,
+  "temp": -14.2
  }
 ]
