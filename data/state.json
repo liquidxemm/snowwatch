@@ -1,7 +1,7 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1798801200000,
+  "lastSnowAt": 1798804800000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
@@ -75,8 +75,8 @@
   "soonAt": 1798430431648
  },
  "jungfraujoch": {
-  "status": "dry",
-  "lastSnowAt": 1798779600000,
+  "status": "snow",
+  "lastSnowAt": 1798804800000,
   "soonAt": 1798801243999
  },
  "cortina-pomedes": {

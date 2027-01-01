@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797818420246,
-  "id": "soelden-hochsoelden",
-  "name": "Hochsölden",
-  "type": "stop",
-  "msg": "4.1 cm in the last 24 h.",
-  "past24": 4.1,
-  "temp": -4.1
- },
- {
   "t": 1797822044927,
   "id": "cortina-pomedes",
   "name": "Cortina Pomedes",
@@ -4498,5 +4489,14 @@
   "msg": "1.2 cm forecast within 3 h at 3466 m (-15.6 °C now).",
   "past24": 5.3,
   "temp": -15.6
+ },
+ {
+  "t": 1798804813519,
+  "id": "jungfraujoch",
+  "name": "Jungfraujoch",
+  "type": "start",
+  "msg": "3466 m, -15.5 °C. 13.0 cm forecast for the next 24 h.",
+  "past24": 4.8,
+  "temp": -15.5
  }
 ]
