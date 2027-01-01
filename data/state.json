@@ -25,8 +25,8 @@
   "soonAt": 1798755225988
  },
  "hintertux-gefrorenewand": {
-  "status": "dry",
-  "lastSnowAt": 1798740000000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798668031192
  },
  "hintereisferner1": {
@@ -35,13 +35,13 @@
   "soonAt": 1798819228136
  },
  "gletscher-schareck": {
-  "status": "dry",
-  "lastSnowAt": 1798758000000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798822817188
  },
  "adlersruhe": {
-  "status": "dry",
-  "lastSnowAt": 1798754400000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798819228136
  },
  "becherhaus": {
@@ -55,8 +55,8 @@
   "soonAt": 1798822817188
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1798783200000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
@@ -80,28 +80,28 @@
   "soonAt": 1798801243999
  },
  "cortina-pomedes": {
-  "status": "dry",
-  "lastSnowAt": 1798750800000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798819228136
  },
  "cortina-5torri": {
-  "status": "dry",
-  "lastSnowAt": 1798747200000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798819228136
  },
  "cortina-colgallina": {
-  "status": "dry",
-  "lastSnowAt": 1798747200000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798819228136
  },
  "cortina-faloria": {
-  "status": "dry",
-  "lastSnowAt": 1798747200000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798819228136
  },
  "cortina-ducadaosta": {
-  "status": "dry",
-  "lastSnowAt": 1798747200000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798819228136
  },
  "mohnenfluh": {
@@ -115,8 +115,8 @@
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
-  "status": "dry",
-  "lastSnowAt": 1798736400000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
@@ -130,8 +130,8 @@
   "soonAt": 1798423227917
  },
  "soelden-gaislachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798736400000,
+  "status": "snow",
+  "lastSnowAt": 1798822800000,
   "soonAt": 1798722915127
  },
  "soelden-hochsoelden": {
