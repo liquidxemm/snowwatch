@@ -1,33 +1,6 @@
 [
  {
   "t": 1797815713515,
-  "id": "cortina-pomedes",
-  "name": "Cortina Pomedes",
-  "type": "start",
-  "msg": "2300 m, -4.9 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 24.5,
-  "temp": -4.9
- },
- {
-  "t": 1797815713515,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "start",
-  "msg": "2256 m, -4.5 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 24.8,
-  "temp": -4.5
- },
- {
-  "t": 1797815713515,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "start",
-  "msg": "2169 m, -3.7 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 23.8,
-  "temp": -3.7
- },
- {
-  "t": 1797815713515,
   "id": "cortina-ducadaosta",
   "name": "Cortina Duca d'Aosta",
   "type": "start",
@@ -4498,5 +4471,32 @@
   "msg": "7.1 cm in the last 24 h.",
   "past24": 7.1,
   "temp": -6.5
+ },
+ {
+  "t": 1798794045707,
+  "id": "ruefikopf",
+  "name": "Lech Rüfikopf",
+  "type": "stop",
+  "msg": "6.7 cm in the last 24 h.",
+  "past24": 6.7,
+  "temp": -9.8
+ },
+ {
+  "t": 1798794045707,
+  "id": "lech",
+  "name": "Lech am Arlberg",
+  "type": "stop",
+  "msg": "7.0 cm in the last 24 h.",
+  "past24": 7,
+  "temp": -7.2
+ },
+ {
+  "t": 1798794045707,
+  "id": "lech-kriegerhorn",
+  "name": "Lech Kriegerhorn",
+  "type": "stop",
+  "msg": "7.8 cm in the last 24 h.",
+  "past24": 7.8,
+  "temp": -7.8
  }
 ]

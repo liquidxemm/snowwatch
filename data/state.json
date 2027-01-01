@@ -15,12 +15,12 @@
   "soonAt": 1798704027133
  },
  "ruefikopf": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798786800000,
   "soonAt": 1798755225988
  },
  "lech": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798786800000,
   "soonAt": 1798755225988
  },
@@ -110,7 +110,7 @@
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
-  "status": "snow",
+  "status": "dry",
   "lastSnowAt": 1798786800000,
   "soonAt": 1798354816994
  },
