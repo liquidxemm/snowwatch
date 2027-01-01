@@ -1,14 +1,5 @@
 [
  {
-  "t": 1797815713515,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "start",
-  "msg": "2090 m, -3.2 °C. 0.2 cm forecast for the next 24 h.",
-  "past24": 25.5,
-  "temp": -3.2
- },
- {
   "t": 1797818420246,
   "id": "gurgl-obergurgl",
   "name": "Obergurgl",
@@ -4498,5 +4489,14 @@
   "msg": "7.8 cm in the last 24 h.",
   "past24": 7.8,
   "temp": -7.8
+ },
+ {
+  "t": 1798794925947,
+  "id": "saasfee-mittelallalin",
+  "name": "Saas-Fee Mittelallalin",
+  "type": "start",
+  "msg": "3456 m, -15.5 °C. 10.5 cm forecast for the next 24 h.",
+  "past24": 2.7,
+  "temp": -15.5
  }
 ]
