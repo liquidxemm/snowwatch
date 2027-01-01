@@ -1,24 +1,6 @@
 [
  {
   "t": 1797807620778,
-  "id": "lech",
-  "name": "Lech am Arlberg",
-  "type": "soon",
-  "msg": "0.6 cm forecast within 3 h at 1970 m (-3.7 °C now).",
-  "past24": 7.9,
-  "temp": -3.7
- },
- {
-  "t": 1797807620778,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "12.3 cm in the last 24 h.",
-  "past24": 12.3,
-  "temp": -13.6
- },
- {
-  "t": 1797807620778,
   "id": "mohnenfluh",
   "name": "Hotel Mohnenfluh",
   "type": "soon",
@@ -4498,5 +4480,23 @@
   "msg": "5.7 cm in the last 24 h.",
   "past24": 5.7,
   "temp": -6.6
+ },
+ {
+  "t": 1798761630228,
+  "id": "adlersruhe",
+  "name": "Adlersruhe",
+  "type": "stop",
+  "msg": "9.4 cm in the last 24 h.",
+  "past24": 9.4,
+  "temp": -17
+ },
+ {
+  "t": 1798761630228,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "8.2 cm in the last 24 h.",
+  "past24": 8.2,
+  "temp": -14
  }
 ]
