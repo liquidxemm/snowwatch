@@ -1,15 +1,6 @@
 [
  {
   "t": 1797822044927,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "23.1 cm in the last 24 h.",
-  "past24": 23.1,
-  "temp": -4.2
- },
- {
-  "t": 1797822044927,
   "id": "soelden-gaislachkogl",
   "name": "Sölden Gaislachkogl Mitte",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "0.9 cm forecast within 3 h at 1800 m (-0.9 °C now).",
   "past24": 1.5,
   "temp": -0.9
+ },
+ {
+  "t": 1798809319262,
+  "id": "saasfee-dorf",
+  "name": "Saas-Fee Village",
+  "type": "start",
+  "msg": "1800 m, -1.0 °C. 5.9 cm forecast for the next 24 h.",
+  "past24": 1.5,
+  "temp": -1
  }
 ]
