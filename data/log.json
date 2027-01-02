@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797898521348,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "start",
-  "msg": "2103 m, -4.3 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 4.2,
-  "temp": -4.3
- },
- {
-  "t": 1797901251535,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "stop",
-  "msg": "2.4 cm in the last 24 h.",
-  "past24": 2.4,
-  "temp": -11.7
- },
- {
   "t": 1797901251535,
   "id": "becherhaus",
   "name": "Becherhaus",
@@ -4498,5 +4480,23 @@
   "msg": "1930 m, -4.2 °C. 0.2 cm forecast for the next 24 h.",
   "past24": 0.2,
   "temp": -4.2
+ },
+ {
+  "t": 1798848013572,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -13.7 °C. 1.0 cm forecast for the next 24 h.",
+  "past24": 0.7,
+  "temp": -13.7
+ },
+ {
+  "t": 1798848013572,
+  "id": "soelden-hochsoelden",
+  "name": "Hochsölden",
+  "type": "start",
+  "msg": "2070 m, -5.7 °C. 2.2 cm forecast for the next 24 h.",
+  "past24": 0,
+  "temp": -5.7
  }
 ]
