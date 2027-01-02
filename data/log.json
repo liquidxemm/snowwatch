@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798016425149,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -12.5 °C. 10.9 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -12.5
- },
- {
-  "t": 1798017336513,
-  "id": "gletscher-schareck",
-  "name": "Gletscher - Schareck",
-  "type": "start",
-  "msg": "3123 m, -12.7 °C. 6.2 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -12.7
- },
- {
-  "t": 1798020014899,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -12.5 °C. 8.3 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -12.5
- },
- {
   "t": 1798020014899,
   "id": "soelden-tiefenbachkogl",
   "name": "Sölden Tiefenbachkogl",
@@ -4498,5 +4471,32 @@
   "msg": "0.8 cm in the last 24 h.",
   "past24": 0.8,
   "temp": -6.2
+ },
+ {
+  "t": 1798877741706,
+  "id": "zugspitze",
+  "name": "Zugspitze Gipfel",
+  "type": "start",
+  "msg": "2962 m, -13.6 °C. 2.8 cm forecast for the next 24 h.",
+  "past24": 1.8,
+  "temp": -13.6
+ },
+ {
+  "t": 1798877741706,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "start",
+  "msg": "3440 m, -14.9 °C. 2.9 cm forecast for the next 24 h.",
+  "past24": 1.8,
+  "temp": -14.9
+ },
+ {
+  "t": 1798877741706,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "start",
+  "msg": "3210 m, -12.9 °C. 3.0 cm forecast for the next 24 h.",
+  "past24": 1.6,
+  "temp": -12.9
  }
 ]

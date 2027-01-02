@@ -31,7 +31,7 @@
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1798873200000,
+  "lastSnowAt": 1798876800000,
   "soonAt": 1798819228136
  },
  "gletscher-schareck": {
@@ -55,8 +55,8 @@
   "soonAt": 1798822817188
  },
  "zugspitze": {
-  "status": "dry",
-  "lastSnowAt": 1798869600000,
+  "status": "snow",
+  "lastSnowAt": 1798876800000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
@@ -65,8 +65,8 @@
   "soonAt": 1798815618643
  },
  "pitztal-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1798866000000,
+  "status": "snow",
+  "lastSnowAt": 1798876800000,
   "soonAt": 1798819228136
  },
  "kitzsteinhorn": {
@@ -120,8 +120,8 @@
   "soonAt": 1798426817912
  },
  "soelden-tiefenbachkogl": {
-  "status": "dry",
-  "lastSnowAt": 1798866000000,
+  "status": "snow",
+  "lastSnowAt": 1798876800000,
   "soonAt": 1798819228136
  },
  "soelden-rettenbach": {
