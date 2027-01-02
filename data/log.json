@@ -1,23 +1,5 @@
 [
  {
-  "t": 1797904823339,
-  "id": "cortina-ducadaosta",
-  "name": "Cortina Duca d'Aosta",
-  "type": "stop",
-  "msg": "5.0 cm in the last 24 h.",
-  "past24": 5,
-  "temp": -4.7
- },
- {
-  "t": 1797915622452,
-  "id": "cortina-faloria",
-  "name": "Cortina Faloria",
-  "type": "stop",
-  "msg": "4.1 cm in the last 24 h.",
-  "past24": 4.1,
-  "temp": -4.7
- },
- {
   "t": 1797920127584,
   "id": "jungfraujoch",
   "name": "Jungfraujoch",
@@ -4498,5 +4480,23 @@
   "msg": "2.5 cm in the last 24 h.",
   "past24": 2.5,
   "temp": -4.4
+ },
+ {
+  "t": 1798866027989,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "stop",
+  "msg": "1.2 cm in the last 24 h.",
+  "past24": 1.2,
+  "temp": -14.4
+ },
+ {
+  "t": 1798866027989,
+  "id": "gurgl-obergurgl",
+  "name": "Obergurgl",
+  "type": "stop",
+  "msg": "0.3 cm in the last 24 h.",
+  "past24": 0.3,
+  "temp": -6.4
  }
 ]
