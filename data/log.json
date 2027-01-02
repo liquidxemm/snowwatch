@@ -1,32 +1,5 @@
 [
  {
-  "t": 1798023626724,
-  "id": "soelden-rettenbach",
-  "name": "Sölden Rettenbachferner",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -8
- },
- {
-  "t": 1798027218303,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "start",
-  "msg": "3250 m, -11.8 °C. 10.6 cm forecast for the next 24 h.",
-  "past24": 0,
-  "temp": -11.8
- },
- {
-  "t": 1798027218303,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "0.0 cm in the last 24 h.",
-  "past24": 0,
-  "temp": -11.7
- },
- {
   "t": 1798028117139,
   "id": "adlersruhe",
   "name": "Adlersruhe",
@@ -4498,5 +4471,32 @@
   "msg": "2.7 cm in the last 24 h.",
   "past24": 2.7,
   "temp": -12.9
+ },
+ {
+  "t": 1798881313588,
+  "id": "becherhaus",
+  "name": "Becherhaus",
+  "type": "start",
+  "msg": "3195 m, -13.2 °C. 2.1 cm forecast for the next 24 h.",
+  "past24": 2.2,
+  "temp": -13.2
+ },
+ {
+  "t": 1798881313588,
+  "id": "stubai-gletscher",
+  "name": "Stubai Glacier",
+  "type": "start",
+  "msg": "3210 m, -13.3 °C. 2.7 cm forecast for the next 24 h.",
+  "past24": 1.6,
+  "temp": -13.3
+ },
+ {
+  "t": 1798881313588,
+  "id": "soelden-rettenbach",
+  "name": "Sölden Rettenbachferner",
+  "type": "start",
+  "msg": "2685 m, -9.0 °C. 3.2 cm forecast for the next 24 h.",
+  "past24": 1.4,
+  "temp": -9
  }
 ]

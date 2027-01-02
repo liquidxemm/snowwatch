@@ -11,7 +11,7 @@
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1798876800000,
+  "lastSnowAt": 1798880400000,
   "soonAt": 1798808419920
  },
  "ruefikopf": {
@@ -31,7 +31,7 @@
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1798876800000,
+  "lastSnowAt": 1798880400000,
   "soonAt": 1798819228136
  },
  "gletscher-schareck": {
@@ -45,8 +45,8 @@
   "soonAt": 1798819228136
  },
  "becherhaus": {
-  "status": "dry",
-  "lastSnowAt": 1798869600000,
+  "status": "snow",
+  "lastSnowAt": 1798880400000,
   "soonAt": 1798815618643
  },
  "sonnblick": {
@@ -60,13 +60,13 @@
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
-  "status": "dry",
-  "lastSnowAt": 1798869600000,
+  "status": "snow",
+  "lastSnowAt": 1798880400000,
   "soonAt": 1798815618643
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798876800000,
+  "lastSnowAt": 1798880400000,
   "soonAt": 1798819228136
  },
  "kitzsteinhorn": {
@@ -121,12 +121,12 @@
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798876800000,
+  "lastSnowAt": 1798880400000,
   "soonAt": 1798819228136
  },
  "soelden-rettenbach": {
-  "status": "dry",
-  "lastSnowAt": 1798869600000,
+  "status": "snow",
+  "lastSnowAt": 1798880400000,
   "soonAt": 1798423227917
  },
  "soelden-gaislachkogl": {
