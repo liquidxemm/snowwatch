@@ -1,41 +1,5 @@
 [
  {
-  "t": 1797920127584,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "start",
-  "msg": "3466 m, -14.5 °C. 0.4 cm forecast for the next 24 h.",
-  "past24": 0.2,
-  "temp": -14.5
- },
- {
-  "t": 1797934531227,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "start",
-  "msg": "3106 m, -12.0 °C. 0.0 cm forecast for the next 24 h.",
-  "past24": 2.6,
-  "temp": -12
- },
- {
-  "t": 1797940827199,
-  "id": "jungfraujoch",
-  "name": "Jungfraujoch",
-  "type": "stop",
-  "msg": "0.3 cm in the last 24 h.",
-  "past24": 0.3,
-  "temp": -12.9
- },
- {
-  "t": 1797944419998,
-  "id": "sonnblick",
-  "name": "Sonnblick",
-  "type": "stop",
-  "msg": "2.4 cm in the last 24 h.",
-  "past24": 2.4,
-  "temp": -11.5
- },
- {
   "t": 1797966036654,
   "id": "ruefikopf",
   "name": "Lech Rüfikopf",
@@ -4498,5 +4462,41 @@
   "msg": "0.3 cm in the last 24 h.",
   "past24": 0.3,
   "temp": -6.4
+ },
+ {
+  "t": 1798873252433,
+  "id": "gletscher-schareck",
+  "name": "Gletscher - Schareck",
+  "type": "stop",
+  "msg": "3.5 cm in the last 24 h.",
+  "past24": 3.5,
+  "temp": -12.6
+ },
+ {
+  "t": 1798873252433,
+  "id": "sonnblick",
+  "name": "Sonnblick",
+  "type": "stop",
+  "msg": "2.8 cm in the last 24 h.",
+  "past24": 2.8,
+  "temp": -12.5
+ },
+ {
+  "t": 1798873252433,
+  "id": "pitztal-gletscher",
+  "name": "Pitztal Glacier",
+  "type": "stop",
+  "msg": "1.8 cm in the last 24 h.",
+  "past24": 1.8,
+  "temp": -15.1
+ },
+ {
+  "t": 1798873252433,
+  "id": "soelden-tiefenbachkogl",
+  "name": "Sölden Tiefenbachkogl",
+  "type": "stop",
+  "msg": "1.6 cm in the last 24 h.",
+  "past24": 1.6,
+  "temp": -13.2
  }
 ]
