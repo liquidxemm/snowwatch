@@ -1,15 +1,6 @@
 [
  {
   "t": 1797901251535,
-  "id": "becherhaus",
-  "name": "Becherhaus",
-  "type": "stop",
-  "msg": "3.5 cm in the last 24 h.",
-  "past24": 3.5,
-  "temp": -12.3
- },
- {
-  "t": 1797901251535,
   "id": "stubai-gletscher",
   "name": "Stubai Glacier",
   "type": "stop",
@@ -4498,5 +4489,14 @@
   "msg": "2070 m, -5.7 °C. 2.2 cm forecast for the next 24 h.",
   "past24": 0,
   "temp": -5.7
+ },
+ {
+  "t": 1798848915527,
+  "id": "soelden-gaislachkogl",
+  "name": "Sölden Gaislachkogl Mitte",
+  "type": "start",
+  "msg": "2170 m, -6.3 °C. 1.1 cm forecast for the next 24 h.",
+  "past24": 0.1,
+  "temp": -6.3
  }
 ]
