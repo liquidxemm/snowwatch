@@ -1,117 +1,117 @@
 {
  "saasfee-mittelallalin": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1797652825058
  },
  "saasgrund-hohsaas": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798358427540
  },
  "saasfee-dorf": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798808419920
  },
  "ruefikopf": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798755225988
  },
  "lech": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798755225988
  },
  "hintertux-gefrorenewand": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "hintereisferner1": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798819228136
  },
  "gletscher-schareck": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "adlersruhe": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "becherhaus": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798815618643
  },
  "sonnblick": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798880451374
  },
  "zugspitze": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798354816994
  },
  "stubai-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798815618643
  },
  "pitztal-gletscher": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798819228136
  },
  "kitzsteinhorn": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "jungfraujoch": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798801243999
  },
  "cortina-pomedes": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "cortina-5torri": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "cortina-colgallina": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "cortina-faloria": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "cortina-ducadaosta": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  },
  "mohnenfluh": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798354816994
  },
  "lech-kriegerhorn": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798354816994
  },
  "gurgl-obergurgl": {
@@ -121,22 +121,22 @@
  },
  "soelden-tiefenbachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798819228136
  },
  "soelden-rettenbach": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798423227917
  },
  "soelden-gaislachkogl": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798722915127
  },
  "soelden-hochsoelden": {
   "status": "snow",
-  "lastSnowAt": 1798884000000,
+  "lastSnowAt": 1798887600000,
   "soonAt": 1798884043019
  }
 }
