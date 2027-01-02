@@ -1,50 +1,5 @@
 [
  {
-  "t": 1797901251535,
-  "id": "stubai-gletscher",
-  "name": "Stubai Glacier",
-  "type": "stop",
-  "msg": "4.0 cm in the last 24 h.",
-  "past24": 4,
-  "temp": -12.4
- },
- {
-  "t": 1797901251535,
-  "id": "kitzsteinhorn",
-  "name": "Kitzsteinhorn",
-  "type": "stop",
-  "msg": "1.4 cm in the last 24 h.",
-  "past24": 1.4,
-  "temp": -11.2
- },
- {
-  "t": 1797904823339,
-  "id": "hintertux-gefrorenewand",
-  "name": "Hintertux Glacier",
-  "type": "stop",
-  "msg": "3.9 cm in the last 24 h.",
-  "past24": 3.9,
-  "temp": -12.6
- },
- {
-  "t": 1797904823339,
-  "id": "cortina-5torri",
-  "name": "Cortina 5 Torri",
-  "type": "stop",
-  "msg": "4.5 cm in the last 24 h.",
-  "past24": 4.5,
-  "temp": -6.4
- },
- {
-  "t": 1797904823339,
-  "id": "cortina-colgallina",
-  "name": "Cortina Col Gallina",
-  "type": "stop",
-  "msg": "4.2 cm in the last 24 h.",
-  "past24": 4.2,
-  "temp": -5.8
- },
- {
   "t": 1797904823339,
   "id": "cortina-ducadaosta",
   "name": "Cortina Duca d'Aosta",
@@ -4498,5 +4453,50 @@
   "msg": "2170 m, -6.3 °C. 1.1 cm forecast for the next 24 h.",
   "past24": 0.1,
   "temp": -6.3
+ },
+ {
+  "t": 1798862413212,
+  "id": "cortina-pomedes",
+  "name": "Cortina Pomedes",
+  "type": "stop",
+  "msg": "2.3 cm in the last 24 h.",
+  "past24": 2.3,
+  "temp": -6.4
+ },
+ {
+  "t": 1798862413212,
+  "id": "cortina-5torri",
+  "name": "Cortina 5 Torri",
+  "type": "stop",
+  "msg": "2.3 cm in the last 24 h.",
+  "past24": 2.3,
+  "temp": -6.5
+ },
+ {
+  "t": 1798862413212,
+  "id": "cortina-colgallina",
+  "name": "Cortina Col Gallina",
+  "type": "stop",
+  "msg": "2.2 cm in the last 24 h.",
+  "past24": 2.2,
+  "temp": -5.8
+ },
+ {
+  "t": 1798862413212,
+  "id": "cortina-faloria",
+  "name": "Cortina Faloria",
+  "type": "stop",
+  "msg": "1.6 cm in the last 24 h.",
+  "past24": 1.6,
+  "temp": -4.6
+ },
+ {
+  "t": 1798862413212,
+  "id": "cortina-ducadaosta",
+  "name": "Cortina Duca d'Aosta",
+  "type": "stop",
+  "msg": "2.5 cm in the last 24 h.",
+  "past24": 2.5,
+  "temp": -4.4
  }
 ]
