@@ -1,15 +1,6 @@
 [
  {
   "t": 1797966036654,
-  "id": "ruefikopf",
-  "name": "Lech Rüfikopf",
-  "type": "start",
-  "msg": "2350 m, -7.0 °C. 0.7 cm forecast for the next 24 h.",
-  "past24": 0.1,
-  "temp": -7
- },
- {
-  "t": 1797966036654,
   "id": "lech",
   "name": "Lech am Arlberg",
   "type": "start",
@@ -4498,5 +4489,14 @@
   "msg": "1.6 cm in the last 24 h.",
   "past24": 1.6,
   "temp": -13.2
+ },
+ {
+  "t": 1798874112086,
+  "id": "hintereisferner1",
+  "name": "Hintereisferner 1",
+  "type": "start",
+  "msg": "3245 m, -14.0 °C. 2.5 cm forecast for the next 24 h.",
+  "past24": 1.2,
+  "temp": -14
  }
 ]
